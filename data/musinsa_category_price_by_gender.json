@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:59:59.616554+00:00",
+  "updatedAt": "2026-11-29T03:28:41.487078+00:00",
   "categories": {
     "001001": {
       "label": "반소매 티셔츠",
@@ -327,7 +327,7 @@
     "001010": {
       "label": "긴소매 티셔츠",
       "all": {
-        "avg": 41854,
+        "avg": 41504,
         "min": 11910,
         "max": 170100,
         "count": 60
@@ -339,10 +339,10 @@
         "count": 7
       },
       "female": {
-        "avg": 40572,
+        "avg": 40260,
         "min": 11910,
         "max": 103990,
-        "count": 46
+        "count": 47
       },
       "items": [
         {
@@ -2588,22 +2588,22 @@
     "003008": {
       "label": "슬랙스",
       "all": {
-        "avg": 50456,
+        "avg": 50856,
         "min": 8930,
         "max": 162000,
         "count": 60
       },
       "male": {
-        "avg": 54399,
+        "avg": 53854,
         "min": 8930,
         "max": 162000,
-        "count": 37
+        "count": 38
       },
       "female": {
-        "avg": 47371,
-        "min": 9640,
+        "avg": 50273,
+        "min": 15110,
         "max": 138510,
-        "count": 14
+        "count": 13
       },
       "items": [
         {
@@ -2653,21 +2653,6 @@
         },
         {
           "rank": 4,
-          "id": "ms-5920368",
-          "brand": "에잇세컨즈",
-          "name": "3월 매일 와이드 슬랙스(Basic)  블랙",
-          "price": 39900,
-          "originalPrice": 39900,
-          "discountRate": 76,
-          "finalPrice": 9640,
-          "category": "003008",
-          "categoryLabel": "슬랙스",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20260121/5920368/5920368_17840602784266_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/5920368",
-          "displayGenderText": "여성"
-        },
-        {
-          "rank": 5,
           "id": "ms-7689658",
           "brand": "노이어",
           "name": "그레인 울 루즈핏 플레어 슬랙스 (브라운)",
@@ -2682,7 +2667,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "id": "ms-7706836",
           "brand": "프렌치시크",
           "name": "[3종택1] (밍크기모ver.) 캐주얼데이 다이어트밴딩 슬랙스",
@@ -2697,7 +2682,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "id": "ms-7689653",
           "brand": "노이어",
           "name": "투 턱 울 와이드 슬랙스 (슬레이트그레이)",
@@ -2712,7 +2697,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "id": "ms-7715594",
           "brand": "디앤에스알",
           "name": "워시드 텐셀 드레이프 슬랙스 블랙",
@@ -2727,7 +2712,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "id": "ms-3837344",
           "brand": "비긴202",
           "name": "원턱 와이드 라이크 데님 팬츠 [블랙]",
@@ -2742,7 +2727,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "id": "ms-3650953",
           "brand": "트릴리온",
           "name": "[겨울원단] 에센셜 세미 와이드 슬랙스 (BROWN)",
@@ -2757,7 +2742,7 @@
           "displayGenderText": "공용"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "id": "ms-6145255",
           "brand": "로템버",
           "name": "[패션플래닛 X 로템버] 릴렉스드 원 턱 와이드 슬랙스 [ 2 COLOR ]",
@@ -2772,7 +2757,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "id": "ms-7656172",
           "brand": "프렌치시크",
           "name": "[인생360] [3단기장]모직라이크 기모 벌룬 와이드 슬랙스_F6F772SL",
@@ -2787,7 +2772,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "id": "ms-4035806",
           "brand": "리메인세컨드",
           "name": "이지 세미 와이드 밴딩 슬랙스 [블랙]",
@@ -2802,7 +2787,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "id": "ms-4505835",
           "brand": "토마스모어",
           "name": "울 스트링 팬츠-블랙",
@@ -2817,7 +2802,7 @@
           "displayGenderText": "공용"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "id": "ms-5358777",
           "brand": "드로우핏",
           "name": "[서강준 PICK] 투 턱 와이드 핀 스트라이프 슬랙스 [BLACK]",
@@ -2832,7 +2817,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "id": "ms-5928541",
           "brand": "트릴리온",
           "name": "투턱 라이크 데님 와이드 슬랙스_블랙",
@@ -2847,7 +2832,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "ms-5249721",
           "brand": "탑텐",
           "name": "여성) TR 와이드 슬랙스_MSF4PP2503",
@@ -2862,7 +2847,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "id": "ms-7477701",
           "brand": "시그니처",
           "name": "450G 겨울 세미 와이드 슬랙스[2COLOR]",
@@ -2877,7 +2862,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "id": "ms-6433565",
           "brand": "바이모노",
           "name": "모노 편안한 뒷밴딩 투핀턱 슬랙스",
@@ -2892,7 +2877,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "id": "ms-7291671",
           "brand": "유젠",
           "name": "어드저스트 와이드 밴딩 슬랙스_스트라이프 차콜",
@@ -2905,6 +2890,21 @@
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260909/7291671/7291671_17939422217297_500.jpg",
           "productUrl": "https://www.musinsa.com/products/7291671",
           "displayGenderText": "여성"
+        },
+        {
+          "rank": 20,
+          "id": "ms-7789824",
+          "brand": "시그니처",
+          "name": "[2PACK]450G 겨울 세미 와이드 슬랙스[2COLOR]",
+          "price": 118000,
+          "originalPrice": 118000,
+          "discountRate": 37,
+          "finalPrice": 74900,
+          "category": "003008",
+          "categoryLabel": "슬랙스",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20261113/7789824/7789824_17945573774941_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/7789824",
+          "displayGenderText": "남성"
         }
       ]
     },
