@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:44:20.171816+00:00",
+  "updatedAt": "2026-11-30T02:16:08.901197+00:00",
   "categories": {
     "001001": {
       "label": "반소매 티셔츠",
@@ -327,7 +327,7 @@
     "001010": {
       "label": "긴소매 티셔츠",
       "all": {
-        "avg": 40061,
+        "avg": 39526,
         "min": 11910,
         "max": 170100,
         "count": 60
@@ -339,7 +339,7 @@
         "count": 7
       },
       "female": {
-        "avg": 38428,
+        "avg": 37746,
         "min": 11910,
         "max": 103990,
         "count": 47
@@ -973,7 +973,7 @@
     "001004": {
       "label": "후드 티셔츠",
       "all": {
-        "avg": 48645,
+        "avg": 48554,
         "min": 5990,
         "max": 179100,
         "count": 60
@@ -985,7 +985,7 @@
         "count": 11
       },
       "female": {
-        "avg": 47112,
+        "avg": 46930,
         "min": 12900,
         "max": 179100,
         "count": 30
@@ -1296,21 +1296,21 @@
     "001002": {
       "label": "셔츠/블라우스",
       "all": {
-        "avg": 40726,
+        "avg": 41669,
         "min": 14990,
-        "max": 95200,
+        "max": 108800,
         "count": 60
       },
       "male": {
-        "avg": 38707,
-        "min": 15110,
+        "avg": 38745,
+        "min": 15890,
         "max": 89600,
         "count": 21
       },
       "female": {
-        "avg": 42083,
+        "avg": 44228,
         "min": 19490,
-        "max": 90600,
+        "max": 108800,
         "count": 26
       },
       "items": [
@@ -1526,21 +1526,6 @@
         },
         {
           "rank": 15,
-          "id": "ms-7306107",
-          "brand": "로엠",
-          "name": "[령은PICK] 리본 타이 블라우스 RMBLG4TS12",
-          "price": 59900,
-          "originalPrice": 59900,
-          "discountRate": 5,
-          "finalPrice": 56910,
-          "category": "001002",
-          "categoryLabel": "셔츠/블라우스",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7306107/7306107_17925642309372_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/7306107",
-          "displayGenderText": "여성"
-        },
-        {
-          "rank": 16,
           "id": "ms-7495399",
           "brand": "페이지플린",
           "name": "드레이프 스카프 블라우스_P6CBL008C",
@@ -1555,7 +1540,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "ms-7420660",
           "brand": "트릴리온",
           "name": "원포켓 코듀로이 데님 셔츠_2color",
@@ -1570,7 +1555,7 @@
           "displayGenderText": "공용"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "id": "ms-5975600",
           "brand": "아틀리에 나인",
           "name": "N HALTER SLEEVELESS LAYERED BLOUSE (BL-4404)",
@@ -1585,7 +1570,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "id": "ms-5861696",
           "brand": "트릴리온",
           "name": "레더 패치 코듀로이  워크 셔츠_4color",
@@ -1600,7 +1585,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "id": "ms-5936062",
           "brand": "아웃스탠딩",
           "name": "VINTAGE CHECK BD SHIRT_YELLOW CHECK",
@@ -1613,13 +1598,28 @@
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260126/5936062/5936062_17703579845729_500.jpg",
           "productUrl": "https://www.musinsa.com/products/5936062",
           "displayGenderText": "남성"
+        },
+        {
+          "rank": 20,
+          "id": "ms-7130131",
+          "brand": "샐리",
+          "name": "퍼프레이어드탑블라우스_I6C-CBL001",
+          "price": 89000,
+          "originalPrice": 89000,
+          "discountRate": 73,
+          "finalPrice": 24230,
+          "category": "001002",
+          "categoryLabel": "셔츠/블라우스",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20260821/7130131/7130131_17872902322921_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/7130131",
+          "displayGenderText": "여성"
         }
       ]
     },
     "001006": {
       "label": "니트/스웨터",
       "all": {
-        "avg": 95947,
+        "avg": 96613,
         "min": 5990,
         "max": 2980000,
         "count": 60
@@ -1631,7 +1631,7 @@
         "count": 13
       },
       "female": {
-        "avg": 46687,
+        "avg": 47662,
         "min": 16110,
         "max": 162450,
         "count": 41
@@ -2265,22 +2265,22 @@
     "003002": {
       "label": "데님 팬츠",
       "all": {
-        "avg": 39421,
+        "avg": 40178,
         "min": 8800,
         "max": 90860,
         "count": 60
       },
       "male": {
-        "avg": 34582,
+        "avg": 36134,
         "min": 8800,
         "max": 72540,
-        "count": 18
+        "count": 17
       },
       "female": {
-        "avg": 45838,
+        "avg": 45793,
         "min": 16730,
         "max": 90860,
-        "count": 26
+        "count": 27
       },
       "items": [
         {
@@ -2375,21 +2375,6 @@
         },
         {
           "rank": 7,
-          "id": "ms-5901995",
-          "brand": "테이크이지",
-          "name": "앤티크 버튼플라이 데님팬츠 (더스티그레이)",
-          "price": 69000,
-          "originalPrice": 69000,
-          "discountRate": 86,
-          "finalPrice": 9900,
-          "category": "003002",
-          "categoryLabel": "데님 팬츠",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20260116/5901995/5901995_17956598688634_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/5901995",
-          "displayGenderText": ""
-        },
-        {
-          "rank": 8,
           "id": "ms-5480110",
           "brand": "어스아카이브",
           "name": "US101 레귤러 플레어핏 데님 (생지)",
@@ -2404,7 +2389,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "id": "ms-3467190",
           "brand": "에이지오디",
           "name": "와이드 데님 팬츠 [그레이]",
@@ -2419,7 +2404,7 @@
           "displayGenderText": "공용"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "id": "ms-7792328",
           "brand": "카고브로스 포 우먼",
           "name": "[기모선택] 빈티지 워싱 플레어 데님 팬츠 (옐로우)",
@@ -2432,6 +2417,21 @@
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261113/7792328/7792328_17949718300021_500.jpg",
           "productUrl": "https://www.musinsa.com/products/7792328",
           "displayGenderText": "여성"
+        },
+        {
+          "rank": 10,
+          "id": "ms-4302446",
+          "brand": "위캔더스",
+          "name": "[피로 협업] CHAIN STITCH DENIM PANTS (DENIM)",
+          "price": 139000,
+          "originalPrice": 139000,
+          "discountRate": 70,
+          "finalPrice": 41700,
+          "category": "003002",
+          "categoryLabel": "데님 팬츠",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20240806/4302446/4302446_17249096379731_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/4302446",
+          "displayGenderText": "남성"
         },
         {
           "rank": 11,
@@ -2588,7 +2588,7 @@
     "003008": {
       "label": "슬랙스",
       "all": {
-        "avg": 49544,
+        "avg": 49740,
         "min": 9640,
         "max": 162000,
         "count": 60
@@ -2600,7 +2600,7 @@
         "count": 38
       },
       "female": {
-        "avg": 47517,
+        "avg": 48423,
         "min": 15110,
         "max": 138510,
         "count": 13
@@ -2838,8 +2838,8 @@
           "name": "여성) TR 와이드 슬랙스_MSF4PP2503",
           "price": 59900,
           "originalPrice": 59900,
-          "discountRate": 68,
-          "finalPrice": 18910,
+          "discountRate": 57,
+          "finalPrice": 25900,
           "category": "003008",
           "categoryLabel": "슬랙스",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20250716/5249721/5249721_17909244210059_500.jpg",
@@ -2911,22 +2911,22 @@
     "003004": {
       "label": "트레이닝/조거",
       "all": {
-        "avg": 43786,
+        "avg": 44765,
         "min": 5900,
         "max": 149630,
         "count": 60
       },
       "male": {
-        "avg": 37485,
+        "avg": 39281,
         "min": 16900,
         "max": 99000,
-        "count": 11
+        "count": 10
       },
       "female": {
-        "avg": 52458,
+        "avg": 53319,
         "min": 9900,
         "max": 149630,
-        "count": 29
+        "count": 30
       },
       "items": [
         {
