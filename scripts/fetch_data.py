@@ -277,6 +277,10 @@ def _normalize_item(raw, rank, code, label):
     }
 
 
+def _regroup(items, limit=20):
+    return [{**it, "rank": i + 1} for i, it in enumerate(items[:limit])]
+
+
 def fetch_category_price_by_gender():
     categories = {}
     for code, label in MUSINSA_CATEGORY_LABELS.items():
@@ -293,34 +297,45 @@ def fetch_category_price_by_gender():
             "male": _price_stats([i for i in items if i.get("displayGenderText") == "남성"]),
             "female": _price_stats([i for i in items if i.get("displayGenderText") == "여성"]),
             "items": normalized[:20],
+            "itemsMale": _regroup([i for i in normalized if i["displayGenderText"] in ("남성", "공용")]),
+            "itemsFemale": _regroup([i for i in normalized if i["displayGenderText"] in ("여성", "공용")]),
         }
         time.sleep(0.5)
     return {"updatedAt": datetime.now(timezone.utc).isoformat(), "categories": categories}
 
 
-def fetch_musinsa_sales_ranking(code, sort_code="SALE_ONE_WEEK_COUNT", size=30):  # fetch extra: banner cards get dropped, then top 20 products kept
+def fetch_musinsa_sales_ranking(code, sort_code="SALE_ONE_WEEK_COUNT", size=30, gf="A"):  # fetch extra: banner cards get dropped, then top 20 products kept
     # Found by watching the real sort dropdown on musinsa.com (판매수량순 → 1주일) fire this
     # exact request in the browser network log — plain HTTP, no session/auth needed.
     url = (
         "https://api.musinsa.com/api2/dp/v2/plp/goods"
-        f"?gf=A&sortCode={sort_code}&category={code}&size={size}&testGroup=&caller=CATEGORY&page=1&seen=0&seenAds="
+        f"?gf={gf}&sortCode={sort_code}&category={code}&size={size}&testGroup=&caller=CATEGORY&page=1&seen=0&seenAds="
     )
     data = fetch_json(url, headers=BROWSER_HEADERS)
     return data["data"]["list"]
 
 
+def _top_products(raw_items, code, label, limit=20):
+    products = [x for x in raw_items if x.get("goodsName")][:limit]
+    return [_normalize_item(it, i + 1, code, label) for i, it in enumerate(products)]
+
+
 def fetch_category_sales_ranking():
+    # gf=A/M/F (전체/남성/여성) is honored by this endpoint, so each gender gets its own real ranking.
     categories = {}
     for code, label in MUSINSA_CATEGORY_LABELS.items():
         try:
-            items = fetch_musinsa_sales_ranking(code)
+            entry = {"label": label, "items": _top_products(fetch_musinsa_sales_ranking(code, gf="A"), code, label)}
         except Exception as e:
             print(f"failed sales ranking for {code}: {e}")
             continue
-        categories[code] = {
-            "label": label,
-            "items": [_normalize_item(it, i + 1, code, label) for i, it in enumerate([x for x in items if x.get("goodsName")][:20])],
-        }
+        for key, gf in (("itemsMale", "M"), ("itemsFemale", "F")):
+            time.sleep(0.5)
+            try:
+                entry[key] = _top_products(fetch_musinsa_sales_ranking(code, gf=gf), code, label)
+            except Exception as e:
+                print(f"failed sales ranking for {code} gf={gf}: {e}")
+        categories[code] = entry
         time.sleep(0.5)
     return {
         "updatedAt": datetime.now(timezone.utc).isoformat(),

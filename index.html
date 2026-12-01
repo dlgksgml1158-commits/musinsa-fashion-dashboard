@@ -409,6 +409,11 @@
         <button class="tab-btn active" data-platform="musinsa">무신사</button>
         <button class="tab-btn" data-platform="29cm">29CM</button>
       </div>
+      <div class="tabs" id="rank-gender-tabs">
+        <button class="tab-btn active" data-rank-gender="all">전체</button>
+        <button class="tab-btn" data-rank-gender="male">남자</button>
+        <button class="tab-btn" data-rank-gender="female">여자</button>
+      </div>
       <div class="tabs" id="category-tabs"></div>
       <div id="rank-table-wrap"><div class="loading">불러오는 중...</div></div>
     </div>
@@ -747,9 +752,20 @@ function isSalesMode() {
   return document.getElementById("rank-mode-dropdown").dataset.value === "sales";
 }
 
+function rankGender() {
+  return document.querySelector("#rank-gender-tabs .tab-btn.active")?.dataset.rankGender || "all";
+}
+
+function pickGenderItems(entry) {
+  const g = rankGender();
+  const key = g === "male" ? "itemsMale" : g === "female" ? "itemsFemale" : "items";
+  return entry?.[key] || entry?.items || [];
+}
+
 function renderCategoryTabs() {
   const el = document.getElementById("category-tabs");
   document.getElementById("platform-tabs").style.display = isSalesMode() ? "none" : "";
+  document.getElementById("rank-gender-tabs").style.display = (isSalesMode() || isMusinsaPlatform()) ? "" : "none";
   let codes, labelOf;
   if (isSalesMode()) {
     const cats = state.categorySalesRanking?.categories || {};
@@ -785,7 +801,7 @@ function renderRankTable() {
     const data = state.categorySalesRanking;
     if (!data) { wrap.innerHTML = "<div class='loading'>데이터 없음</div>"; return; }
     const cat = activeCat || Object.keys(data.categories)[0];
-    wrap.innerHTML = renderProductTableHtml((data.categories[cat]?.items || []).slice(0, 20));
+    wrap.innerHTML = renderProductTableHtml(pickGenderItems(data.categories[cat]).slice(0, 20));
     return;
   }
 
@@ -796,11 +812,13 @@ function renderRankTable() {
   let rows;
   if (isMusinsaPlatform() && cat !== "__all__") {
     const c = state.categoryPriceByGender?.categories?.[cat];
-    rows = (c?.items || []).slice(0, 20);
+    rows = pickGenderItems(c).slice(0, 20);
   } else {
     rows = (cat === "__all__" ? data.items : (data.categories?.[cat] || [])).slice(0, 20);
   }
-  wrap.innerHTML = renderProductTableHtml(rows);
+  const genderNote = (isMusinsaPlatform() && cat === "__all__" && rankGender() !== "all")
+    ? "<div class='muted-note' style='margin-bottom:6px;'>전체 카테고리는 성별 구분 데이터가 없어 전체 순위로 표시됩니다. 카테고리를 선택하면 성별 순위를 볼 수 있어요.</div>" : "";
+  wrap.innerHTML = genderNote + renderProductTableHtml(rows);
 }
 
 function renderProductTableHtml(rows) {
@@ -1370,6 +1388,12 @@ async function init() {
     document.querySelectorAll("#kw-tabs .tab-btn").forEach(b => b.classList.remove("active"));
     btn.classList.add("active");
     renderKeywords(btn.dataset.kw);
+  }));
+
+  document.querySelectorAll("#rank-gender-tabs .tab-btn").forEach(btn => btn.addEventListener("click", () => {
+    document.querySelectorAll("#rank-gender-tabs .tab-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderRankTable();
   }));
 
   document.querySelectorAll("#platform-tabs .tab-btn").forEach(btn => btn.addEventListener("click", () => {
