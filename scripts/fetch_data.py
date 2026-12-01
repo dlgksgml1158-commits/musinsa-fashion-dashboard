@@ -297,8 +297,8 @@ def fetch_category_price_by_gender():
             "male": _price_stats([i for i in items if i.get("displayGenderText") == "남성"]),
             "female": _price_stats([i for i in items if i.get("displayGenderText") == "여성"]),
             "items": normalized[:20],
-            "itemsMale": _regroup([i for i in normalized if i["displayGenderText"] in ("남성", "공용")]),
-            "itemsFemale": _regroup([i for i in normalized if i["displayGenderText"] in ("여성", "공용")]),
+            "itemsMale": _regroup([i for i in normalized if i["displayGenderText"] == "남성"]),
+            "itemsFemale": _regroup([i for i in normalized if i["displayGenderText"] == "여성"]),
         }
         time.sleep(0.5)
     return {"updatedAt": datetime.now(timezone.utc).isoformat(), "categories": categories}
@@ -315,8 +315,12 @@ def fetch_musinsa_sales_ranking(code, sort_code="SALE_ONE_WEEK_COUNT", size=30, 
     return data["data"]["list"]
 
 
-def _top_products(raw_items, code, label, limit=20):
-    products = [x for x in raw_items if x.get("goodsName")][:limit]
+def _top_products(raw_items, code, label, limit=20, gender_text=None):
+    products = [x for x in raw_items if x.get("goodsName")]
+    if gender_text:
+        # gf=M/F still mixes in 공용(unisex); keep only items labeled exactly 남성/여성.
+        products = [x for x in products if x.get("displayGenderText") == gender_text]
+    products = products[:limit]
     return [_normalize_item(it, i + 1, code, label) for i, it in enumerate(products)]
 
 
@@ -329,10 +333,11 @@ def fetch_category_sales_ranking():
         except Exception as e:
             print(f"failed sales ranking for {code}: {e}")
             continue
-        for key, gf in (("itemsMale", "M"), ("itemsFemale", "F")):
+        for key, gf, gender_text in (("itemsMale", "M", "남성"), ("itemsFemale", "F", "여성")):
             time.sleep(0.5)
             try:
-                entry[key] = _top_products(fetch_musinsa_sales_ranking(code, gf=gf), code, label)
+                raw = fetch_musinsa_sales_ranking(code, size=100, gf=gf)
+                entry[key] = _top_products(raw, code, label, gender_text=gender_text)
             except Exception as e:
                 print(f"failed sales ranking for {code} gf={gf}: {e}")
         categories[code] = entry

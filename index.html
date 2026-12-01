@@ -769,8 +769,13 @@ function rankGender() {
 
 function pickGenderItems(entry) {
   const g = rankGender();
-  const key = g === "male" ? "itemsMale" : g === "female" ? "itemsFemale" : "items";
-  return entry?.[key] || entry?.items || [];
+  if (g === "all") return entry?.items || [];
+  const key = g === "male" ? "itemsMale" : "itemsFemale";
+  const label = g === "male" ? "남성" : "여성";
+  // 성별 전용 목록이 없던 예전 데이터도 같은 기준으로 걸러지도록 항상 성별 표기로 다시 필터링한다.
+  return (entry?.[key] || entry?.items || [])
+    .filter(item => item.displayGenderText === label)
+    .map((item, i) => ({ ...item, rank: i + 1 }));
 }
 
 function renderCategoryTabs() {
