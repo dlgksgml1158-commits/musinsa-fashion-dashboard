@@ -297,9 +297,14 @@ def fetch_category_price_by_gender():
             "male": _price_stats([i for i in items if i.get("displayGenderText") == "남성"]),
             "female": _price_stats([i for i in items if i.get("displayGenderText") == "여성"]),
             "items": normalized[:20],
-            "itemsMale": _regroup([i for i in normalized if i["displayGenderText"] == "남성"]),
-            "itemsFemale": _regroup([i for i in normalized if i["displayGenderText"] == "여성"]),
         }
+        # 인기순(POPULAR)이 카테고리 페이지 기본 순서와 같다 — 성별 순위는 이 API로 20위까지 채운다.
+        for key, gf, gender_text in (("itemsMale", "M", "남성"), ("itemsFemale", "F", "여성")):
+            try:
+                categories[code][key] = fetch_gender_ranking(code, label, gf, gender_text, "POPULAR")
+            except Exception as e:
+                print(f"failed live gender ranking for {code} gf={gf}: {e}")
+            time.sleep(0.5)
         time.sleep(0.5)
     return {"updatedAt": datetime.now(timezone.utc).isoformat(), "categories": categories}
 
@@ -311,8 +316,23 @@ def fetch_musinsa_sales_ranking(code, sort_code="SALE_ONE_WEEK_COUNT", size=30, 
         "https://api.musinsa.com/api2/dp/v2/plp/goods"
         f"?gf={gf}&sortCode={sort_code}&category={code}&size={size}&testGroup=&caller=CATEGORY&page=1&seen=0&seenAds="
     )
-    data = fetch_json(url, headers=BROWSER_HEADERS)
-    return data["data"]["list"]
+    for attempt in range(3):
+        try:
+            data = fetch_json(url, headers=BROWSER_HEADERS)
+            return data["data"]["list"]
+        except urllib.error.HTTPError as e:
+            # 연속 요청 시 일시적으로 403/429가 나므로 잠시 쉬고 재시도한다.
+            if e.code not in (403, 429) or attempt == 2:
+                raise
+            time.sleep(5 * (attempt + 1))
+
+
+def fetch_gender_ranking(code, label, gf, gender_text, sort_code, limit=20):
+    # gf=M/F still mixes in 공용(unisex); keep only items labeled exactly 남성/여성.
+    # page 2+ is refused without a browser session, so this works within the top 100 only.
+    raw = fetch_musinsa_sales_ranking(code, sort_code=sort_code, size=100, gf=gf)
+    picked = [x for x in raw if x.get("goodsName") and x.get("displayGenderText") == gender_text]
+    return [_normalize_item(it, i + 1, code, label) for i, it in enumerate(picked[:limit])]
 
 
 def _top_products(raw_items, code, label, limit=20, gender_text=None):
@@ -336,8 +356,7 @@ def fetch_category_sales_ranking():
         for key, gf, gender_text in (("itemsMale", "M", "남성"), ("itemsFemale", "F", "여성")):
             time.sleep(0.5)
             try:
-                raw = fetch_musinsa_sales_ranking(code, size=100, gf=gf)
-                entry[key] = _top_products(raw, code, label, gender_text=gender_text)
+                entry[key] = fetch_gender_ranking(code, label, gf, gender_text, "SALE_ONE_WEEK_COUNT")
             except Exception as e:
                 print(f"failed sales ranking for {code} gf={gf}: {e}")
         categories[code] = entry
