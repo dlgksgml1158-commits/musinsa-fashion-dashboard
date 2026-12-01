@@ -134,7 +134,9 @@
   .news-item .meta { font-size: 11px; color: var(--text-muted); }
 
   .scroll-box { max-height: 340px; overflow-y: auto; overscroll-behavior: contain; }
-  #news-body { max-height: 300px; }
+  /* 카드 높이는 같은 줄의 다른 카드가 정하고(height:0), 목록은 남은 공간을 채운 뒤 넘치면 휠로 스크롤 */
+  #news-card { align-self: stretch; display: flex; flex-direction: column; }
+  #news-body { flex: 1 1 auto; height: 0; min-height: 240px; max-height: none; }
   #seasonal-trend-body { max-height: 220px; overflow-y: auto; overscroll-behavior: contain; }
   #season-color-palette {
     display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 8px; margin-bottom: 10px;
