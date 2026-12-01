@@ -1,49 +1,41 @@
 {
-  "updatedAt": "2026-12-01T00:29:12.381004+00:00",
+  "updatedAt": "2026-12-01T16:24:25.698839+00:00",
   "source": "네이버 날씨",
   "city": "서울",
   "current": {
-    "temp": 8.1,
+    "temp": 3.8,
     "weatherLabel": "맑음",
-    "feelsLike": 7.3,
-    "humidity": 87,
-    "windSpeed": 1.7
+    "feelsLike": 2.1,
+    "humidity": 44,
+    "windSpeed": 1.9
   },
   "week": {
-    "avgMax": 13,
-    "avgMin": 6,
+    "avgMax": 12,
+    "avgMin": 7,
     "rainDays": 4,
-    "summary": "2026-12-01 ~ 2026-12-07 서울 주간 날씨: 평균 최고 13°C, 최저 6°C. 비 오는 날 4일 포함."
+    "summary": "2026-12-02 ~ 2026-12-08 서울 주간 날씨: 평균 최고 12°C, 최저 7°C. 비 오는 날 4일 포함."
   },
   "days": [
     {
-      "date": "2026-12-01",
-      "dayLabel": "오늘",
-      "tMax": 12.0,
-      "tMin": 5.0,
-      "precipProb": 0,
-      "weatherLabel": "맑음"
-    },
-    {
       "date": "2026-12-02",
-      "dayLabel": "내일",
-      "tMax": 13.0,
-      "tMin": 2.0,
-      "precipProb": 40,
-      "weatherLabel": "흐림"
+      "dayLabel": "오늘",
+      "tMax": 14.0,
+      "tMin": 3.0,
+      "precipProb": 60,
+      "weatherLabel": "흐리고 한때 비"
     },
     {
       "date": "2026-12-03",
-      "dayLabel": "목",
+      "dayLabel": "내일",
       "tMax": 13.0,
-      "tMin": 9.0,
-      "precipProb": 0,
+      "tMin": 10.0,
+      "precipProb": 10,
       "weatherLabel": "맑음"
     },
     {
       "date": "2026-12-04",
       "dayLabel": "금",
-      "tMax": 13.0,
+      "tMax": 12.0,
       "tMin": 3.0,
       "precipProb": 10,
       "weatherLabel": "맑음"
@@ -51,8 +43,8 @@
     {
       "date": "2026-12-05",
       "dayLabel": "토",
-      "tMax": 14.0,
-      "tMin": 7.0,
+      "tMax": 12.0,
+      "tMin": 5.0,
       "precipProb": 60,
       "weatherLabel": "흐리고 비"
     },
@@ -60,7 +52,7 @@
       "date": "2026-12-06",
       "dayLabel": "일",
       "tMax": 14.0,
-      "tMin": 9.0,
+      "tMin": 10.0,
       "precipProb": 60,
       "weatherLabel": "흐리고 비"
     },
@@ -68,9 +60,17 @@
       "date": "2026-12-07",
       "dayLabel": "월",
       "tMax": 12.0,
-      "tMin": 8.0,
+      "tMin": 9.0,
       "precipProb": 60,
       "weatherLabel": "흐리고 비"
+    },
+    {
+      "date": "2026-12-08",
+      "dayLabel": "화",
+      "tMax": 10.0,
+      "tMin": 6.0,
+      "precipProb": 30,
+      "weatherLabel": "흐림"
     }
   ]
 }
