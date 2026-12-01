@@ -191,8 +191,9 @@
     cursor: pointer; white-space: nowrap;
   }
   .dropdown-select-item:hover { background: var(--gridline); }
-  #rank-gender-menu { min-width: 0; padding: 4px; border-radius: 10px; right: auto; left: 50%; transform: translateX(-50%); }
-  #rank-gender-menu .dropdown-select-item { font-size: 12.5px; padding: 6px 12px; border-radius: 6px; }
+  #rank-gender-menu, #rank-mode-menu { min-width: 0; padding: 4px; border-radius: 10px; right: auto; left: 50%; transform: translateX(-50%); }
+  #rank-gender-menu .dropdown-select-item, #rank-mode-menu .dropdown-select-item { font-size: 12.5px; padding: 6px 12px; border-radius: 6px; }
+  #rank-mode-menu .dropdown-select-item { white-space: normal; text-align: center; width: 96px; line-height: 1.35; }
   .dropdown-select-item.active { font-weight: 700; color: var(--series-blue); background: color-mix(in srgb, var(--series-blue) 10%, transparent); }
   .tab-btn {
     border: 1px solid var(--border); background: transparent; color: var(--text-secondary);
