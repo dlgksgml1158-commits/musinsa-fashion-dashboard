@@ -349,6 +349,63 @@ def fetch_category_sales_ranking():
     }
 
 
+RANKING_API_HEADERS = {
+    **BROWSER_HEADERS,
+    "Referer": "https://www.musinsa.com/",
+    "Accept": "application/json, text/plain, */*",
+    "Origin": "https://www.musinsa.com",
+}
+
+
+def fetch_musinsa_overall_ranking(gf, limit=30):
+    # musinsa.com 랭킹 페이지의 성별 필터와 같은 API: gf=A(전체)/M(남성)/F(여성), 전체 카테고리(000)·전체 연령대.
+    q = urllib.parse.urlencode({
+        "storeCode": "musinsa", "sectionId": "200", "gf": gf,
+        "categoryCode": "000", "ageBand": "AGE_BAND_ALL",
+    })
+    data = fetch_json(f"https://client.musinsa.com/api/home/web/v5/pans/ranking?{q}", headers=RANKING_API_HEADERS)
+    cols = [
+        item
+        for mod in data.get("data", {}).get("modules", [])
+        if mod.get("type") == "MULTICOLUMN"
+        for item in mod.get("items", [])
+        if item.get("type") == "PRODUCT_COLUMN"
+    ]
+    cols.sort(key=lambda x: x.get("image", {}).get("rank", 9999))
+    items = []
+    for col in cols:
+        info = col.get("info", {})
+        if not info.get("productName"):
+            continue
+        goods_no = str(col.get("id", ""))
+        final_price = info.get("finalPrice") or 0
+        discount = info.get("discountRatio") or 0
+        original = round(final_price / (1 - discount / 100)) if discount else final_price
+        items.append({
+            "rank": len(items) + 1,
+            "id": f"ms-{goods_no}",
+            "brand": info.get("brandName", ""),
+            "name": info.get("productName", ""),
+            "price": original,
+            "originalPrice": original,
+            "discountRate": discount,
+            "finalPrice": final_price,
+            "imgUrl": col.get("image", {}).get("url", ""),
+            "productUrl": col.get("link", {}).get("url") or f"https://www.musinsa.com/products/{goods_no}",
+        })
+        if len(items) >= limit:
+            break
+    return items
+
+
+def fetch_overall_ranking_by_gender():
+    result = {"updatedAt": datetime.now(timezone.utc).isoformat()}
+    for key, gf in (("items", "A"), ("itemsMale", "M"), ("itemsFemale", "F")):
+        result[key] = fetch_musinsa_overall_ranking(gf)
+        time.sleep(0.5)
+    return result
+
+
 ENTITY_MAP = {"&amp;": "&", "&lt;": "<", "&gt;": ">", "&quot;": '"', "&#39;": "'"}
 
 
@@ -726,6 +783,15 @@ def main():
         print("synced musinsa_category_sales_ranking.json")
     except Exception as e:
         print(f"failed musinsa_category_sales_ranking.json: {e}")
+
+    try:
+        overall = fetch_overall_ranking_by_gender()
+        (DATA_DIR / "musinsa_overall_by_gender.json").write_text(
+            json.dumps(overall, ensure_ascii=False, indent=2)
+        )
+        print("synced musinsa_overall_by_gender.json")
+    except Exception as e:
+        print(f"failed musinsa_overall_by_gender.json: {e}")
 
     (DATA_DIR / "meta.json").write_text(
         json.dumps({"updatedAt": datetime.now(timezone.utc).isoformat()}, ensure_ascii=False, indent=2)

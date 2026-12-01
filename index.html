@@ -831,12 +831,13 @@ function renderRankTable() {
   if (isMusinsaPlatform() && cat !== "__all__") {
     const c = state.categoryPriceByGender?.categories?.[cat];
     rows = pickGenderItems(c).slice(0, 20);
+  } else if (isMusinsaPlatform() && rankGender() !== "all" && state.overallByGender) {
+    // 전체 카테고리의 성별 순위는 무신사 랭킹 페이지의 성별 필터 결과를 그대로 사용한다.
+    rows = (state.overallByGender[rankGender() === "male" ? "itemsMale" : "itemsFemale"] || []).slice(0, 20);
   } else {
     rows = (cat === "__all__" ? data.items : (data.categories?.[cat] || [])).slice(0, 20);
   }
-  const genderNote = (isMusinsaPlatform() && cat === "__all__" && rankGender() !== "all")
-    ? "<div class='muted-note' style='margin-bottom:6px;'>전체 카테고리는 성별 구분 데이터가 없어 전체 순위로 표시됩니다. 카테고리를 선택하면 성별 순위를 볼 수 있어요.</div>" : "";
-  wrap.innerHTML = genderNote + renderProductTableHtml(rows);
+  wrap.innerHTML = renderProductTableHtml(rows);
 }
 
 function renderProductTableHtml(rows) {
@@ -1375,13 +1376,13 @@ async function init() {
   preventScrollChaining(document.getElementById("discount-list"));
   preventScrollChaining(document.getElementById("price-chart"));
 
-  const [musinsa, cm29, searchTrends, naverTrends, weather, news, discountNews, meta, categoryPriceByGender, categorySalesRanking, seasonalTrends] = await Promise.all([
+  const [musinsa, cm29, searchTrends, naverTrends, weather, news, discountNews, meta, categoryPriceByGender, categorySalesRanking, seasonalTrends, overallByGender] = await Promise.all([
     loadJson("musinsa.json"), loadJson("29cm.json"), loadJson("musinsa_search_trends.json"),
     loadJson("naver_trends.json"), loadJson("weather.json"), loadJson("fashion_news.json"), loadJson("discount_news.json"), loadJson("meta.json"),
     loadJson("musinsa_category_price_by_gender.json"), loadJson("musinsa_category_sales_ranking.json"),
-    loadJson("seasonal_trends.json"),
+    loadJson("seasonal_trends.json"), loadJson("musinsa_overall_by_gender.json"),
   ]);
-  Object.assign(state, { musinsa, cm29, searchTrends, naverTrends, weather, news, discountNews, categoryPriceByGender, categorySalesRanking, seasonalTrends });
+  Object.assign(state, { musinsa, cm29, searchTrends, naverTrends, weather, news, discountNews, categoryPriceByGender, categorySalesRanking, seasonalTrends, overallByGender });
 
   document.getElementById("updated-badge").textContent = meta ? `${timeAgo(meta.updatedAt)} 갱신` : "";
   renderWeather(weather);
