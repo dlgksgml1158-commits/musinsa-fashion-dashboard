@@ -392,26 +392,29 @@
 
   <div class="grid rank-and-brand-grid" style="margin-bottom:16px;">
     <div class="card">
-      <h2 id="rank-section-title" style="align-items:center;">
+      <h2 id="rank-section-title">
         실시간 랭킹
-        <div class="dropdown-select" id="rank-gender-dropdown" data-value="all">
-          <button type="button" class="dropdown-select-toggle" id="rank-gender-toggle">
-            <span id="rank-gender-label">전체</span>
-            <span class="dropdown-chevron">⌄</span>
-          </button>
-          <div class="dropdown-select-menu" id="rank-gender-menu" hidden>
-            <button type="button" class="dropdown-select-item active" data-value="all">전체</button>
-            <button type="button" class="dropdown-select-item" data-value="male">남자</button>
-            <button type="button" class="dropdown-select-item" data-value="female">여자</button>
-          </div>
-        </div>
       </h2>
       <div style="display:flex; align-items:flex-start; gap:8px;">
       <div class="tabs" id="platform-tabs">
         <button class="tab-btn active" data-platform="musinsa">무신사</button>
         <button class="tab-btn" data-platform="29cm">29CM</button>
       </div>
-      <div style="margin-left:auto; padding-top:6px;">
+      <div style="margin-left:auto; padding-top:6px; display:flex; align-items:center; gap:8px;">
+        <span id="rank-gender-wrap" style="display:inline-flex; align-items:center; gap:8px;">
+          <div class="dropdown-select" id="rank-gender-dropdown" data-value="all">
+            <button type="button" class="dropdown-select-toggle" id="rank-gender-toggle">
+              <span id="rank-gender-label">전체</span>
+              <span class="dropdown-chevron">⌄</span>
+            </button>
+            <div class="dropdown-select-menu" id="rank-gender-menu" hidden>
+              <button type="button" class="dropdown-select-item active" data-value="all">전체</button>
+              <button type="button" class="dropdown-select-item" data-value="male">남자</button>
+              <button type="button" class="dropdown-select-item" data-value="female">여자</button>
+            </div>
+          </div>
+          <span style="color:var(--text-muted); font-size:13px;">/</span>
+        </span>
           <div class="dropdown-select" id="rank-mode-dropdown" data-value="live">
             <button type="button" class="dropdown-select-toggle" id="rank-mode-toggle">
               <span id="rank-mode-label">실시간 순위</span>
@@ -775,7 +778,7 @@ function pickGenderItems(entry) {
 function renderCategoryTabs() {
   const el = document.getElementById("category-tabs");
   document.getElementById("platform-tabs").style.display = isSalesMode() ? "none" : "";
-  document.getElementById("rank-gender-dropdown").style.display = (isSalesMode() || isMusinsaPlatform()) ? "" : "none";
+  document.getElementById("rank-gender-wrap").style.display = (isSalesMode() || isMusinsaPlatform()) ? "" : "none";
   let codes, labelOf;
   if (isSalesMode()) {
     const cats = state.categorySalesRanking?.categories || {};
