@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-04T12:59:51.233834+00:00",
+  "updatedAt": "2026-12-04T21:24:58.177463+00:00",
   "popular": [
     {
       "rank": 1,
-      "keyword": "경량패딩",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 2,
       "keyword": "니트",
       "rankIncrement": 0
     },
     {
+      "rank": 2,
+      "keyword": "경량패딩",
+      "rankIncrement": 1
+    },
+    {
       "rank": 3,
       "keyword": "패딩",
-      "rankIncrement": 0
+      "rankIncrement": -1
     },
     {
       "rank": 4,
@@ -24,27 +24,27 @@
     {
       "rank": 5,
       "keyword": "어그",
-      "rankIncrement": 0
+      "rankIncrement": 5
     },
     {
       "rank": 6,
-      "keyword": "코트",
-      "rankIncrement": 0
+      "keyword": "후드집업",
+      "rankIncrement": 1
     },
     {
       "rank": 7,
-      "keyword": "맨투맨",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 8,
-      "keyword": "후드집업",
+      "keyword": "무스탕",
       "rankIncrement": 2
     },
     {
-      "rank": 9,
+      "rank": 8,
       "keyword": "바지",
-      "rankIncrement": 0
+      "rankIncrement": -2
+    },
+    {
+      "rank": 9,
+      "keyword": "코트",
+      "rankIncrement": -4
     },
     {
       "rank": 10,
@@ -55,53 +55,53 @@
   "rising": [
     {
       "rank": 1,
-      "keyword": "이미스",
-      "rankIncrement": 114
+      "keyword": "레그워머",
+      "rankIncrement": 106
     },
     {
       "rank": 2,
-      "keyword": "마리떼",
-      "rankIncrement": 140
+      "keyword": "카시오",
+      "rankIncrement": 105
     },
     {
       "rank": 3,
-      "keyword": "스웨트팬츠",
-      "rankIncrement": 115
+      "keyword": "라코스테",
+      "rankIncrement": 333
     },
     {
       "rank": 4,
-      "keyword": "와이드 슬랙스",
-      "rankIncrement": 121
+      "keyword": "로맨틱무브",
+      "rankIncrement": 143
     },
     {
       "rank": 5,
-      "keyword": "슈프림",
-      "rankIncrement": 197
+      "keyword": "블랙야크",
+      "rankIncrement": 356
     },
     {
       "rank": 6,
-      "keyword": "에잇세컨즈",
-      "rankIncrement": 128
+      "keyword": "스커트",
+      "rankIncrement": 370
     },
     {
       "rank": 7,
-      "keyword": "아이더",
-      "rankIncrement": 102
+      "keyword": "레더자켓",
+      "rankIncrement": 165
     },
     {
       "rank": 8,
-      "keyword": "스탠드오일",
-      "rankIncrement": 195
+      "keyword": "나일론 팬츠",
+      "rankIncrement": 445
     },
     {
       "rank": 9,
-      "keyword": "뽀글이",
-      "rankIncrement": 112
+      "keyword": "포터리",
+      "rankIncrement": 200
     },
     {
       "rank": 10,
-      "keyword": "치이카와",
-      "rankIncrement": 149
+      "keyword": "레이어드",
+      "rankIncrement": 208
     }
   ]
 }
