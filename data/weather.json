@@ -1,40 +1,32 @@
 {
-  "updatedAt": "2026-12-05T08:06:52.476831+00:00",
+  "updatedAt": "2026-12-05T17:19:30.606992+00:00",
   "source": "네이버 날씨",
   "city": "서울",
   "current": {
-    "temp": 6.5,
+    "temp": 8.7,
     "weatherLabel": "비",
-    "feelsLike": 3.1,
-    "humidity": 100,
-    "windSpeed": 5.3
+    "feelsLike": 7.1,
+    "humidity": 96,
+    "windSpeed": 2.8
   },
   "week": {
-    "avgMax": 11,
-    "avgMin": 7,
-    "rainDays": 5,
-    "summary": "2026-12-05 ~ 2026-12-11 서울 주간 날씨: 평균 최고 11°C, 최저 7°C. 비 오는 날 5일 포함."
+    "avgMax": 10,
+    "avgMin": 6,
+    "rainDays": 4,
+    "summary": "2026-12-06 ~ 2026-12-12 서울 주간 날씨: 평균 최고 10°C, 최저 6°C. 비 오는 날 4일 포함."
   },
   "days": [
     {
-      "date": "2026-12-05",
-      "dayLabel": "오늘",
-      "tMax": 10.0,
-      "tMin": 6.0,
-      "precipProb": 90,
-      "weatherLabel": "흐리고 비"
-    },
-    {
       "date": "2026-12-06",
-      "dayLabel": "내일",
+      "dayLabel": "오늘",
       "tMax": 15.0,
-      "tMin": 10.0,
+      "tMin": 9.0,
       "precipProb": 60,
       "weatherLabel": "흐리고 가끔 비"
     },
     {
       "date": "2026-12-07",
-      "dayLabel": "월",
+      "dayLabel": "내일",
       "tMax": 12.0,
       "tMin": 10.0,
       "precipProb": 60,
@@ -43,15 +35,15 @@
     {
       "date": "2026-12-08",
       "dayLabel": "화",
-      "tMax": 12.0,
+      "tMax": 10.0,
       "tMin": 8.0,
       "precipProb": 60,
-      "weatherLabel": "흐리고 비"
+      "weatherLabel": "흐리고 한때 비"
     },
     {
       "date": "2026-12-09",
       "dayLabel": "수",
-      "tMax": 9.0,
+      "tMax": 8.0,
       "tMin": 6.0,
       "precipProb": 60,
       "weatherLabel": "흐리고 비"
@@ -59,7 +51,7 @@
     {
       "date": "2026-12-10",
       "dayLabel": "목",
-      "tMax": 9.0,
+      "tMax": 8.0,
       "tMin": 4.0,
       "precipProb": 30,
       "weatherLabel": "흐림"
@@ -71,6 +63,14 @@
       "tMin": 3.0,
       "precipProb": 10,
       "weatherLabel": "흐림"
+    },
+    {
+      "date": "2026-12-12",
+      "dayLabel": "토",
+      "tMax": 9.0,
+      "tMin": 3.0,
+      "precipProb": 10,
+      "weatherLabel": "구름많음"
     }
   ]
 }

@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-05T08:07:48.454237+00:00",
+  "updatedAt": "2026-12-05T17:20:22.847576+00:00",
   "categories": {
     "001001": {
       "label": "반소매 티셔츠",
       "all": {
-        "avg": 34950,
+        "avg": 34367,
         "min": 10990,
         "max": 119200,
         "count": 60
       },
       "male": {
-        "avg": 41760,
+        "avg": 41235,
         "min": 10990,
         "max": 119200,
         "count": 28
       },
       "female": {
-        "avg": 27978,
+        "avg": 26964,
         "min": 12610,
         "max": 49990,
         "count": 20
@@ -29,8 +29,8 @@
           "name": "에센셜 3-스트라이프 슬림 베이비 티셔츠 JC8325",
           "price": 39000,
           "originalPrice": 39000,
-          "discountRate": 0,
-          "finalPrice": 39000,
+          "discountRate": 52,
+          "finalPrice": 18720,
           "category": "001001",
           "categoryLabel": "반소매 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812499/7812499_17949834155235_500.jpg",
@@ -119,8 +119,8 @@
           "name": "퓨처 아이콘 3S 티셔츠 JJ4159",
           "price": 49000,
           "originalPrice": 49000,
-          "discountRate": 0,
-          "finalPrice": 49000,
+          "discountRate": 30,
+          "finalPrice": 34300,
           "category": "001001",
           "categoryLabel": "반소매 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812432/7812432_17949834917071_500.jpg",
@@ -331,8 +331,8 @@
           "name": "퓨처 아이콘 3S 티셔츠 JJ4159",
           "price": 49000,
           "originalPrice": 49000,
-          "discountRate": 0,
-          "finalPrice": 49000,
+          "discountRate": 30,
+          "finalPrice": 34300,
           "category": "001001",
           "categoryLabel": "반소매 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812432/7812432_17949834917071_500.jpg",
@@ -633,8 +633,8 @@
           "name": "에센셜 3-스트라이프 슬림 베이비 티셔츠 JC8325",
           "price": 39000,
           "originalPrice": 39000,
-          "discountRate": 0,
-          "finalPrice": 39000,
+          "discountRate": 52,
+          "finalPrice": 18720,
           "category": "001001",
           "categoryLabel": "반소매 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812499/7812499_17949834155235_500.jpg",
@@ -931,22 +931,22 @@
     "001010": {
       "label": "긴소매 티셔츠",
       "all": {
-        "avg": 55650,
+        "avg": 55973,
         "min": 15680,
         "max": 179550,
         "count": 60
       },
       "male": {
-        "avg": 65069,
+        "avg": 65426,
         "min": 27500,
         "max": 179550,
-        "count": 10
+        "count": 11
       },
       "female": {
-        "avg": 55012,
+        "avg": 55134,
         "min": 15680,
         "max": 179000,
-        "count": 45
+        "count": 44
       },
       "items": [
         {
@@ -1858,19 +1858,19 @@
     "001005": {
       "label": "맨투맨/스웨트",
       "all": {
-        "avg": 65648,
+        "avg": 63874,
         "min": 19960,
         "max": 599000,
         "count": 60
       },
       "male": {
-        "avg": 90301,
+        "avg": 88982,
         "min": 26910,
         "max": 599000,
-        "count": 14
+        "count": 13
       },
       "female": {
-        "avg": 56633,
+        "avg": 51537,
         "min": 21000,
         "max": 113050,
         "count": 31
@@ -1893,21 +1893,6 @@
         },
         {
           "rank": 2,
-          "id": "ms-7812278",
-          "brand": "아디다스",
-          "name": "3스트라이프 플리스 오버사이즈 스웨트셔츠",
-          "price": 79000,
-          "originalPrice": 79000,
-          "discountRate": 0,
-          "finalPrice": 79000,
-          "category": "001005",
-          "categoryLabel": "맨투맨/스웨트",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812278/7812278_17949836011288_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/7812278",
-          "displayGenderText": "여성"
-        },
-        {
-          "rank": 3,
           "id": "ms-7804781",
           "brand": "꼼파뇨",
           "name": "헤리티지 홀스 피그먼트 하프 집업 스모크블랙",
@@ -1922,7 +1907,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 4,
+          "rank": 3,
           "id": "ms-7683933",
           "brand": "페이지플린",
           "name": "패치 플리스 반집업 티셔츠_S6DTS003A",
@@ -1937,7 +1922,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "id": "ms-7725992",
           "brand": "카고브로스 포 우먼",
           "name": "[기모선택] 빈티지 어센틱 로고 맨투맨 (네이비)",
@@ -1952,7 +1937,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "id": "ms-7688764",
           "brand": "노디",
           "name": "두두 차이니즈 칼라 풀오버",
@@ -1967,14 +1952,14 @@
           "displayGenderText": "공용"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "id": "ms-7812272",
           "brand": "아디다스",
           "name": "Essentials Small Logo Feel Cozy 스웨트셔츠 IX7943",
           "price": 59000,
           "originalPrice": 59000,
-          "discountRate": 0,
-          "finalPrice": 59000,
+          "discountRate": 20,
+          "finalPrice": 47200,
           "category": "001005",
           "categoryLabel": "맨투맨/스웨트",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812272/7812272_17949836109884_500.jpg",
@@ -1982,7 +1967,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "id": "ms-7858989",
           "brand": "앤드어게인",
           "name": "스트라이프 헤비 플리스 풀오버 (그레이/퍼플",
@@ -1997,7 +1982,7 @@
           "displayGenderText": ""
         },
         {
-          "rank": 9,
+          "rank": 8,
           "id": "ms-7658382",
           "brand": "엠블러",
           "name": "Starry Kitten 자수 맨투맨 티셔츠 AMM1420 (네이비)",
@@ -2012,7 +1997,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "id": "ms-7708111",
           "brand": "유니온스튜디오",
           "name": "[헤비기모] 로프트 세미크롭 루즈핏 기모 스웨트 하프집업 ( 블랙 )",
@@ -2027,7 +2012,7 @@
           "displayGenderText": "공용"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "id": "ms-7804784",
           "brand": "꼼파뇨",
           "name": "체크 포니 아플리케 자수 하프 집업 그레이",
@@ -2042,7 +2027,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "id": "ms-7560930",
           "brand": "레터프롬문",
           "name": "더블 브이넥 레이어드 스웻셔츠 ( 플럼 )",
@@ -2057,7 +2042,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "id": "ms-7681821",
           "brand": "브렌슨",
           "name": "피치드 기모 레글런 스웨트 셔츠 ( 더스티 블루 )",
@@ -2072,7 +2057,7 @@
           "displayGenderText": "공용"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "id": "ms-7657757",
           "brand": "엠블러",
           "name": "Vintage Stripes 그래픽 맨투맨 티셔츠 AMM1417 (다크브라운)",
@@ -2087,7 +2072,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "id": "ms-7698860",
           "brand": "젠프리",
           "name": "아카이브 홀스 오버핏 맨투맨ge0124",
@@ -2102,7 +2087,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "id": "ms-6966980",
           "brand": "어프레쉬",
           "name": "[어프레쉬 X 백란] 와플 플리스 스냅 풀오버_4color",
@@ -2117,7 +2102,7 @@
           "displayGenderText": "공용"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "ms-7675619",
           "brand": "이지스티치",
           "name": "다이렉션 기모 맨투맨 티셔츠 5COLOR",
@@ -2132,7 +2117,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "id": "ms-7718438",
           "brand": "시그니처",
           "name": "플리스 하프 스냅 풀오버[블랙]",
@@ -2147,14 +2132,14 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "id": "ms-7812276",
           "brand": "아디다스",
           "name": "W 3S FL OS SWT HZ5759",
           "price": 79000,
           "originalPrice": 79000,
-          "discountRate": 0,
-          "finalPrice": 79000,
+          "discountRate": 36,
+          "finalPrice": 50560,
           "category": "001005",
           "categoryLabel": "맨투맨/스웨트",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812276/7812276_17948937584082_500.jpg",
@@ -2162,19 +2147,34 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "id": "ms-7812281",
           "brand": "아디다스",
           "name": "에센셜 3-스트라이프 쿼터 지퍼 스웨트셔츠 IY4238",
           "price": 79000,
           "originalPrice": 79000,
-          "discountRate": 0,
-          "finalPrice": 79000,
+          "discountRate": 52,
+          "finalPrice": 37920,
           "category": "001005",
           "categoryLabel": "맨투맨/스웨트",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812281/7812281_17949835951520_500.jpg",
           "productUrl": "https://www.musinsa.com/products/7812281",
           "displayGenderText": "여성"
+        },
+        {
+          "rank": 20,
+          "id": "ms-7707958",
+          "brand": "무센트",
+          "name": "레센 사이드 래더패치 맨투맨 남녀공용",
+          "price": 65000,
+          "originalPrice": 65000,
+          "discountRate": 51,
+          "finalPrice": 31920,
+          "category": "001005",
+          "categoryLabel": "맨투맨/스웨트",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7707958/7707958_17937824641788_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/7707958",
+          "displayGenderText": "공용"
         }
       ],
       "itemsMale": [
@@ -2225,21 +2225,6 @@
         },
         {
           "rank": 4,
-          "id": "ms-5529591",
-          "brand": "노스페이스",
-          "name": "NM5MR57L 알바니 EX 크루넥 DARK_BROWN",
-          "price": 118000,
-          "originalPrice": 118000,
-          "discountRate": 46,
-          "finalPrice": 63200,
-          "category": "001005",
-          "categoryLabel": "맨투맨/스웨트",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20250925/5529591/5529591_17828857301654_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/5529591",
-          "displayGenderText": "남성"
-        },
-        {
-          "rank": 5,
           "id": "ms-7698694",
           "brand": "레이지메리",
           "name": "스튜디오 오버핏 쭈리 맨투맨 4컬러",
@@ -2254,7 +2239,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "id": "ms-7820176",
           "brand": "어프레쉬",
           "name": "[기모] 워시드 피그먼트 머슬핏 맨투맨_2color",
@@ -2269,7 +2254,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "id": "ms-7345526",
           "brand": "빈트릴",
           "name": "아카이브 하프 집업 맨투맨(블랙)",
@@ -2284,7 +2269,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "id": "ms-4316115",
           "brand": "세컨모놀로그",
           "name": "코만도 워시드 피그먼트 스웻셔츠 [DGRAY]_SETS041DGRAY",
@@ -2299,7 +2284,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "id": "ms-7718439",
           "brand": "시그니처",
           "name": "플리스 하프 스냅 풀오버[그레이]",
@@ -2314,14 +2299,14 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "id": "ms-6929346",
           "brand": "아디다스",
           "name": "트레포일 에센셜 크루 스웨트셔츠 JW3525",
           "price": 79000,
           "originalPrice": 79000,
-          "discountRate": 0,
-          "finalPrice": 79000,
+          "discountRate": 20,
+          "finalPrice": 63200,
           "category": "001005",
           "categoryLabel": "맨투맨/스웨트",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260727/6929346/6929346_17852204593084_500.jpg",
@@ -2329,14 +2314,14 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "id": "ms-7822758",
           "brand": "아디다스",
           "name": "에센셜 엠브로이더드 스몰 로고 스웨트셔츠 GK9118",
           "price": 79000,
           "originalPrice": 79000,
-          "discountRate": 0,
-          "finalPrice": 79000,
+          "discountRate": 36,
+          "finalPrice": 50560,
           "category": "001005",
           "categoryLabel": "맨투맨/스웨트",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7822758/7822758_17949847161852_500.jpg",
@@ -2344,7 +2329,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "id": "ms-7773502",
           "brand": "폴로 랄프 로렌",
           "name": "남성 릴렉스핏 폴로 스포츠 풀오버(MNPOKNI16825425800)",
@@ -2359,7 +2344,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "id": "ms-7274502",
           "brand": "르아르",
           "name": "투톤 배색 크루넥 맨투맨 [그레이]",
@@ -2374,7 +2359,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "id": "ms-4555928",
           "brand": "챔피온",
           "name": "슈퍼 플리스 자카드 립 크루넥 스웨트셔츠 Normal Grey",
@@ -2389,7 +2374,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "id": "ms-1623089",
           "brand": "마하그리드",
           "name": "ORIGIN LOGO CREWNECK CHARCOAL(MG2BSMM485A)",
@@ -2404,7 +2389,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "id": "ms-7675659",
           "brand": "이지스티치",
           "name": "빅ESTC 기모 맨투맨 티셔츠 5COLOR",
@@ -2419,7 +2404,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "ms-1569887",
           "brand": "언리미트",
           "name": "Rubber Crewneck (U24DTTS466)",
@@ -2434,7 +2419,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "id": "ms-7127658",
           "brand": "아웃스탠딩",
           "name": "MIL SWEAT(ROCKETEERS)_CHARCOAL",
@@ -2449,7 +2434,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "id": "ms-7347290",
           "brand": "볼컴",
           "name": "선셋 레인보우 맨투맨(네이비)",
@@ -2464,7 +2449,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "id": "ms-3840763",
           "brand": "유니폼브릿지",
           "name": "552nd sqdn. sweatshirt 8% melange",
@@ -2476,6 +2461,21 @@
           "categoryLabel": "맨투맨/스웨트",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20240201/3840763/3840763_17083377057061_500.jpg",
           "productUrl": "https://www.musinsa.com/products/3840763",
+          "displayGenderText": "남성"
+        },
+        {
+          "rank": 20,
+          "id": "ms-7345252",
+          "brand": "빈트릴",
+          "name": "스노우 워싱 맨투맨(차콜)",
+          "price": 98000,
+          "originalPrice": 98000,
+          "discountRate": 30,
+          "finalPrice": 68600,
+          "category": "001005",
+          "categoryLabel": "맨투맨/스웨트",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20260916/7345252/7345252_17930033222130_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/7345252",
           "displayGenderText": "남성"
         }
       ],
@@ -2497,21 +2497,6 @@
         },
         {
           "rank": 2,
-          "id": "ms-7812278",
-          "brand": "아디다스",
-          "name": "3스트라이프 플리스 오버사이즈 스웨트셔츠",
-          "price": 79000,
-          "originalPrice": 79000,
-          "discountRate": 0,
-          "finalPrice": 79000,
-          "category": "001005",
-          "categoryLabel": "맨투맨/스웨트",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812278/7812278_17949836011288_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/7812278",
-          "displayGenderText": "여성"
-        },
-        {
-          "rank": 3,
           "id": "ms-7804781",
           "brand": "꼼파뇨",
           "name": "헤리티지 홀스 피그먼트 하프 집업 스모크블랙",
@@ -2526,7 +2511,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 4,
+          "rank": 3,
           "id": "ms-7683933",
           "brand": "페이지플린",
           "name": "패치 플리스 반집업 티셔츠_S6DTS003A",
@@ -2541,7 +2526,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "id": "ms-7725992",
           "brand": "카고브로스 포 우먼",
           "name": "[기모선택] 빈티지 어센틱 로고 맨투맨 (네이비)",
@@ -2556,14 +2541,14 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "id": "ms-7812272",
           "brand": "아디다스",
           "name": "Essentials Small Logo Feel Cozy 스웨트셔츠 IX7943",
           "price": 59000,
           "originalPrice": 59000,
-          "discountRate": 0,
-          "finalPrice": 59000,
+          "discountRate": 20,
+          "finalPrice": 47200,
           "category": "001005",
           "categoryLabel": "맨투맨/스웨트",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812272/7812272_17949836109884_500.jpg",
@@ -2571,7 +2556,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "id": "ms-7658382",
           "brand": "엠블러",
           "name": "Starry Kitten 자수 맨투맨 티셔츠 AMM1420 (네이비)",
@@ -2586,7 +2571,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "id": "ms-7804784",
           "brand": "꼼파뇨",
           "name": "체크 포니 아플리케 자수 하프 집업 그레이",
@@ -2601,7 +2586,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "id": "ms-7560930",
           "brand": "레터프롬문",
           "name": "더블 브이넥 레이어드 스웻셔츠 ( 플럼 )",
@@ -2616,7 +2601,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "id": "ms-7657757",
           "brand": "엠블러",
           "name": "Vintage Stripes 그래픽 맨투맨 티셔츠 AMM1417 (다크브라운)",
@@ -2631,7 +2616,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "id": "ms-7698860",
           "brand": "젠프리",
           "name": "아카이브 홀스 오버핏 맨투맨ge0124",
@@ -2646,14 +2631,14 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "id": "ms-7812276",
           "brand": "아디다스",
           "name": "W 3S FL OS SWT HZ5759",
           "price": 79000,
           "originalPrice": 79000,
-          "discountRate": 0,
-          "finalPrice": 79000,
+          "discountRate": 36,
+          "finalPrice": 50560,
           "category": "001005",
           "categoryLabel": "맨투맨/스웨트",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812276/7812276_17948937584082_500.jpg",
@@ -2661,14 +2646,14 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "id": "ms-7812281",
           "brand": "아디다스",
           "name": "에센셜 3-스트라이프 쿼터 지퍼 스웨트셔츠 IY4238",
           "price": 79000,
           "originalPrice": 79000,
-          "discountRate": 0,
-          "finalPrice": 79000,
+          "discountRate": 52,
+          "finalPrice": 37920,
           "category": "001005",
           "categoryLabel": "맨투맨/스웨트",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812281/7812281_17949835951520_500.jpg",
@@ -2676,7 +2661,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "id": "ms-7560929",
           "brand": "레터프롬문",
           "name": "더블 브이넥 레이어드 스웻셔츠 ( 네이비 )",
@@ -2691,7 +2676,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "id": "ms-7850626",
           "brand": "헤인트",
           "name": "ELSOM SHERPA HALF ZIP ANORAK 3COL_DEEP PINK",
@@ -2706,7 +2691,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "id": "ms-7683684",
           "brand": "오오엠엘",
           "name": "플라워 하프넥 플리스 스웻셔츠 네이비",
@@ -2721,7 +2706,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "ms-3804306",
           "brand": "코드그라피",
           "name": "[기본 or 배색 선택] (우먼) WAVE 로고 크롭 맨투맨_6color",
@@ -2736,7 +2721,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "id": "ms-5931707",
           "brand": "라이크더모스트",
           "name": "스트라이프 헨리넥 오버핏 롱슬리브 맨투맨_핑크",
@@ -2751,14 +2736,14 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "id": "ms-7812301",
           "brand": "아디다스",
           "name": "에센셜 3-스트라이프 쿼터 지퍼 스웨트셔츠 IC8780",
           "price": 79000,
           "originalPrice": 79000,
-          "discountRate": 0,
-          "finalPrice": 79000,
+          "discountRate": 52,
+          "finalPrice": 37920,
           "category": "001005",
           "categoryLabel": "맨투맨/스웨트",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812301/7812301_17949835595297_500.jpg",
@@ -2766,7 +2751,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "id": "ms-4319907",
           "brand": "모즈모즈",
           "name": "테리 기모 피그먼트 프리덤 오버핏 맨투맨 블랙",
@@ -2779,13 +2764,28 @@
           "imgUrl": "https://image.msscdn.net/images/goods_img/20240812/4319907/4319907_17883320924550_500.jpg",
           "productUrl": "https://www.musinsa.com/products/4319907",
           "displayGenderText": "여성"
+        },
+        {
+          "rank": 20,
+          "id": "ms-7658910",
+          "brand": "엠블러",
+          "name": "Eheh Bird Lettering 자수 맨투맨 티셔츠 AMM1423 (네이비)",
+          "price": 40900,
+          "originalPrice": 40900,
+          "discountRate": 0,
+          "finalPrice": 40900,
+          "category": "001005",
+          "categoryLabel": "맨투맨/스웨트",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20261029/7658910/7658910_17942972199214_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/7658910",
+          "displayGenderText": "여성"
         }
       ]
     },
     "001004": {
       "label": "후드 티셔츠",
       "all": {
-        "avg": 72725,
+        "avg": 70545,
         "min": 22200,
         "max": 189050,
         "count": 60
@@ -2797,7 +2797,7 @@
         "count": 15
       },
       "female": {
-        "avg": 70888,
+        "avg": 65857,
         "min": 22200,
         "max": 189050,
         "count": 26
@@ -3579,8 +3579,8 @@
           "name": "애시드 워시 크롭 후디 IW5492",
           "price": 109000,
           "originalPrice": 109000,
-          "discountRate": 0,
-          "finalPrice": 109000,
+          "discountRate": 60,
+          "finalPrice": 43600,
           "category": "001004",
           "categoryLabel": "후드 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7814166/7814166_17949829569876_500.jpg",
@@ -3654,8 +3654,8 @@
           "name": "애시드 워시 크롭 후디 JJ0333",
           "price": 109000,
           "originalPrice": 109000,
-          "discountRate": 0,
-          "finalPrice": 109000,
+          "discountRate": 60,
+          "finalPrice": 43600,
           "category": "001004",
           "categoryLabel": "후드 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7814172/7814172_17949829267451_500.jpg",
@@ -3712,7 +3712,7 @@
     "001002": {
       "label": "셔츠/블라우스",
       "all": {
-        "avg": 57665,
+        "avg": 57740,
         "min": 17920,
         "max": 189000,
         "count": 60
@@ -3724,7 +3724,7 @@
         "count": 26
       },
       "female": {
-        "avg": 51578,
+        "avg": 51739,
         "min": 17920,
         "max": 108800,
         "count": 28
@@ -4639,7 +4639,7 @@
     "001006": {
       "label": "니트/스웨터",
       "all": {
-        "avg": 64852,
+        "avg": 64709,
         "min": 21800,
         "max": 188100,
         "count": 60
@@ -4651,7 +4651,7 @@
         "count": 9
       },
       "female": {
-        "avg": 62486,
+        "avg": 62304,
         "min": 24220,
         "max": 148000,
         "count": 47
@@ -4724,8 +4724,8 @@
           "name": "알파카 래글런 울 니트 ( 스카이블루 )",
           "price": 114000,
           "originalPrice": 114000,
-          "discountRate": 25,
-          "finalPrice": 85500,
+          "discountRate": 29,
+          "finalPrice": 81220,
           "category": "001006",
           "categoryLabel": "니트/스웨터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261020/7560933/7560933_17955705507655_500.jpg",
@@ -4919,8 +4919,8 @@
           "name": "알파카 래글런 울 니트 ( 핑크 )",
           "price": 114000,
           "originalPrice": 114000,
-          "discountRate": 25,
-          "finalPrice": 85500,
+          "discountRate": 29,
+          "finalPrice": 81220,
           "category": "001006",
           "categoryLabel": "니트/스웨터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261020/7560934/7560934_17941854421694_500.jpg",
@@ -5328,8 +5328,8 @@
           "name": "알파카 래글런 울 니트 ( 스카이블루 )",
           "price": 114000,
           "originalPrice": 114000,
-          "discountRate": 25,
-          "finalPrice": 85500,
+          "discountRate": 29,
+          "finalPrice": 81220,
           "category": "001006",
           "categoryLabel": "니트/스웨터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261020/7560933/7560933_17955705507655_500.jpg",
@@ -5508,8 +5508,8 @@
           "name": "알파카 래글런 울 니트 ( 핑크 )",
           "price": 114000,
           "originalPrice": 114000,
-          "discountRate": 25,
-          "finalPrice": 85500,
+          "discountRate": 29,
+          "finalPrice": 81220,
           "category": "001006",
           "categoryLabel": "니트/스웨터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261020/7560934/7560934_17941854421694_500.jpg",
@@ -5566,19 +5566,19 @@
     "002": {
       "label": "아우터",
       "all": {
-        "avg": 205597,
+        "avg": 202618,
         "min": 39920,
         "max": 1600180,
         "count": 60
       },
       "male": {
-        "avg": 236375,
+        "avg": 234699,
         "min": 49580,
         "max": 783200,
         "count": 17
       },
       "female": {
-        "avg": 219326,
+        "avg": 215033,
         "min": 39920,
         "max": 1600180,
         "count": 35
@@ -5651,8 +5651,8 @@
           "name": "PF 숏 다운 푸퍼 W KV2678",
           "price": 289000,
           "originalPrice": 289000,
-          "discountRate": 0,
-          "finalPrice": 289000,
+          "discountRate": 52,
+          "finalPrice": 138720,
           "category": "002",
           "categoryLabel": "아우터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7814311/7814311_17949828564445_500.jpg",
@@ -6028,8 +6028,8 @@
           "name": "소프트 럭스 트랙 탑 KF0347",
           "price": 95000,
           "originalPrice": 95000,
-          "discountRate": 0,
-          "finalPrice": 95000,
+          "discountRate": 30,
+          "finalPrice": 66500,
           "category": "002",
           "categoryLabel": "아우터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812417/7812417_17948942031386_500.jpg",
@@ -6225,8 +6225,8 @@
           "name": "PF 숏 다운 푸퍼 W KV2678",
           "price": 289000,
           "originalPrice": 289000,
-          "discountRate": 0,
-          "finalPrice": 289000,
+          "discountRate": 52,
+          "finalPrice": 138720,
           "category": "002",
           "categoryLabel": "아우터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7814311/7814311_17949828564445_500.jpg",
@@ -6493,7 +6493,7 @@
     "003002": {
       "label": "데님 팬츠",
       "all": {
-        "avg": 71232,
+        "avg": 71238,
         "min": 26650,
         "max": 188100,
         "count": 60
@@ -6505,7 +6505,7 @@
         "count": 21
       },
       "female": {
-        "avg": 59908,
+        "avg": 59921,
         "min": 26650,
         "max": 143400,
         "count": 32
@@ -7408,7 +7408,7 @@
           "price": 59000,
           "originalPrice": 59000,
           "discountRate": 42,
-          "finalPrice": 34020,
+          "finalPrice": 34420,
           "category": "003002",
           "categoryLabel": "데님 팬츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20220915/2796118/2796118_17809663324954_500.jpg",
@@ -8347,20 +8347,20 @@
     "003004": {
       "label": "트레이닝/조거",
       "all": {
-        "avg": 57887,
+        "avg": 55813,
         "min": 14710,
         "max": 150100,
         "count": 60
       },
       "male": {
-        "avg": 62650,
+        "avg": 55530,
         "min": 15650,
         "max": 135200,
         "count": 7
       },
       "female": {
-        "avg": 66269,
-        "min": 37000,
+        "avg": 64073,
+        "min": 35600,
         "max": 150100,
         "count": 34
       },
@@ -8492,8 +8492,8 @@
           "name": "3스트라이프 패션 팬츠 JX0470",
           "price": 59000,
           "originalPrice": 59000,
-          "discountRate": 0,
-          "finalPrice": 59000,
+          "discountRate": 36,
+          "finalPrice": 37760,
           "category": "003004",
           "categoryLabel": "트레이닝/조거",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7811655/7811655_17949837814001_500.jpg",
@@ -8552,8 +8552,8 @@
           "name": "아스트로 윈드 팬츠M H13238",
           "price": 89000,
           "originalPrice": 89000,
-          "discountRate": 0,
-          "finalPrice": 89000,
+          "discountRate": 20,
+          "finalPrice": 71200,
           "category": "003004",
           "categoryLabel": "트레이닝/조거",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7813854/7813854_17949832736267_500.jpg",
@@ -8674,8 +8674,8 @@
           "name": "아스트로 윈드 팬츠M H13238",
           "price": 89000,
           "originalPrice": 89000,
-          "discountRate": 0,
-          "finalPrice": 89000,
+          "discountRate": 20,
+          "finalPrice": 71200,
           "category": "003004",
           "categoryLabel": "트레이닝/조거",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7813854/7813854_17949832736267_500.jpg",
@@ -8764,8 +8764,8 @@
           "name": "오운 더 런 아스트로 팬츠 GT8937",
           "price": 89000,
           "originalPrice": 89000,
-          "discountRate": 0,
-          "finalPrice": 89000,
+          "discountRate": 36,
+          "finalPrice": 56960,
           "category": "003004",
           "categoryLabel": "트레이닝/조거",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7822803/7822803_17949846971273_500.jpg",
@@ -9021,8 +9021,8 @@
           "name": "3스트라이프 패션 팬츠 JX0470",
           "price": 59000,
           "originalPrice": 59000,
-          "discountRate": 0,
-          "finalPrice": 59000,
+          "discountRate": 36,
+          "finalPrice": 37760,
           "category": "003004",
           "categoryLabel": "트레이닝/조거",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7811655/7811655_17949837814001_500.jpg",
@@ -9171,8 +9171,8 @@
           "name": "퓨처 아이콘 3-스트라이프 오픈헴 팬츠 IN9474",
           "price": 89000,
           "originalPrice": 89000,
-          "discountRate": 0,
-          "finalPrice": 89000,
+          "discountRate": 60,
+          "finalPrice": 35600,
           "category": "003004",
           "categoryLabel": "트레이닝/조거",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7811688/7811688_17949837045211_500.jpg",
@@ -9274,19 +9274,19 @@
     "003009": {
       "label": "반바지",
       "all": {
-        "avg": 58176,
+        "avg": 56662,
         "min": 17160,
         "max": 142800,
         "count": 60
       },
       "male": {
-        "avg": 44246,
+        "avg": 38083,
         "min": 17160,
-        "max": 89000,
+        "max": 49000,
         "count": 9
       },
       "female": {
-        "avg": 59355,
+        "avg": 58632,
         "min": 19280,
         "max": 142800,
         "count": 49
@@ -9314,8 +9314,8 @@
           "name": "오운 더 런 쇼츠 HB7454",
           "price": 49000,
           "originalPrice": 49000,
-          "discountRate": 0,
-          "finalPrice": 49000,
+          "discountRate": 16,
+          "finalPrice": 41300,
           "category": "003009",
           "categoryLabel": "반바지",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7814054/7814054_17949831660595_500.jpg",
@@ -9329,8 +9329,8 @@
           "name": "런잇 쇼츠 IL7232",
           "price": 49000,
           "originalPrice": 49000,
-          "discountRate": 36,
-          "finalPrice": 31200,
+          "discountRate": 44,
+          "finalPrice": 27440,
           "category": "003009",
           "categoryLabel": "반바지",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260827/7177973/7177973_17877939370270_500.jpg",
@@ -9344,8 +9344,8 @@
           "name": "3-스트라이프 프렌치 테리 쇼츠 IY2156",
           "price": 59000,
           "originalPrice": 59000,
-          "discountRate": 0,
-          "finalPrice": 59000,
+          "discountRate": 60,
+          "finalPrice": 23600,
           "category": "003009",
           "categoryLabel": "반바지",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7814420/7814420_17949827243318_500.jpg",
@@ -9524,8 +9524,8 @@
           "name": "우븐 쇼츠 JX3081",
           "price": 89000,
           "originalPrice": 89000,
-          "discountRate": 0,
-          "finalPrice": 89000,
+          "discountRate": 49,
+          "finalPrice": 45000,
           "category": "003009",
           "categoryLabel": "반바지",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7814428/7814428_17949826707784_500.jpg",
@@ -9601,8 +9601,8 @@
           "name": "오운 더 런 쇼츠 HB7454",
           "price": 49000,
           "originalPrice": 49000,
-          "discountRate": 0,
-          "finalPrice": 49000,
+          "discountRate": 16,
+          "finalPrice": 41300,
           "category": "003009",
           "categoryLabel": "반바지",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7814054/7814054_17949831660595_500.jpg",
@@ -9616,8 +9616,8 @@
           "name": "런잇 쇼츠 IL7232",
           "price": 49000,
           "originalPrice": 49000,
-          "discountRate": 36,
-          "finalPrice": 31200,
+          "discountRate": 44,
+          "finalPrice": 27440,
           "category": "003009",
           "categoryLabel": "반바지",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260827/7177973/7177973_17877939370270_500.jpg",
@@ -9646,8 +9646,8 @@
           "name": "우븐 쇼츠 JX3081",
           "price": 89000,
           "originalPrice": 89000,
-          "discountRate": 0,
-          "finalPrice": 89000,
+          "discountRate": 49,
+          "finalPrice": 45000,
           "category": "003009",
           "categoryLabel": "반바지",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7814428/7814428_17949826707784_500.jpg",
@@ -9751,8 +9751,8 @@
           "name": "프라임 리프트 쇼츠 JZ6242",
           "price": 59000,
           "originalPrice": 59000,
-          "discountRate": 44,
-          "finalPrice": 33040,
+          "discountRate": 60,
+          "finalPrice": 23600,
           "category": "003009",
           "categoryLabel": "반바지",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260504/6417231/6417231_17778755465714_500.jpg",
@@ -9918,8 +9918,8 @@
           "name": "3-스트라이프 프렌치 테리 쇼츠 IY2156",
           "price": 59000,
           "originalPrice": 59000,
-          "discountRate": 0,
-          "finalPrice": 59000,
+          "discountRate": 60,
+          "finalPrice": 23600,
           "category": "003009",
           "categoryLabel": "반바지",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7814420/7814420_17949827243318_500.jpg",

@@ -1,6 +1,6 @@
 {
   "platform": "musinsa",
-  "updatedAt": "2026-12-05T06:02:34.647649+00:00",
+  "updatedAt": "2026-12-05T12:56:46.928833+00:00",
   "items": [
     {
       "rank": 1,
@@ -2158,21 +2158,6 @@
       },
       {
         "rank": 24,
-        "id": "ms-5529591",
-        "brand": "노스페이스",
-        "name": "NM5MR57L 알바니 EX 크루넥 DARK_BROWN",
-        "price": 118000,
-        "originalPrice": 118000,
-        "discountRate": 46,
-        "finalPrice": 63200,
-        "category": "001003",
-        "categoryLabel": "맨투맨/스웨트",
-        "imgUrl": "https://image.msscdn.net/images/goods_img/20250925/5529591/5529591_17828857301654_500.jpg",
-        "productUrl": "https://www.musinsa.com/products/5529591",
-        "change": 0
-      },
-      {
-        "rank": 25,
         "id": "ms-7850626",
         "brand": "헤인트",
         "name": "ELSOM SHERPA HALF ZIP ANORAK 3COL_DEEP PINK",
@@ -2184,10 +2169,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261119/7850626/7850626_17950690258605_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7850626",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 26,
+        "rank": 25,
         "id": "ms-7683684",
         "brand": "오오엠엘",
         "name": "플라워 하프넥 플리스 스웻셔츠 네이비",
@@ -2199,10 +2184,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261102/7683684/7683684_17936715666267_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7683684",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 27,
+        "rank": 26,
         "id": "ms-7698694",
         "brand": "레이지메리",
         "name": "스튜디오 오버핏 쭈리 맨투맨 4컬러",
@@ -2214,10 +2199,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261103/7698694/7698694_17937167078881_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7698694",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 28,
+        "rank": 27,
         "id": "ms-3804306",
         "brand": "코드그라피",
         "name": "[기본 or 배색 선택] (우먼) WAVE 로고 크롭 맨투맨_6color",
@@ -2229,10 +2214,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240118/3804306/3804306_17174913829778_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3804306",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 29,
+        "rank": 28,
         "id": "ms-5931707",
         "brand": "라이크더모스트",
         "name": "스트라이프 헨리넥 오버핏 롱슬리브 맨투맨_핑크",
@@ -2244,10 +2229,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260123/5931707/5931707_17926490052833_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5931707",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 30,
+        "rank": 29,
         "id": "ms-5873507",
         "brand": "마리떼 프랑소와 저버",
         "name": "CLASSIC LOGO EMBROIDERY SWEATSHIRT oatmeal",
@@ -2259,7 +2244,22 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260107/5873507/5873507_17691471686165_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5873507",
-        "change": 0
+        "change": 1
+      },
+      {
+        "rank": 30,
+        "id": "ms-7810457",
+        "brand": "이지스티치",
+        "name": "크리스마스 퍼피루돌프 오버사이즈 맨투맨 티셔츠 3COLOR",
+        "price": 47400,
+        "originalPrice": 47400,
+        "discountRate": 40,
+        "finalPrice": 28400,
+        "category": "001003",
+        "categoryLabel": "맨투맨/스웨트",
+        "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7810457/7810457_17948846504273_500.jpg",
+        "productUrl": "https://www.musinsa.com/products/7810457",
+        "change": "NEW"
       }
     ],
     "001004": [
@@ -5903,7 +5903,7 @@
     },
     "001003": {
       "label": "맨투맨/스웨트",
-      "avg": 51357,
+      "avg": 50197,
       "min": 25920,
       "max": 105900,
       "count": 30
