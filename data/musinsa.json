@@ -1,6 +1,6 @@
 {
   "platform": "musinsa",
-  "updatedAt": "2026-12-05T21:11:31.887234+00:00",
+  "updatedAt": "2026-12-06T12:53:50.298566+00:00",
   "items": [
     {
       "rank": 1,
@@ -249,8 +249,8 @@
       "name": "날개사 풀오버  아이보리",
       "price": 49900,
       "originalPrice": 49900,
-      "discountRate": 19,
-      "finalPrice": 40420,
+      "discountRate": 0,
+      "finalPrice": 49900,
       "category": "001006",
       "categoryLabel": "니트/스웨터",
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7702688/7702688_17949916490242_500.jpg",
@@ -702,8 +702,8 @@
         "name": "날개사 풀오버  아이보리",
         "price": 49900,
         "originalPrice": 49900,
-        "discountRate": 19,
-        "finalPrice": 40420,
+        "discountRate": 0,
+        "finalPrice": 49900,
         "category": "001006",
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7702688/7702688_17949916490242_500.jpg",
@@ -1214,8 +1214,8 @@
         "name": "매직 슬림 티셔츠  블랙",
         "price": 19900,
         "originalPrice": 19900,
-        "discountRate": 19,
-        "finalPrice": 16120,
+        "discountRate": 0,
+        "finalPrice": 19900,
         "category": "001001",
         "categoryLabel": "반소매 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261124/7877973/7877973_17955049924196_500.jpg",
@@ -2782,8 +2782,8 @@
         "name": "체크 슬림핏 긴팔 셔츠  애쉬",
         "price": 44900,
         "originalPrice": 44900,
-        "discountRate": 51,
-        "finalPrice": 21790,
+        "discountRate": 40,
+        "finalPrice": 26900,
         "category": "001005",
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260220/6037942/6037942_17776311798516_500.jpg",
@@ -2842,8 +2842,8 @@
         "name": "도비 리본 셔츠  블랙",
         "price": 39900,
         "originalPrice": 39900,
-        "discountRate": 51,
-        "finalPrice": 19360,
+        "discountRate": 40,
+        "finalPrice": 23900,
         "category": "001005",
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260401/6234263/6234263_17775034561855_500.jpg",
@@ -2863,7 +2863,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/prd_img/20261109/7743826/detail_7743826_17959753769908_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7743826",
-        "change": 0
+        "change": "NEW"
       },
       {
         "rank": 11,
@@ -2878,7 +2878,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261119/7857563/7857563_17957544423594_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7857563",
-        "change": 0
+        "change": -1
       },
       {
         "rank": 12,
@@ -2893,7 +2893,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20230207/3065104/3065104_17218118101175_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3065104",
-        "change": 0
+        "change": -1
       },
       {
         "rank": 13,
@@ -2908,7 +2908,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7309479/7309479_17897147649926_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7309479",
-        "change": 0
+        "change": -1
       },
       {
         "rank": 14,
@@ -2923,7 +2923,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260126/5935488/5935488_17693965778941_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5935488",
-        "change": 0
+        "change": -1
       },
       {
         "rank": 15,
@@ -2938,7 +2938,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250108/4705635/4705635_17670774272725_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4705635",
-        "change": 0
+        "change": -1
       },
       {
         "rank": 16,
@@ -2953,7 +2953,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261030/7671195/7671195_17948169834904_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7671195",
-        "change": 0
+        "change": -1
       },
       {
         "rank": 17,
@@ -2968,7 +2968,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260129/5957562/5957562_17701835226039_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5957562",
-        "change": 0
+        "change": -1
       },
       {
         "rank": 18,
@@ -2983,7 +2983,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260114/5895110/5895110_17683765934434_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5895110",
-        "change": 0
+        "change": -1
       },
       {
         "rank": 19,
@@ -2998,7 +2998,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260115/5898841/5898841_17731259268945_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5898841",
-        "change": 0
+        "change": -1
       },
       {
         "rank": 20,
@@ -3013,7 +3013,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7823772/7823772_17951494000180_500.png",
         "productUrl": "https://www.musinsa.com/products/7823772",
-        "change": 0
+        "change": -1
       },
       {
         "rank": 21,
@@ -3028,7 +3028,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7849420/7849420_17950124806415_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7849420",
-        "change": 0
+        "change": -1
       },
       {
         "rank": 22,
@@ -3043,7 +3043,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240409/4040853/4040853_17400262775128_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4040853",
-        "change": 0
+        "change": -1
       },
       {
         "rank": 23,
@@ -3058,7 +3058,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20210824/2085005/2085005_17952574784320_500.jpg",
         "productUrl": "https://www.musinsa.com/products/2085005",
-        "change": 0
+        "change": -1
       },
       {
         "rank": 24,
@@ -3073,7 +3073,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240829/4382068/4382068_17375108203268_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4382068",
-        "change": 0
+        "change": -1
       },
       {
         "rank": 25,
@@ -3088,7 +3088,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260305/6086447/6086447_17726943338215_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6086447",
-        "change": 0
+        "change": -1
       },
       {
         "rank": 26,
@@ -3103,7 +3103,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260126/5936058/5936058_17703581249801_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5936058",
-        "change": 0
+        "change": -1
       },
       {
         "rank": 27,
@@ -3118,7 +3118,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260818/7095614/7095614_17872899817174_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7095614",
-        "change": 0
+        "change": -1
       },
       {
         "rank": 28,
@@ -3133,7 +3133,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250529/5157563/5157563_17485047179179_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5157563",
-        "change": 0
+        "change": -1
       },
       {
         "rank": 29,
@@ -3148,7 +3148,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250929/5547028/5547028_17603425028965_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5547028",
-        "change": 0
+        "change": -1
       },
       {
         "rank": 30,
@@ -3163,7 +3163,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260223/6040300/6040300_17732811984104_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6040300",
-        "change": 0
+        "change": -1
       }
     ],
     "001006": [
@@ -3189,8 +3189,8 @@
         "name": "날개사 풀오버  아이보리",
         "price": 49900,
         "originalPrice": 49900,
-        "discountRate": 19,
-        "finalPrice": 40420,
+        "discountRate": 0,
+        "finalPrice": 49900,
         "category": "001006",
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7702688/7702688_17949916490242_500.jpg",
@@ -3235,7 +3235,7 @@
         "price": 114000,
         "originalPrice": 114000,
         "discountRate": 29,
-        "finalPrice": 81220,
+        "finalPrice": 81140,
         "category": "001006",
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261020/7560933/7560933_17955705507655_500.jpg",
@@ -3369,8 +3369,8 @@
         "name": "그라데이션 루즈핏 풀오버  베이지",
         "price": 49900,
         "originalPrice": 49900,
-        "discountRate": 51,
-        "finalPrice": 24220,
+        "discountRate": 40,
+        "finalPrice": 29900,
         "category": "001006",
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260416/6324842/6324842_17775489456862_500.jpg",
@@ -3430,7 +3430,7 @@
         "price": 114000,
         "originalPrice": 114000,
         "discountRate": 29,
-        "finalPrice": 81220,
+        "finalPrice": 81140,
         "category": "001006",
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261020/7560934/7560934_17941854421694_500.jpg",
@@ -4288,8 +4288,8 @@
         "name": "세미 배럴핏 데님  블랙",
         "price": 59900,
         "originalPrice": 59900,
-        "discountRate": 51,
-        "finalPrice": 29080,
+        "discountRate": 40,
+        "finalPrice": 35900,
         "category": "003001",
         "categoryLabel": "데님 팬츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260324/6184013/6184013_17778833751095_500.jpg",
@@ -4348,8 +4348,8 @@
         "name": "틴워싱 세미와이드 데님  스카이 블루",
         "price": 54900,
         "originalPrice": 54900,
-        "discountRate": 51,
-        "finalPrice": 26650,
+        "discountRate": 40,
+        "finalPrice": 32900,
         "category": "003001",
         "categoryLabel": "데님 팬츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260220/6038060/6038060_17774808868987_500.jpg",
@@ -4453,8 +4453,8 @@
         "name": "피그먼트 커브드 와이드  그레이",
         "price": 59900,
         "originalPrice": 59900,
-        "discountRate": 51,
-        "finalPrice": 29080,
+        "discountRate": 40,
+        "finalPrice": 35900,
         "category": "003001",
         "categoryLabel": "데님 팬츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260324/6184162/6184162_17778725956989_500.jpg",
@@ -4605,8 +4605,8 @@
         "name": "반밴딩 세미와이드 슬랙스  블랙",
         "price": 49900,
         "originalPrice": 49900,
-        "discountRate": 51,
-        "finalPrice": 24220,
+        "discountRate": 40,
+        "finalPrice": 29900,
         "category": "003002",
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260220/6038056/6038056_17776318437343_500.jpg",
@@ -4695,8 +4695,8 @@
         "name": "반밴딩 세미와이드 슬랙스  애쉬",
         "price": 49900,
         "originalPrice": 49900,
-        "discountRate": 51,
-        "finalPrice": 24220,
+        "discountRate": 40,
+        "finalPrice": 29900,
         "category": "003002",
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260220/6038054/6038054_17769361472596_500.jpg",
@@ -4830,8 +4830,8 @@
         "name": "3월 매일 와이드 슬랙스(Short)  블랙",
         "price": 39900,
         "originalPrice": 39900,
-        "discountRate": 51,
-        "finalPrice": 19360,
+        "discountRate": 40,
+        "finalPrice": 23900,
         "category": "003002",
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260121/5920362/5920362_17840602113691_500.jpg",
@@ -4935,8 +4935,8 @@
         "name": "[매일슬랙스]세미와이드핏 스프링 슬랙스  블랙",
         "price": 39900,
         "originalPrice": 39900,
-        "discountRate": 51,
-        "finalPrice": 19360,
+        "discountRate": 49,
+        "finalPrice": 20320,
         "category": "003002",
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260121/5921135/5921135_17840631428150_500.jpg",
@@ -5352,21 +5352,6 @@
       },
       {
         "rank": 26,
-        "id": "ms-7498171",
-        "brand": "에이치덱스",
-        "name": "컴피 플리스 와이드 팬츠 (Melange Gray)",
-        "price": 75000,
-        "originalPrice": 75000,
-        "discountRate": 0,
-        "finalPrice": 75000,
-        "category": "003003",
-        "categoryLabel": "트레이닝/조거",
-        "imgUrl": "https://image.msscdn.net/images/goods_img/20261013/7498171/7498171_17938642546141_500.jpg",
-        "productUrl": "https://www.musinsa.com/products/7498171",
-        "change": 0
-      },
-      {
-        "rank": 27,
         "id": "ms-7703967",
         "brand": "엠블러",
         "name": "Ethnic Heart Pants 자수 스트링 와이드 스웨트 팬츠 AP1007 (오트밀)",
@@ -5381,7 +5366,7 @@
         "change": 0
       },
       {
-        "rank": 28,
+        "rank": 27,
         "id": "ms-7788177",
         "brand": "시그니처",
         "name": "[2PACK][겨울기획]밍크 기모 코듀로이 커브드 밴딩 팬츠[5COLORS]",
@@ -5396,7 +5381,7 @@
         "change": 0
       },
       {
-        "rank": 29,
+        "rank": 28,
         "id": "ms-7625335",
         "brand": "이스케이프프롬",
         "name": "[기모] ESCF 넘버 06 스웻 팬츠 핑크",
@@ -5411,7 +5396,7 @@
         "change": 0
       },
       {
-        "rank": 30,
+        "rank": 29,
         "id": "ms-7879203",
         "brand": "크레드먼스",
         "name": "[기모VER.] 숏/롱 볼륨 파라슈트 카고 팬츠",
@@ -5423,6 +5408,21 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261124/7879203/7879203_17955124208935_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7879203",
+        "change": 0
+      },
+      {
+        "rank": 30,
+        "id": "ms-7811688",
+        "brand": "아디다스",
+        "name": "퓨처 아이콘 3-스트라이프 오픈헴 팬츠 IN9474",
+        "price": 89000,
+        "originalPrice": 89000,
+        "discountRate": 60,
+        "finalPrice": 35600,
+        "category": "003003",
+        "categoryLabel": "트레이닝/조거",
+        "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7811688/7811688_17949837045211_500.jpg",
+        "productUrl": "https://www.musinsa.com/products/7811688",
         "change": 0
       }
     ],
@@ -5599,8 +5599,8 @@
         "name": "히트기어 아머 컴프레션 쇼츠 1361596-090",
         "price": 39000,
         "originalPrice": 39000,
-        "discountRate": 56,
-        "finalPrice": 17160,
+        "discountRate": 0,
+        "finalPrice": 39000,
         "category": "003005",
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261028/7645856/7645856_17931799104104_500.jpg",
@@ -5809,8 +5809,8 @@
         "name": "플리스 밴딩 숏팬츠_MIWTHG11SS",
         "price": 39900,
         "originalPrice": 39900,
-        "discountRate": 44,
-        "finalPrice": 22420,
+        "discountRate": 40,
+        "finalPrice": 23920,
         "category": "003005",
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20251205/5807215/5807215_17661057711980_500.jpg",
@@ -5869,8 +5869,8 @@
         "name": "코듀로이 쇼츠  브라운",
         "price": 39900,
         "originalPrice": 39900,
-        "discountRate": 43,
-        "finalPrice": 22600,
+        "discountRate": 30,
+        "finalPrice": 27900,
         "category": "003005",
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260930/7429178/7429178_17912499821827_500.jpg",
@@ -5882,14 +5882,14 @@
   "priceStats": {
     "": {
       "label": "전체",
-      "avg": 67886,
+      "avg": 68202,
       "min": 18720,
       "max": 189050,
       "count": 30
     },
     "001001": {
       "label": "반소매 티셔츠",
-      "avg": 36087,
+      "avg": 36213,
       "min": 10990,
       "max": 119200,
       "count": 30
@@ -5917,14 +5917,14 @@
     },
     "001005": {
       "label": "셔츠/블라우스",
-      "avg": 62216,
-      "min": 19360,
+      "avg": 62537,
+      "min": 20710,
       "max": 160650,
       "count": 30
     },
     "001006": {
       "label": "니트/스웨터",
-      "avg": 67810,
+      "avg": 68310,
       "min": 21800,
       "max": 188100,
       "count": 30
@@ -5938,29 +5938,29 @@
     },
     "003001": {
       "label": "데님 팬츠",
-      "avg": 68506,
-      "min": 26650,
+      "avg": 69169,
+      "min": 28900,
       "max": 188100,
       "count": 30
     },
     "003002": {
       "label": "슬랙스",
-      "avg": 71883,
-      "min": 19360,
+      "avg": 72445,
+      "min": 20320,
       "max": 178000,
       "count": 30
     },
     "003003": {
       "label": "트레이닝/조거",
-      "avg": 50511,
+      "avg": 49197,
       "min": 21000,
       "max": 122000,
       "count": 30
     },
     "003005": {
       "label": "반바지",
-      "avg": 55596,
-      "min": 17160,
+      "avg": 56550,
+      "min": 23600,
       "max": 142800,
       "count": 30
     }
