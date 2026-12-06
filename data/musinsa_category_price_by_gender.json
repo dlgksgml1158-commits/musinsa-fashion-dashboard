@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-05T23:20:24.443825+00:00",
+  "updatedAt": "2026-12-06T04:05:28.568829+00:00",
   "categories": {
     "001001": {
       "label": "반소매 티셔츠",
       "all": {
-        "avg": 34367,
+        "avg": 34430,
         "min": 10990,
         "max": 119200,
         "count": 60
@@ -16,7 +16,7 @@
         "count": 28
       },
       "female": {
-        "avg": 26964,
+        "avg": 27153,
         "min": 12610,
         "max": 49990,
         "count": 20
@@ -723,8 +723,8 @@
           "name": "매직 슬림 티셔츠  블랙",
           "price": 19900,
           "originalPrice": 19900,
-          "discountRate": 19,
-          "finalPrice": 16120,
+          "discountRate": 0,
+          "finalPrice": 19900,
           "category": "001001",
           "categoryLabel": "반소매 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261124/7877973/7877973_17955049924196_500.jpg",
@@ -1493,21 +1493,6 @@
         },
         {
           "rank": 17,
-          "id": "ms-5994726",
-          "brand": "노스페이스",
-          "name": "NT7TS02K 화이트라벨 에센셜 긴팔 티 WHITE",
-          "price": 58000,
-          "originalPrice": 58000,
-          "discountRate": 15,
-          "finalPrice": 49300,
-          "category": "001010",
-          "categoryLabel": "긴소매 티셔츠",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20260209/5994726/5994726_17828743593161_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/5994726",
-          "displayGenderText": "남성"
-        },
-        {
-          "rank": 18,
           "id": "ms-5270695",
           "brand": "기철",
           "name": "Essential Henley Long sleeve (Charcoal)",
@@ -1522,7 +1507,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "id": "ms-7684059",
           "brand": "바우로 프로덕트",
           "name": "머슬핏 리브드 하프 집업 니트티 [블랙]",
@@ -1537,7 +1522,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "id": "ms-7134071",
           "brand": "시에라디자인",
           "name": "모스 폴라텍 알파 90 롱슬리브 LIGHT GREY",
@@ -1549,6 +1534,21 @@
           "categoryLabel": "긴소매 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260821/7134071/7134071_17873018665032_500.jpg",
           "productUrl": "https://www.musinsa.com/products/7134071",
+          "displayGenderText": "남성"
+        },
+        {
+          "rank": 20,
+          "id": "ms-5922070",
+          "brand": "드로우핏",
+          "name": "코튼 와플 헨리넥 티셔츠 [MELANGE]",
+          "price": 36000,
+          "originalPrice": 36000,
+          "discountRate": 10,
+          "finalPrice": 32400,
+          "category": "001010",
+          "categoryLabel": "긴소매 티셔츠",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20260121/5922070/5922070_17907481128798_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/5922070",
           "displayGenderText": "남성"
         }
       ],
@@ -2785,7 +2785,7 @@
     "001004": {
       "label": "후드 티셔츠",
       "all": {
-        "avg": 70545,
+        "avg": 70286,
         "min": 22200,
         "max": 189050,
         "count": 60
@@ -3712,7 +3712,7 @@
     "001002": {
       "label": "셔츠/블라우스",
       "all": {
-        "avg": 57740,
+        "avg": 58156,
         "min": 17920,
         "max": 189000,
         "count": 60
@@ -3724,7 +3724,7 @@
         "count": 26
       },
       "female": {
-        "avg": 51739,
+        "avg": 52631,
         "min": 17920,
         "max": 108800,
         "count": 28
@@ -3797,8 +3797,8 @@
           "name": "체크 슬림핏 긴팔 셔츠  애쉬",
           "price": 44900,
           "originalPrice": 44900,
-          "discountRate": 51,
-          "finalPrice": 21790,
+          "discountRate": 40,
+          "finalPrice": 26900,
           "category": "001002",
           "categoryLabel": "셔츠/블라우스",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260220/6037942/6037942_17776311798516_500.jpg",
@@ -3857,8 +3857,8 @@
           "name": "도비 리본 셔츠  블랙",
           "price": 39900,
           "originalPrice": 39900,
-          "discountRate": 51,
-          "finalPrice": 19360,
+          "discountRate": 40,
+          "finalPrice": 23900,
           "category": "001002",
           "categoryLabel": "셔츠/블라우스",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260401/6234263/6234263_17775034561855_500.jpg",
@@ -4371,8 +4371,8 @@
           "name": "체크 슬림핏 긴팔 셔츠  애쉬",
           "price": 44900,
           "originalPrice": 44900,
-          "discountRate": 51,
-          "finalPrice": 21790,
+          "discountRate": 40,
+          "finalPrice": 26900,
           "category": "001002",
           "categoryLabel": "셔츠/블라우스",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260220/6037942/6037942_17776311798516_500.jpg",
@@ -4401,8 +4401,8 @@
           "name": "도비 리본 셔츠  블랙",
           "price": 39900,
           "originalPrice": 39900,
-          "discountRate": 51,
-          "finalPrice": 19360,
+          "discountRate": 40,
+          "finalPrice": 23900,
           "category": "001002",
           "categoryLabel": "셔츠/블라우스",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260401/6234263/6234263_17775034561855_500.jpg",
@@ -4566,8 +4566,8 @@
           "name": "아일렛 세일러 라운드 카라 블라우스  블랙",
           "price": 39900,
           "originalPrice": 39900,
-          "discountRate": 51,
-          "finalPrice": 19360,
+          "discountRate": 40,
+          "finalPrice": 23900,
           "category": "001002",
           "categoryLabel": "셔츠/블라우스",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260401/6234015/6234015_17775030357753_500.jpg",
@@ -4639,7 +4639,7 @@
     "001006": {
       "label": "니트/스웨터",
       "all": {
-        "avg": 64709,
+        "avg": 64962,
         "min": 21800,
         "max": 188100,
         "count": 60
@@ -4651,8 +4651,8 @@
         "count": 9
       },
       "female": {
-        "avg": 62304,
-        "min": 24220,
+        "avg": 62626,
+        "min": 26910,
         "max": 148000,
         "count": 47
       },
@@ -4679,8 +4679,8 @@
           "name": "날개사 풀오버  아이보리",
           "price": 49900,
           "originalPrice": 49900,
-          "discountRate": 19,
-          "finalPrice": 40420,
+          "discountRate": 0,
+          "finalPrice": 49900,
           "category": "001006",
           "categoryLabel": "니트/스웨터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7702688/7702688_17949916490242_500.jpg",
@@ -4859,8 +4859,8 @@
           "name": "그라데이션 루즈핏 풀오버  베이지",
           "price": 49900,
           "originalPrice": 49900,
-          "discountRate": 51,
-          "finalPrice": 24220,
+          "discountRate": 40,
+          "finalPrice": 29900,
           "category": "001006",
           "categoryLabel": "니트/스웨터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260416/6324842/6324842_17775489456862_500.jpg",
@@ -5131,8 +5131,8 @@
           "name": "라이트 웨이트 브이넥 니트  그레이",
           "price": 49900,
           "originalPrice": 49900,
-          "discountRate": 51,
-          "finalPrice": 24220,
+          "discountRate": 40,
+          "finalPrice": 29900,
           "category": "001006",
           "categoryLabel": "니트/스웨터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260409/6281785/6281785_17778590418479_500.jpg",
@@ -5283,8 +5283,8 @@
           "name": "날개사 풀오버  아이보리",
           "price": 49900,
           "originalPrice": 49900,
-          "discountRate": 19,
-          "finalPrice": 40420,
+          "discountRate": 0,
+          "finalPrice": 49900,
           "category": "001006",
           "categoryLabel": "니트/스웨터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7702688/7702688_17949916490242_500.jpg",
@@ -5448,8 +5448,8 @@
           "name": "그라데이션 루즈핏 풀오버  베이지",
           "price": 49900,
           "originalPrice": 49900,
-          "discountRate": 51,
-          "finalPrice": 24220,
+          "discountRate": 40,
+          "finalPrice": 29900,
           "category": "001006",
           "categoryLabel": "니트/스웨터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260416/6324842/6324842_17775489456862_500.jpg",
@@ -6493,8 +6493,8 @@
     "003002": {
       "label": "데님 팬츠",
       "all": {
-        "avg": 71238,
-        "min": 26650,
+        "avg": 71674,
+        "min": 28900,
         "max": 188100,
         "count": 60
       },
@@ -6505,8 +6505,8 @@
         "count": 21
       },
       "female": {
-        "avg": 59921,
-        "min": 26650,
+        "avg": 60738,
+        "min": 32160,
         "max": 143400,
         "count": 32
       },
@@ -6728,8 +6728,8 @@
           "name": "세미 배럴핏 데님  블랙",
           "price": 59900,
           "originalPrice": 59900,
-          "discountRate": 51,
-          "finalPrice": 29080,
+          "discountRate": 40,
+          "finalPrice": 35900,
           "category": "003002",
           "categoryLabel": "데님 팬츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260324/6184013/6184013_17778833751095_500.jpg",
@@ -6788,8 +6788,8 @@
           "name": "틴워싱 세미와이드 데님  스카이 블루",
           "price": 54900,
           "originalPrice": 54900,
-          "discountRate": 51,
-          "finalPrice": 26650,
+          "discountRate": 40,
+          "finalPrice": 32900,
           "category": "003002",
           "categoryLabel": "데님 팬츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260220/6038060/6038060_17774808868987_500.jpg",
@@ -7287,8 +7287,8 @@
           "name": "세미 배럴핏 데님  블랙",
           "price": 59900,
           "originalPrice": 59900,
-          "discountRate": 51,
-          "finalPrice": 29080,
+          "discountRate": 40,
+          "finalPrice": 35900,
           "category": "003002",
           "categoryLabel": "데님 팬츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260324/6184013/6184013_17778833751095_500.jpg",
@@ -7332,8 +7332,8 @@
           "name": "틴워싱 세미와이드 데님  스카이 블루",
           "price": 54900,
           "originalPrice": 54900,
-          "discountRate": 51,
-          "finalPrice": 26650,
+          "discountRate": 40,
+          "finalPrice": 32900,
           "category": "003002",
           "categoryLabel": "데님 팬츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260220/6038060/6038060_17774808868987_500.jpg",
@@ -7392,8 +7392,8 @@
           "name": "피그먼트 커브드 와이드  그레이",
           "price": 59900,
           "originalPrice": 59900,
-          "discountRate": 51,
-          "finalPrice": 29080,
+          "discountRate": 40,
+          "finalPrice": 35900,
           "category": "003002",
           "categoryLabel": "데님 팬츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260324/6184162/6184162_17778725956989_500.jpg",
@@ -7420,20 +7420,20 @@
     "003008": {
       "label": "슬랙스",
       "all": {
-        "avg": 64386,
+        "avg": 64742,
         "min": 16990,
         "max": 178000,
         "count": 60
       },
       "male": {
-        "avg": 80553,
-        "min": 19360,
+        "avg": 80583,
+        "min": 19890,
         "max": 178000,
         "count": 32
       },
       "female": {
-        "avg": 43024,
-        "min": 19360,
+        "avg": 44100,
+        "min": 19900,
         "max": 97200,
         "count": 19
       },
@@ -7520,8 +7520,8 @@
           "name": "반밴딩 세미와이드 슬랙스  블랙",
           "price": 49900,
           "originalPrice": 49900,
-          "discountRate": 51,
-          "finalPrice": 24220,
+          "discountRate": 40,
+          "finalPrice": 29900,
           "category": "003008",
           "categoryLabel": "슬랙스",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260220/6038056/6038056_17776318437343_500.jpg",
@@ -7610,8 +7610,8 @@
           "name": "반밴딩 세미와이드 슬랙스  애쉬",
           "price": 49900,
           "originalPrice": 49900,
-          "discountRate": 51,
-          "finalPrice": 24220,
+          "discountRate": 40,
+          "finalPrice": 29900,
           "category": "003008",
           "categoryLabel": "슬랙스",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260220/6038054/6038054_17769361472596_500.jpg",
@@ -7942,8 +7942,8 @@
           "name": "[매일슬랙스]세미와이드핏 스프링 슬랙스  블랙",
           "price": 39900,
           "originalPrice": 39900,
-          "discountRate": 51,
-          "finalPrice": 19360,
+          "discountRate": 49,
+          "finalPrice": 20320,
           "category": "003008",
           "categoryLabel": "슬랙스",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260121/5921135/5921135_17840631428150_500.jpg",
@@ -8094,8 +8094,8 @@
           "name": "반밴딩 세미와이드 슬랙스  블랙",
           "price": 49900,
           "originalPrice": 49900,
-          "discountRate": 51,
-          "finalPrice": 24220,
+          "discountRate": 40,
+          "finalPrice": 29900,
           "category": "003008",
           "categoryLabel": "슬랙스",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260220/6038056/6038056_17776318437343_500.jpg",
@@ -8109,8 +8109,8 @@
           "name": "반밴딩 세미와이드 슬랙스  애쉬",
           "price": 49900,
           "originalPrice": 49900,
-          "discountRate": 51,
-          "finalPrice": 24220,
+          "discountRate": 40,
+          "finalPrice": 29900,
           "category": "003008",
           "categoryLabel": "슬랙스",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260220/6038054/6038054_17769361472596_500.jpg",
@@ -8154,8 +8154,8 @@
           "name": "3월 매일 와이드 슬랙스(Short)  블랙",
           "price": 39900,
           "originalPrice": 39900,
-          "discountRate": 51,
-          "finalPrice": 19360,
+          "discountRate": 40,
+          "finalPrice": 23900,
           "category": "003008",
           "categoryLabel": "슬랙스",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260121/5920362/5920362_17840602113691_500.jpg",
@@ -8214,8 +8214,8 @@
           "name": "1월 매일 부츠컷 슬랙스  브라운",
           "price": 39900,
           "originalPrice": 39900,
-          "discountRate": 51,
-          "finalPrice": 19360,
+          "discountRate": 40,
+          "finalPrice": 23900,
           "category": "003008",
           "categoryLabel": "슬랙스",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260121/5920456/5920456_17786757702430_500.jpg",
@@ -8347,7 +8347,7 @@
     "003004": {
       "label": "트레이닝/조거",
       "all": {
-        "avg": 55813,
+        "avg": 55046,
         "min": 14710,
         "max": 150100,
         "count": 60
@@ -9274,19 +9274,19 @@
     "003009": {
       "label": "반바지",
       "all": {
-        "avg": 56662,
-        "min": 17160,
+        "avg": 57200,
+        "min": 19280,
         "max": 142800,
         "count": 60
       },
       "male": {
-        "avg": 38083,
-        "min": 17160,
+        "avg": 40510,
+        "min": 27440,
         "max": 49000,
         "count": 9
       },
       "female": {
-        "avg": 58632,
+        "avg": 58845,
         "min": 19280,
         "max": 142800,
         "count": 49
@@ -9464,8 +9464,8 @@
           "name": "히트기어 아머 컴프레션 쇼츠 1361596-090",
           "price": 39000,
           "originalPrice": 39000,
-          "discountRate": 56,
-          "finalPrice": 17160,
+          "discountRate": 0,
+          "finalPrice": 39000,
           "category": "003009",
           "categoryLabel": "반바지",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261028/7645856/7645856_17931799104104_500.jpg",
@@ -9631,8 +9631,8 @@
           "name": "히트기어 아머 컴프레션 쇼츠 1361596-090",
           "price": 39000,
           "originalPrice": 39000,
-          "discountRate": 56,
-          "finalPrice": 17160,
+          "discountRate": 0,
+          "finalPrice": 39000,
           "category": "003009",
           "categoryLabel": "반바지",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261028/7645856/7645856_17931799104104_500.jpg",
