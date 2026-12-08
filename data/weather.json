@@ -1,49 +1,41 @@
 {
-  "updatedAt": "2026-12-07T12:13:14.635146+00:00",
+  "updatedAt": "2026-12-08T02:37:04.473597+00:00",
   "source": "네이버 날씨",
   "city": "서울",
   "current": {
-    "temp": 8.0,
+    "temp": 7.0,
     "weatherLabel": "비",
-    "feelsLike": 5.1,
-    "humidity": 94,
-    "windSpeed": 4.9
+    "feelsLike": 5.8,
+    "humidity": 96,
+    "windSpeed": 1.9
   },
   "week": {
-    "avgMax": 8,
-    "avgMin": 4,
-    "rainDays": 4,
-    "summary": "2026-12-07 ~ 2026-12-13 서울 주간 날씨: 평균 최고 8°C, 최저 4°C. 비 오는 날 4일 포함."
+    "avgMax": 7,
+    "avgMin": 3,
+    "rainDays": 3,
+    "summary": "2026-12-08 ~ 2026-12-14 서울 주간 날씨: 평균 최고 7°C, 최저 3°C. 비 오는 날 3일 포함."
   },
   "days": [
     {
-      "date": "2026-12-07",
-      "dayLabel": "오늘",
-      "tMax": 12.0,
-      "tMin": 10.0,
-      "precipProb": 60,
-      "weatherLabel": "흐리고 한때 비"
-    },
-    {
       "date": "2026-12-08",
-      "dayLabel": "내일",
+      "dayLabel": "오늘",
       "tMax": 9.0,
       "tMin": 7.0,
-      "precipProb": 60,
+      "precipProb": 70,
       "weatherLabel": "흐리고 한때 비"
     },
     {
       "date": "2026-12-09",
-      "dayLabel": "수",
+      "dayLabel": "내일",
       "tMax": 7.0,
       "tMin": 5.0,
-      "precipProb": 60,
+      "precipProb": 70,
       "weatherLabel": "흐리고 비"
     },
     {
       "date": "2026-12-10",
       "dayLabel": "목",
-      "tMax": 6.0,
+      "tMax": 7.0,
       "tMin": 3.0,
       "precipProb": 60,
       "weatherLabel": "흐리고 한때 비"
@@ -71,6 +63,14 @@
       "tMin": 0.0,
       "precipProb": 10,
       "weatherLabel": "흐림"
+    },
+    {
+      "date": "2026-12-14",
+      "dayLabel": "월",
+      "tMax": 5.0,
+      "tMin": -2.0,
+      "precipProb": 10,
+      "weatherLabel": "맑음"
     }
   ]
 }
