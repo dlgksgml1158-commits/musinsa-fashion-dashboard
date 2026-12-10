@@ -1,32 +1,24 @@
 {
-  "updatedAt": "2026-12-10T01:47:32.084111+00:00",
+  "updatedAt": "2026-12-10T16:01:14.426566+00:00",
   "source": "네이버 날씨",
   "city": "서울",
   "current": {
-    "temp": 3.3,
-    "weatherLabel": "비",
-    "feelsLike": 0.4,
-    "humidity": 93,
-    "windSpeed": 3.0
+    "temp": 4.3,
+    "weatherLabel": "흐림",
+    "feelsLike": 2.3,
+    "humidity": 94,
+    "windSpeed": 2.2
   },
   "week": {
     "avgMax": 7,
-    "avgMin": 0,
-    "rainDays": 2,
-    "summary": "2026-12-10 ~ 2026-12-16 서울 주간 날씨: 평균 최고 7°C, 최저 0°C. 비 오는 날 2일 포함."
+    "avgMin": 1,
+    "rainDays": 1,
+    "summary": "2026-12-11 ~ 2026-12-17 서울 주간 날씨: 평균 최고 7°C, 최저 1°C. 비 오는 날 1일 포함."
   },
   "days": [
     {
-      "date": "2026-12-10",
-      "dayLabel": "오늘",
-      "tMax": 6.0,
-      "tMin": 3.0,
-      "precipProb": 60,
-      "weatherLabel": "흐리고 한때 비"
-    },
-    {
       "date": "2026-12-11",
-      "dayLabel": "내일",
+      "dayLabel": "오늘",
       "tMax": 7.0,
       "tMin": 3.0,
       "precipProb": 0,
@@ -34,16 +26,16 @@
     },
     {
       "date": "2026-12-12",
-      "dayLabel": "토",
-      "tMax": 6.0,
-      "tMin": -2.0,
+      "dayLabel": "내일",
+      "tMax": 7.0,
+      "tMin": -1.0,
       "precipProb": 20,
       "weatherLabel": "구름많음"
     },
     {
       "date": "2026-12-13",
       "dayLabel": "일",
-      "tMax": 7.0,
+      "tMax": 8.0,
       "tMin": 0.0,
       "precipProb": 30,
       "weatherLabel": "흐림"
@@ -53,14 +45,14 @@
       "dayLabel": "월",
       "tMax": 7.0,
       "tMin": 0.0,
-      "precipProb": 10,
-      "weatherLabel": "흐림"
+      "precipProb": 20,
+      "weatherLabel": "구름많음"
     },
     {
       "date": "2026-12-15",
       "dayLabel": "화",
       "tMax": 8.0,
-      "tMin": -2.0,
+      "tMin": 0.0,
       "precipProb": 10,
       "weatherLabel": "흐림"
     },
@@ -68,9 +60,17 @@
       "date": "2026-12-16",
       "dayLabel": "수",
       "tMax": 8.0,
-      "tMin": -1.0,
+      "tMin": 1.0,
       "precipProb": 60,
-      "weatherLabel": "흐리고 한때 비"
+      "weatherLabel": "흐리고 비"
+    },
+    {
+      "date": "2026-12-17",
+      "dayLabel": "목",
+      "tMax": 7.0,
+      "tMin": 2.0,
+      "precipProb": 10,
+      "weatherLabel": "구름많음"
     }
   ]
 }
