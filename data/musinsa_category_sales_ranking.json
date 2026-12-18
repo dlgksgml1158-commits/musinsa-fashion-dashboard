@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:43:12.082152+00:00",
+  "updatedAt": "2026-12-18T02:49:41.218899+00:00",
   "period": "최근 1주일 판매량순",
   "categories": {
     "001001": {
@@ -1101,8 +1101,8 @@
           "name": "PAISLEY TAG LONGSLEEVE (3colors)",
           "price": 55000,
           "originalPrice": 55000,
-          "discountRate": 0,
-          "finalPrice": 55000,
+          "discountRate": 30,
+          "finalPrice": 38500,
           "category": "001010",
           "categoryLabel": "긴소매 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/prd_img/20260811/7042798/detail_7042798_17888442296389_500.jpg",
@@ -1141,6 +1141,21 @@
         },
         {
           "rank": 16,
+          "id": "ms-3066189",
+          "brand": "엘엠씨",
+          "name": "COOL COTTON S OG LONG SLV TEE 2PACK none",
+          "price": 69000,
+          "originalPrice": 69000,
+          "discountRate": 50,
+          "finalPrice": 34500,
+          "category": "001010",
+          "categoryLabel": "긴소매 티셔츠",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20230207/3066189/3066189_17797561475320_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/3066189",
+          "displayGenderText": "공용"
+        },
+        {
+          "rank": 17,
           "id": "ms-3629823",
           "brand": "바이젝",
           "name": "퍼펙트 특양면 무지 오버핏 긴팔 티셔츠_9Color",
@@ -1155,7 +1170,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "id": "ms-1144989",
           "brand": "무신사 스탠다드",
           "name": "베이식 긴소매 티셔츠 [화이트]",
@@ -1170,7 +1185,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "id": "ms-2081571",
           "brand": "브론슨",
           "name": "Vintage Long Sleeve Henley Shirt 7 Color",
@@ -1185,7 +1200,7 @@
           "displayGenderText": "공용"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "id": "ms-3629785",
           "brand": "바이젝",
           "name": "퍼펙트 특양면 무지 머슬핏 긴팔 티셔츠_5Color",
@@ -1198,21 +1213,6 @@
           "imgUrl": "https://image.msscdn.net/images/goods_img/20231016/3629785/3629785_17909198690546_500.jpg",
           "productUrl": "https://www.musinsa.com/products/3629785",
           "displayGenderText": "남성"
-        },
-        {
-          "rank": 20,
-          "id": "ms-3417709",
-          "brand": "무신사 스탠다드 우먼",
-          "name": "우먼즈 슬림 크루 넥 긴소매 티셔츠 [화이트]",
-          "price": 19900,
-          "originalPrice": 19900,
-          "discountRate": 20,
-          "finalPrice": 15890,
-          "category": "001010",
-          "categoryLabel": "긴소매 티셔츠",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20230720/3417709/3417709_16964869253825_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/3417709",
-          "displayGenderText": "여성"
         }
       ],
       "itemsMale": [
@@ -1585,8 +1585,8 @@
           "name": "[여울 PICK] 울 텐셀 라운드넥 긴팔 티셔츠 MDTS111_6 Colors",
           "price": 48000,
           "originalPrice": 48000,
-          "discountRate": 20,
-          "finalPrice": 38400,
+          "discountRate": 40,
+          "finalPrice": 28970,
           "category": "001010",
           "categoryLabel": "긴소매 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260817/7088577/7088577_17901311609688_500.jpg",
@@ -1810,8 +1810,8 @@
           "name": "Knit Asymmetrical Long Sleeve (FL-193_Charcoal Melange)",
           "price": 85000,
           "originalPrice": 85000,
-          "discountRate": 5,
-          "finalPrice": 80750,
+          "discountRate": 23,
+          "finalPrice": 65030,
           "category": "001010",
           "categoryLabel": "긴소매 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260901/7218873/7218873_17896256608218_500.jpg",
@@ -3238,8 +3238,8 @@
           "name": "바라클라바 후드티 (세미크롭) 라이트",
           "price": 34900,
           "originalPrice": 34900,
-          "discountRate": 6,
-          "finalPrice": 32810,
+          "discountRate": 23,
+          "finalPrice": 26700,
           "category": "001004",
           "categoryLabel": "후드 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20251209/5815090/5815090_17863410959128_500.png",
@@ -3353,21 +3353,6 @@
         },
         {
           "rank": 10,
-          "id": "ms-7824167",
-          "brand": "고리",
-          "name": "스몰포켓 바라클라바 후드티 (멜란지 그레이)",
-          "price": 42500,
-          "originalPrice": 42500,
-          "discountRate": 28,
-          "finalPrice": 30600,
-          "category": "001004",
-          "categoryLabel": "후드 티셔츠",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7824167/7824167_17949836702104_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/7824167",
-          "displayGenderText": "여성"
-        },
-        {
-          "rank": 11,
           "id": "ms-6016046",
           "brand": "브라운브레스",
           "name": "TAG OG HOODIE - 4 COLORS",
@@ -3382,7 +3367,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "id": "ms-2766641",
           "brand": "어나더 아카이브",
           "name": "컬리지 스탠다드 오버 후드티_그레이",
@@ -3397,7 +3382,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "id": "ms-3730374",
           "brand": "무신사 스탠다드 우먼",
           "name": "우먼즈 리브드 슬림 후디드 긴소매 티셔츠 [블랙]",
@@ -3412,7 +3397,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "id": "ms-3731037",
           "brand": "무신사 스탠다드 우먼",
           "name": "우먼즈 리브드 슬림 후디드 긴소매 티셔츠 [다크 그레이]",
@@ -3427,7 +3412,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "id": "ms-2724652",
           "brand": "무신사 스탠다드 우먼",
           "name": "우먼즈 오버사이즈 폴라 플리스 후디드 스웨트셔츠 [아이보리]",
@@ -3442,7 +3427,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "id": "ms-7095366",
           "brand": "레더리",
           "name": "에센셜 하프 집업 후디 [OATMEAL]",
@@ -3457,7 +3442,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "ms-6951109",
           "brand": "에노시",
           "name": "ENOSI Pigment Angel Logo Hoodie [4color]",
@@ -4232,21 +4217,6 @@
         },
         {
           "rank": 11,
-          "id": "ms-6068917",
-          "brand": "프로젝트 웨이브",
-          "name": "Born Slit Top [BLACK]",
-          "price": 74800,
-          "originalPrice": 74800,
-          "discountRate": 10,
-          "finalPrice": 67320,
-          "category": "001002",
-          "categoryLabel": "셔츠/블라우스",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20260302/6068917/6068917_17724568249456_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/6068917",
-          "displayGenderText": "여성"
-        },
-        {
-          "rank": 12,
           "id": "ms-7363172",
           "brand": "어반드레스",
           "name": "하베스트 코듀로이 슬림핏 셔츠_3COL",
@@ -4261,7 +4231,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "id": "ms-3056564",
           "brand": "무신사 스탠다드 우먼",
           "name": "우먼즈 링클프리 셔츠 [화이트]",
@@ -4276,7 +4246,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "id": "ms-7320027",
           "brand": "미쏘",
           "name": "소프트 타이 블라우스RE BLG309B_MIWBLGT0QB",
@@ -4291,7 +4261,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "id": "ms-6014000",
           "brand": "에잇세컨즈",
           "name": "허리 셔링 벨티드 코튼 셔츠  화이트",
@@ -4306,7 +4276,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "id": "ms-5987859",
           "brand": "지오다노",
           "name": "옥스포드 셔츠 346502 [5color]",
@@ -4321,7 +4291,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "ms-5657916",
           "brand": "무신사 스탠다드 우먼",
           "name": "우먼즈 스트라이프 릴렉스드 포플린 셔츠 [스카이 블루]",
@@ -4336,7 +4306,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "id": "ms-7366063",
           "brand": "미쏘",
           "name": "랩 디테일 셔츠_MIWYWGV01B",
@@ -4351,7 +4321,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "id": "ms-5981614",
           "brand": "미치코런던 코시노",
           "name": "3/4 슬리브 슬림 핏 셔츠 화이트",
@@ -4366,7 +4336,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "id": "ms-2712339",
           "brand": "제로스트릿",
           "name": "[10컬러] 타이 블라우스",
@@ -4378,6 +4348,21 @@
           "categoryLabel": "셔츠/블라우스",
           "imgUrl": "https://image.msscdn.net/images/prd_img/20220811/2712339/detail_2712339_17745107260373_500.jpg",
           "productUrl": "https://www.musinsa.com/products/2712339",
+          "displayGenderText": "여성"
+        },
+        {
+          "rank": 20,
+          "id": "ms-3822242",
+          "brand": "무신사 스탠다드 우먼",
+          "name": "우먼즈 슬림 핏 셔츠 [블랙]",
+          "price": 39900,
+          "originalPrice": 39900,
+          "discountRate": 10,
+          "finalPrice": 35890,
+          "category": "001002",
+          "categoryLabel": "셔츠/블라우스",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20240125/3822242/3822242_17168802227169_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/3822242",
           "displayGenderText": "여성"
         }
       ]
@@ -5011,8 +4996,8 @@
           "name": "[주미니PICK] 소프트 코튼 V넥 니트 탑 MDKT127_8 Colors",
           "price": 59000,
           "originalPrice": 59000,
-          "discountRate": 15,
-          "finalPrice": 50150,
+          "discountRate": 64,
+          "finalPrice": 21040,
           "category": "001006",
           "categoryLabel": "니트/스웨터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20250820/5344411/5344411_17951572287402_500.jpg",
@@ -5191,8 +5176,8 @@
           "name": "(우먼) (5 COLOR) 슬림핏 투톤(two-tone) 니트",
           "price": 69000,
           "originalPrice": 69000,
-          "discountRate": 30,
-          "finalPrice": 48300,
+          "discountRate": 50,
+          "finalPrice": 34500,
           "category": "001006",
           "categoryLabel": "니트/스웨터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20230816/3466066/3466066_17168741051602_500.jpg",
@@ -5406,8 +5391,8 @@
           "name": "[컬러 추가] (우먼)라이트 시어쉘 패딩 점퍼 - 6 COLOR",
           "price": 165000,
           "originalPrice": 165000,
-          "discountRate": 57,
-          "finalPrice": 71000,
+          "discountRate": 46,
+          "finalPrice": 89900,
           "category": "002",
           "categoryLabel": "아우터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260819/7104788/7104788_17875486705995_500.jpg",
@@ -5491,6 +5476,21 @@
         },
         {
           "rank": 14,
+          "id": "ms-3790843",
+          "brand": "무신사 스탠다드",
+          "name": "백 사틴 초어 재킷 [네이비]",
+          "price": 89900,
+          "originalPrice": 89900,
+          "discountRate": 12,
+          "finalPrice": 79090,
+          "category": "002",
+          "categoryLabel": "아우터",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20240112/3790843/3790843_17128210791358_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/3790843",
+          "displayGenderText": "남성"
+        },
+        {
+          "rank": 15,
           "id": "ms-5311114",
           "brand": "언탭트 스튜디오",
           "name": "2WAY 비건 스웨이드 블루종 자켓 3Color",
@@ -5505,7 +5505,7 @@
           "displayGenderText": "공용"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "id": "ms-6917754",
           "brand": "무신사 스탠다드 우먼",
           "name": "[시티 레저] 우먼즈 플러피 플리스 집업 재킷 (6 colors)",
@@ -5520,7 +5520,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "id": "ms-4209289",
           "brand": "무신사 스탠다드",
           "name": "캐시미어 블렌드 오버사이즈 미니멀 발마칸 코트 [블랙]",
@@ -5535,7 +5535,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "id": "ms-6805422",
           "brand": "108파운드",
           "name": "[사이즈추가]Molly Reversible Shearling Coat_Dark Brown",
@@ -5550,7 +5550,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "id": "ms-6838154",
           "brand": "스파오",
           "name": "[씬라이트] 여성 후드 재킷_SPJPG4TG24",
@@ -5565,7 +5565,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "id": "ms-5162178",
           "brand": "무신사 스탠다드 우먼",
           "name": "[한소희 PICK] [시티 레저] 우먼즈 후디드 라이트 다운 재킷 [스톤 화이트]",
@@ -5578,21 +5578,6 @@
           "imgUrl": "https://image.msscdn.net/images/goods_img/20250602/5162178/5162178_17888650510734_500.jpg",
           "productUrl": "https://www.musinsa.com/products/5162178",
           "displayGenderText": "여성"
-        },
-        {
-          "rank": 20,
-          "id": "ms-6838639",
-          "brand": "스파오",
-          "name": "베이직 푸퍼_SPJPG4TC11",
-          "price": 69900,
-          "originalPrice": 69900,
-          "discountRate": 23,
-          "finalPrice": 53910,
-          "category": "002",
-          "categoryLabel": "아우터",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20260714/6838639/6838639_17950548723975_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/6838639",
-          "displayGenderText": "공용"
         }
       ],
       "itemsMale": [
@@ -5688,6 +5673,21 @@
         },
         {
           "rank": 7,
+          "id": "ms-3790843",
+          "brand": "무신사 스탠다드",
+          "name": "백 사틴 초어 재킷 [네이비]",
+          "price": 89900,
+          "originalPrice": 89900,
+          "discountRate": 12,
+          "finalPrice": 79090,
+          "category": "002",
+          "categoryLabel": "아우터",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20240112/3790843/3790843_17128210791358_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/3790843",
+          "displayGenderText": "남성"
+        },
+        {
+          "rank": 8,
           "id": "ms-4209289",
           "brand": "무신사 스탠다드",
           "name": "캐시미어 블렌드 오버사이즈 미니멀 발마칸 코트 [블랙]",
@@ -5702,7 +5702,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "id": "ms-5312104",
           "brand": "무신사 스탠다드",
           "name": "[시티 레저] 그리드 폴라 플리스 바라클라바 후디드 집업 [블랙]",
@@ -5717,7 +5717,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "id": "ms-5880366",
           "brand": "아디다스",
           "name": "클래식 트랙탑 - 블랙:화이트 / KE3527",
@@ -5732,7 +5732,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "id": "ms-5328219",
           "brand": "효지",
           "name": "[패션플래닛 PICK] FW 워셔블 에센셜 라운드 크롭 니트 가디건 (7컬러)",
@@ -5747,7 +5747,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "id": "ms-7168648",
           "brand": "엑스오엑스",
           "name": "[해피가이정호 PICK] 소프트 웜 라운드 크롭 니트 가디건(4color)",
@@ -5762,7 +5762,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "id": "ms-6034768",
           "brand": "아디다스",
           "name": "데님 파이어버드 트랙탑 - 블랙 / KD1516",
@@ -5777,7 +5777,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "id": "ms-6966637",
           "brand": "언탭트 스튜디오",
           "name": "2WAY 에센셜 라이트 경량 후드 패딩 자켓 3Color",
@@ -5792,7 +5792,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "id": "ms-1778404",
           "brand": "토피",
           "name": "2WAY 스웻 후드 집업 (MELANGE GREY)",
@@ -5807,7 +5807,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "id": "ms-7868937",
           "brand": "노스페이스",
           "name": "NV3NS51A 남성 퍼피 EX 온볼 패딩 베스트 BLACK",
@@ -5822,7 +5822,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "id": "ms-7307134",
           "brand": "아모우",
           "name": "AMOU Polar Fleece Anorak CREAM",
@@ -5837,7 +5837,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "id": "ms-7615433",
           "brand": "코오롱스포츠",
           "name": "[적립금 추가 5%] 남성 쿠치 웰딩 미드 다운 재킷 TLJDW26611BLK",
@@ -5852,7 +5852,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "id": "ms-7109260",
           "brand": "수아레",
           "name": "[젠플록스X수아레] 데일리 라운드 크롭 가디건 - 5 COLOR",
@@ -5867,7 +5867,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "id": "ms-4438290",
           "brand": "마인드브릿지",
           "name": "[스토커즈 PICK] [ON]두굿_[COUTURE]울 혼방 하프 발마칸 코트 - 4color",
@@ -5880,21 +5880,6 @@
           "imgUrl": "https://image.msscdn.net/images/goods_img/20240912/4438290/4438290_17960148265258_500.jpg",
           "productUrl": "https://www.musinsa.com/products/4438290",
           "displayGenderText": "남성"
-        },
-        {
-          "rank": 20,
-          "id": "ms-5312105",
-          "brand": "무신사 스탠다드",
-          "name": "[시티 레저] 그리드 폴라 플리스 바라클라바 후디드 집업 [머드 그레이]",
-          "price": 69900,
-          "originalPrice": 69900,
-          "discountRate": 30,
-          "finalPrice": 48990,
-          "category": "002",
-          "categoryLabel": "아우터",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20250812/5312105/5312105_17574076155602_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/5312105",
-          "displayGenderText": "남성"
         }
       ],
       "itemsFemale": [
@@ -5905,8 +5890,8 @@
           "name": "[컬러 추가] (우먼)라이트 시어쉘 패딩 점퍼 - 6 COLOR",
           "price": 165000,
           "originalPrice": 165000,
-          "discountRate": 57,
-          "finalPrice": 71000,
+          "discountRate": 46,
+          "finalPrice": 89900,
           "category": "002",
           "categoryLabel": "아우터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260819/7104788/7104788_17875486705995_500.jpg",
@@ -6160,8 +6145,8 @@
           "name": "FLUFFY MIX FUR JACKET, LIGHT GRAY",
           "price": 239000,
           "originalPrice": 239000,
-          "discountRate": 20,
-          "finalPrice": 191200,
+          "discountRate": 32,
+          "finalPrice": 162520,
           "category": "002",
           "categoryLabel": "아우터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20250919/5492383/5492383_17583815452974_500.jpg",
@@ -6175,8 +6160,8 @@
           "name": "Heart Point Double Button Half Coat Black",
           "price": 224000,
           "originalPrice": 224000,
-          "discountRate": 41,
-          "finalPrice": 132720,
+          "discountRate": 65,
+          "finalPrice": 77900,
           "category": "002",
           "categoryLabel": "아우터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20251016/5602941/5602941_17908237376618_500.jpg",
@@ -8897,6 +8882,21 @@
         },
         {
           "rank": 19,
+          "id": "ms-2724664",
+          "brand": "무신사 스탠다드 우먼",
+          "name": "우먼즈 폴라 플리스 베리어블 라운지 스웨트 팬츠 [다크 그레이]",
+          "price": 39900,
+          "originalPrice": 39900,
+          "discountRate": 25,
+          "finalPrice": 29890,
+          "category": "003004",
+          "categoryLabel": "트레이닝/조거",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20220818/2724664/2724664_1_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/2724664",
+          "displayGenderText": "여성"
+        },
+        {
+          "rank": 20,
           "id": "ms-4696427",
           "brand": "포더핏",
           "name": "[기모 OR 일반] 부츠컷 스웨트 팬츠_블랙",
@@ -8909,21 +8909,6 @@
           "imgUrl": "https://image.msscdn.net/images/goods_img/20250103/4696427/4696427_17358755231052_500.jpg",
           "productUrl": "https://www.musinsa.com/products/4696427",
           "displayGenderText": "여성"
-        },
-        {
-          "rank": 20,
-          "id": "ms-2762710",
-          "brand": "무신사 스탠다드 우먼",
-          "name": "우먼즈 기모 릴렉스드 라운지 스웨트 팬츠 [미디엄 그레이]",
-          "price": 45900,
-          "originalPrice": 45900,
-          "discountRate": 25,
-          "finalPrice": 34390,
-          "category": "003004",
-          "categoryLabel": "트레이닝/조거",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20220901/2762710/2762710_17025360508735_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/2762710",
-          "displayGenderText": "여성"
         }
       ]
     },
@@ -8932,6 +8917,21 @@
       "items": [
         {
           "rank": 1,
+          "id": "ms-6180961",
+          "brand": "룰루레몬",
+          "name": "패스트 앤 프리 라인드 러닝 쇼츠 5inch  BLK",
+          "price": 125000,
+          "originalPrice": 125000,
+          "discountRate": 30,
+          "finalPrice": 88000,
+          "category": "003009",
+          "categoryLabel": "반바지",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20260324/6180961/6180961_17975456023727_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/6180961",
+          "displayGenderText": "남성"
+        },
+        {
+          "rank": 2,
           "id": "ms-7165131",
           "brand": "미쏘",
           "name": "포근 밴딩 쇼츠_MIWTHGV10A",
@@ -8946,7 +8946,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "id": "ms-3378570",
           "brand": "무신사 스탠다드 우먼",
           "name": "우먼즈 원 턱 와이드 코듀로이 쇼츠 [블랙]",
@@ -8961,7 +8961,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "id": "ms-4903285",
           "brand": "무신사 스탠다드 스포츠",
           "name": "[2팩] 퀵드라이 스포츠 7인치 쇼츠 (7color)",
@@ -8976,7 +8976,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "id": "ms-1519475",
           "brand": "레이지비",
           "name": "컴팩트 2in1 러닝 쇼츠 남녀 스포츠 레깅스 M (3컬러)",
@@ -8991,7 +8991,7 @@
           "displayGenderText": "공용"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "id": "ms-6595800",
           "brand": "무신사 스탠다드 우먼",
           "name": "우먼즈 폴라 플리스 밴딩 쇼츠 [블랙]",
@@ -9006,14 +9006,14 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "id": "ms-6081212",
           "brand": "렌세",
           "name": "Cargo Micro Rib Shorts Black",
           "price": 42000,
           "originalPrice": 42000,
-          "discountRate": 10,
-          "finalPrice": 37800,
+          "discountRate": 40,
+          "finalPrice": 25200,
           "category": "003009",
           "categoryLabel": "반바지",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260304/6081212/6081212_17730597329568_500.jpg",
@@ -9021,7 +9021,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "id": "ms-4072866",
           "brand": "데꼬로소",
           "name": "워싱 코튼 밴딩 원턱 하프 팬츠 [아이보리]",
@@ -9036,7 +9036,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "id": "ms-7539801",
           "brand": "페이지플린",
           "name": "소프트 기모 핀턱 숏 팬츠_S6DPT001C",
@@ -9051,7 +9051,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "id": "ms-5132747",
           "brand": "에트오소메",
           "name": "[유인 PICK] Leather Patch Cargo Short Pants (Black)",
@@ -9066,7 +9066,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "id": "ms-6068184",
           "brand": "난데",
           "name": "8부 원턱 버뮤다 스웨트 팬츠 3color",
@@ -9081,7 +9081,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "id": "ms-5504963",
           "brand": "무신사 스탠다드 우먼",
           "name": "[한소희 PICK] 우먼즈 마이크로 데님 쇼츠 [블랙]",
@@ -9096,7 +9096,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "id": "ms-7429166",
           "brand": "에잇세컨즈",
           "name": "코듀로이 쇼츠  블랙",
@@ -9111,7 +9111,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "id": "ms-7778922",
           "brand": "미쏘",
           "name": "기모 랩 미니 스커트 팬츠 RE THG921G_MIWTHH11QG",
@@ -9126,7 +9126,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "id": "ms-3048936",
           "brand": "유니어패럴",
           "name": "UA 트윌 밴딩 반바지 오프화이트",
@@ -9141,7 +9141,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "id": "ms-4655528",
           "brand": "러닝라이프",
           "name": "스포츠 반바지 쇼츠 프로 (2IN1) (4color)",
@@ -9156,7 +9156,7 @@
           "displayGenderText": "공용"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "id": "ms-6704436",
           "brand": "무신사 스탠다드 우먼",
           "name": "[빅토리아 울] 우먼즈 미니멀 리브드 니트 쇼츠 [블랙]",
@@ -9171,7 +9171,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "id": "ms-5897325",
           "brand": "그루브라임",
           "name": "면 트윌 풀밴딩 5부 쇼츠 (5COLOR) (LRAMCNH751P)",
@@ -9186,7 +9186,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "id": "ms-5330964",
           "brand": "빼빼",
           "name": "밴딩 실버 펜던트 니트 하프 팬츠 2Color",
@@ -9201,7 +9201,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "id": "ms-5215342",
           "brand": "더스토리",
           "name": "옥스포드 쇼츠 팬츠 (화이트)",
@@ -9214,26 +9214,26 @@
           "imgUrl": "https://image.msscdn.net/images/goods_img/20250630/5215342/5215342_17514711025132_500.jpg",
           "productUrl": "https://www.musinsa.com/products/5215342",
           "displayGenderText": "남성"
-        },
-        {
-          "rank": 20,
-          "id": "ms-4500825",
-          "brand": "콜릿",
-          "name": "[울 ver.] 와이드 레이어드 겨울 반바지 팬츠 [BLACK]",
-          "price": 46000,
-          "originalPrice": 46000,
-          "discountRate": 15,
-          "finalPrice": 39100,
-          "category": "003009",
-          "categoryLabel": "반바지",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20241010/4500825/4500825_17292260418582_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/4500825",
-          "displayGenderText": "여성"
         }
       ],
       "itemsMale": [
         {
           "rank": 1,
+          "id": "ms-6180961",
+          "brand": "룰루레몬",
+          "name": "패스트 앤 프리 라인드 러닝 쇼츠 5inch  BLK",
+          "price": 125000,
+          "originalPrice": 125000,
+          "discountRate": 30,
+          "finalPrice": 88000,
+          "category": "003009",
+          "categoryLabel": "반바지",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20260324/6180961/6180961_17975456023727_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/6180961",
+          "displayGenderText": "남성"
+        },
+        {
+          "rank": 2,
           "id": "ms-4903285",
           "brand": "무신사 스탠다드 스포츠",
           "name": "[2팩] 퀵드라이 스포츠 7인치 쇼츠 (7color)",
@@ -9248,7 +9248,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "id": "ms-4072866",
           "brand": "데꼬로소",
           "name": "워싱 코튼 밴딩 원턱 하프 팬츠 [아이보리]",
@@ -9263,7 +9263,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "id": "ms-6068184",
           "brand": "난데",
           "name": "8부 원턱 버뮤다 스웨트 팬츠 3color",
@@ -9278,7 +9278,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "id": "ms-3048936",
           "brand": "유니어패럴",
           "name": "UA 트윌 밴딩 반바지 오프화이트",
@@ -9293,7 +9293,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "id": "ms-5897325",
           "brand": "그루브라임",
           "name": "면 트윌 풀밴딩 5부 쇼츠 (5COLOR) (LRAMCNH751P)",
@@ -9308,7 +9308,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "id": "ms-5215342",
           "brand": "더스토리",
           "name": "옥스포드 쇼츠 팬츠 (화이트)",
@@ -9323,7 +9323,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "id": "ms-2734514",
           "brand": "푸마",
           "name": "팀라이즈 트레이닝 쇼츠(65733603) 남자 반바지",
@@ -9338,7 +9338,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "id": "ms-4213502",
           "brand": "피지컬가먼츠",
           "name": "P2448 절개 와이드 버뮤다 팬츠 [5 COLOR]",
@@ -9353,7 +9353,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "id": "ms-3276580",
           "brand": "퍼스텝",
           "name": "[2PACK] 쿨믹스 와이드 린넨 라이크 카고 하프팬츠 4종 2PACK SMSP4562",
@@ -9368,7 +9368,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "id": "ms-4172811",
           "brand": "나이키",
           "name": "드라이 핏 폼 7인치 언라인드 버서타일 쇼츠 M - 블랙:화이트 / DV9858-010",
@@ -9383,7 +9383,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "id": "ms-2440025",
           "brand": "언리미트",
           "name": "Corduroy Shorts (U25BBPT511)",
@@ -9398,7 +9398,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "id": "ms-5944483",
           "brand": "에드리엘로스",
           "name": "나일론 쇼츠 5color",
@@ -9413,7 +9413,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "id": "ms-2439242",
           "brand": "에이치덱스",
           "name": "액티브 쇼츠 8 color",
@@ -9428,7 +9428,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "id": "ms-7814386",
           "brand": "아르메데스",
           "name": "남성용 에어메쉬 액티브 하프팬츠 빅사이즈 반바지 NAR-7800",
@@ -9443,7 +9443,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "id": "ms-4989763",
           "brand": "르아르",
           "name": "에브리데이 버뮤다 데님 쇼츠 [블랙]",
@@ -9458,7 +9458,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "id": "ms-4203536",
           "brand": "에스이에스티",
           "name": "[2PACK] 버뮤다 와이드핏 원턱 트레이닝 반바지 - 6Color",
@@ -9473,7 +9473,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "id": "ms-6444785",
           "brand": "더뮤지엄비지터",
           "name": "26 APPLIQUE BERMUDA PANTS (OLIVE)",
@@ -9488,7 +9488,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "id": "ms-5028601",
           "brand": "토런스",
           "name": "액티브 엘리트 리플렉티브 쇼츠 - Black",
@@ -9503,7 +9503,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "id": "ms-7814054",
           "brand": "아디다스",
           "name": "오운 더 런 쇼츠 HB7454",
@@ -9515,21 +9515,6 @@
           "categoryLabel": "반바지",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7814054/7814054_17949831660595_500.jpg",
           "productUrl": "https://www.musinsa.com/products/7814054",
-          "displayGenderText": "남성"
-        },
-        {
-          "rank": 20,
-          "id": "ms-7177973",
-          "brand": "아디다스",
-          "name": "런잇 쇼츠 IL7232",
-          "price": 49000,
-          "originalPrice": 49000,
-          "discountRate": 44,
-          "finalPrice": 27440,
-          "category": "003009",
-          "categoryLabel": "반바지",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20260827/7177973/7177973_17877939370270_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/7177973",
           "displayGenderText": "남성"
         }
       ],
@@ -9586,8 +9571,8 @@
           "name": "Cargo Micro Rib Shorts Black",
           "price": 42000,
           "originalPrice": 42000,
-          "discountRate": 10,
-          "finalPrice": 37800,
+          "discountRate": 40,
+          "finalPrice": 25200,
           "category": "003009",
           "categoryLabel": "반바지",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260304/6081212/6081212_17730597329568_500.jpg",
