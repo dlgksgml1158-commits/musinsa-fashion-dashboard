@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:55:24.631341+00:00",
+  "updatedAt": "2026-12-20T19:40:22.016137+00:00",
   "categories": {
     "001001": {
       "label": "반소매 티셔츠",
@@ -3322,8 +3322,8 @@
           "name": "Sideways Hoodie GRAY",
           "price": 98000,
           "originalPrice": 98000,
-          "discountRate": 65,
-          "finalPrice": 34500,
+          "discountRate": 64,
+          "finalPrice": 35280,
           "category": "001004",
           "categoryLabel": "후드 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7307116/7307116_17896078364417_500.jpg",
@@ -4639,7 +4639,7 @@
     "001006": {
       "label": "니트/스웨터",
       "all": {
-        "avg": 55648,
+        "avg": 55551,
         "min": 16120,
         "max": 141550,
         "count": 60
@@ -4651,7 +4651,7 @@
         "count": 6
       },
       "female": {
-        "avg": 55896,
+        "avg": 55780,
         "min": 16120,
         "max": 141550,
         "count": 50
@@ -5566,22 +5566,22 @@
     "002": {
       "label": "아우터",
       "all": {
-        "avg": 178041,
+        "avg": 183790,
         "min": 21900,
         "max": 1440000,
         "count": 60
       },
       "male": {
-        "avg": 142887,
+        "avg": 151540,
         "min": 43200,
         "max": 378100,
-        "count": 12
+        "count": 11
       },
       "female": {
-        "avg": 190284,
+        "avg": 194882,
         "min": 21900,
         "max": 1440000,
-        "count": 43
+        "count": 44
       },
       "items": [
         {
@@ -5963,21 +5963,6 @@
         },
         {
           "rank": 6,
-          "id": "ms-7850468",
-          "brand": "카고브로스",
-          "name": "베이직 퀄팅 자켓  (카키)",
-          "price": 89000,
-          "originalPrice": 89000,
-          "discountRate": 46,
-          "finalPrice": 47700,
-          "category": "002",
-          "categoryLabel": "아우터",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20261119/7850468/7850468_17951587876824_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/7850468",
-          "displayGenderText": "남성"
-        },
-        {
-          "rank": 7,
           "id": "ms-7812417",
           "brand": "아디다스",
           "name": "소프트 럭스 트랙 탑 KF0347",
@@ -5992,7 +5977,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "id": "ms-7480874",
           "brand": "앵글런",
           "name": "Tactical L7 Thinsulate Jacket - Grey Brown",
@@ -6007,7 +5992,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "id": "ms-7859514",
           "brand": "아날로그무드",
           "name": "세미 크롭 카라 가디건 (소라)",
@@ -6022,7 +6007,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "id": "ms-7870582",
           "brand": "무건",
           "name": "프론트 커브 하이넥 하프코트_차콜",
@@ -6037,7 +6022,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "id": "ms-7863789",
           "brand": "지오다노",
           "name": "나일론 목넥 패딩 푸퍼 076930 [4color]",
@@ -6052,7 +6037,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "id": "ms-7539666",
           "brand": "노스페이스",
           "name": "NJ3NS62A 남성 엘도라 EX 온볼 패딩 자켓 BLACK",
@@ -6067,7 +6052,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "id": "ms-7859575",
           "brand": "아날로그무드",
           "name": "울 라이크 오버사이즈 블레이저 (블랙)",
@@ -6082,7 +6067,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "id": "ms-7702765",
           "brand": "에잇세컨즈",
           "name": "패턴 플리스 집업 재킷  카키",
@@ -6097,7 +6082,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "id": "ms-7859545",
           "brand": "아날로그무드",
           "name": "벨로아 클래식 라운드 가디건 (블랙)",
@@ -6112,7 +6097,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "id": "ms-7802765",
           "brand": "디안티플랫폼",
           "name": "퍼 카라 크롭 푸퍼 블루종 (블랙)",
@@ -6127,7 +6112,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "ms-7822790",
           "brand": "아디다스",
           "name": "오운 더 런 자켓 M FL6964",
@@ -6142,7 +6127,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "id": "ms-7204994",
           "brand": "미나브",
           "name": "캐시미어 울 블랜드 헤링턴 자켓 [3COLOR]",
@@ -6157,7 +6142,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "id": "ms-5475891",
           "brand": "트래블",
           "name": "멜팅 체크 라이트 패딩 자켓 민트 그레이",
@@ -6172,7 +6157,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "id": "ms-7680450",
           "brand": "마뗑킴",
           "name": "HEAVY FLEECE COLOR BLOCK JUMPER IN MIX",
@@ -6184,6 +6169,21 @@
           "categoryLabel": "아우터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261102/7680450/7680450_17936695070873_500.jpg",
           "productUrl": "https://www.musinsa.com/products/7680450",
+          "displayGenderText": "남성"
+        },
+        {
+          "rank": 20,
+          "id": "ms-7868933",
+          "brand": "노스페이스",
+          "name": "NC1DS52B 남성 무브 라이트 EX 하이브리드 다운 코트 REAL BLACK",
+          "price": 379000,
+          "originalPrice": 379000,
+          "discountRate": 36,
+          "finalPrice": 242560,
+          "category": "002",
+          "categoryLabel": "아우터",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20261123/7868933/7868933_17954243417897_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/7868933",
           "displayGenderText": "남성"
         }
       ],
@@ -9274,7 +9274,7 @@
     "003009": {
       "label": "반바지",
       "all": {
-        "avg": 50029,
+        "avg": 50056,
         "min": 9000,
         "max": 159600,
         "count": 60
@@ -9286,7 +9286,7 @@
         "count": 10
       },
       "female": {
-        "avg": 51822,
+        "avg": 51855,
         "min": 19280,
         "max": 159600,
         "count": 48
