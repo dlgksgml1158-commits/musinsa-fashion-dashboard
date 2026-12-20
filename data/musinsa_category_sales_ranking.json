@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:24:35.656561+00:00",
+  "updatedAt": "2026-12-20T10:58:37.414436+00:00",
   "period": "최근 1주일 판매량순",
   "categories": {
     "001001": {
@@ -297,8 +297,8 @@
           "name": "[3PACK] 순면 30수 스텐다드핏 라운드넥 반팔티셔츠 3팩 (2color)",
           "price": 29900,
           "originalPrice": 29900,
-          "discountRate": 43,
-          "finalPrice": 17010,
+          "discountRate": 49,
+          "finalPrice": 15300,
           "category": "001001",
           "categoryLabel": "반소매 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20220810/2708908/2708908_17859082264270_500.png",
@@ -8400,21 +8400,6 @@
         },
         {
           "rank": 9,
-          "id": "ms-6719695",
-          "brand": "무신사 스탠다드",
-          "name": "기모 라운지 스웨트 팬츠 [블랙]",
-          "price": 45900,
-          "originalPrice": 45900,
-          "discountRate": 5,
-          "finalPrice": 43590,
-          "category": "003004",
-          "categoryLabel": "트레이닝/조거",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20260623/6719695/6719695_17883274694992_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/6719695",
-          "displayGenderText": "남성"
-        },
-        {
-          "rank": 10,
           "id": "ms-5215545",
           "brand": "무신사 스탠다드",
           "name": "[시티 레저] 속기모 와이드 벨티드 파라슈트 팬츠 [블랙]",
@@ -8429,7 +8414,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "id": "ms-6719773",
           "brand": "무신사 스탠다드",
           "name": "기모 커브드 스웨트 팬츠 [블랙]",
@@ -8444,7 +8429,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "id": "ms-6968074",
           "brand": "디키즈",
           "name": "폴라텍 플리스 더블니 팬츠 Black",
@@ -8459,7 +8444,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "id": "ms-7152603",
           "brand": "모즈모즈",
           "name": "투턱 와이드 기모 벌룬 스웨트팬츠 메란지",
@@ -8474,7 +8459,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "id": "ms-7152607",
           "brand": "모즈모즈",
           "name": "투턱 와이드 기모 벌룬 스웨트팬츠 블랙",
@@ -8489,7 +8474,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "id": "ms-5852853",
           "brand": "오프메이드",
           "name": "[기모추가] 사이드핀턱 와이드 스웨트팬츠 핀턱 트레이닝바지_블랙",
@@ -8504,7 +8489,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "id": "ms-6719775",
           "brand": "무신사 스탠다드",
           "name": "기모 커브드 스웨트 팬츠 [미디엄 그레이]",
@@ -8519,7 +8504,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "ms-7676504",
           "brand": "음",
           "name": "헤비후리스 스트링 기모안감 와이드밴딩팬츠 3COLOR",
@@ -8534,7 +8519,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "id": "ms-5205805",
           "brand": "무신사 스탠다드",
           "name": "기모 원 턱 와이드 라운지 스웨트 팬츠 [미디엄 그레이]",
@@ -8549,7 +8534,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "id": "ms-6710483",
           "brand": "무신사 스탠다드",
           "name": "원 턱 와이드 라운지 스웨트 팬츠 [블랙]",
@@ -8564,7 +8549,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "id": "ms-2795604",
           "brand": "무신사 스탠다드",
           "name": "폴라 플리스 베리어블 라운지 스웨트 팬츠 [블랙]",
@@ -8576,6 +8561,21 @@
           "categoryLabel": "트레이닝/조거",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20220915/2795604/2795604_1_500.jpg",
           "productUrl": "https://www.musinsa.com/products/2795604",
+          "displayGenderText": "남성"
+        },
+        {
+          "rank": 20,
+          "id": "ms-7573821",
+          "brand": "아모우",
+          "name": "빈티지 사이드 스트라이프 스웻팬츠 네이비",
+          "price": 95000,
+          "originalPrice": 95000,
+          "discountRate": 60,
+          "finalPrice": 38000,
+          "category": "003004",
+          "categoryLabel": "트레이닝/조거",
+          "imgUrl": "https://image.msscdn.net/images/prd_img/20261021/7573821/detail_7573821_17925563650063_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/7573821",
           "displayGenderText": "남성"
         }
       ],
