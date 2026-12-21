@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-20T22:55:12.527561+00:00",
+  "updatedAt": "2026-12-21T01:38:26.613523+00:00",
   "categories": {
     "001001": {
       "label": "반소매 티셔츠",
       "all": {
-        "avg": 29928,
+        "avg": 29978,
         "min": 9000,
         "max": 63790,
         "count": 60
@@ -16,7 +16,7 @@
         "count": 25
       },
       "female": {
-        "avg": 29726,
+        "avg": 29883,
         "min": 10000,
         "max": 61750,
         "count": 19
@@ -783,8 +783,8 @@
           "name": "SMALL HEARTTRACK OVER FIT TEE_WHITE",
           "price": 49500,
           "originalPrice": 49500,
-          "discountRate": 24,
-          "finalPrice": 37850,
+          "discountRate": 18,
+          "finalPrice": 40830,
           "category": "001001",
           "categoryLabel": "반소매 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20240220/3884752/3884752_17132283124679_500.jpg",
@@ -931,7 +931,7 @@
     "001010": {
       "label": "긴소매 티셔츠",
       "all": {
-        "avg": 45714,
+        "avg": 46018,
         "min": 9900,
         "max": 220000,
         "count": 60
@@ -943,7 +943,7 @@
         "count": 6
       },
       "female": {
-        "avg": 43820,
+        "avg": 44200,
         "min": 11800,
         "max": 70200,
         "count": 48
@@ -986,8 +986,8 @@
           "name": "Cream donuts long sleeve, Pink",
           "price": 69000,
           "originalPrice": 69000,
-          "discountRate": 15,
-          "finalPrice": 58650,
+          "discountRate": 0,
+          "finalPrice": 69000,
           "category": "001010",
           "categoryLabel": "긴소매 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812353/7812353_17948939527020_500.jpg",
@@ -1590,8 +1590,8 @@
           "name": "Cream donuts long sleeve, Pink",
           "price": 69000,
           "originalPrice": 69000,
-          "discountRate": 15,
-          "finalPrice": 58650,
+          "discountRate": 0,
+          "finalPrice": 69000,
           "category": "001010",
           "categoryLabel": "긴소매 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812353/7812353_17948939527020_500.jpg",
@@ -1770,8 +1770,8 @@
           "name": "Cream donuts long sleeve, Black",
           "price": 69000,
           "originalPrice": 69000,
-          "discountRate": 15,
-          "finalPrice": 58650,
+          "discountRate": 0,
+          "finalPrice": 69000,
           "category": "001010",
           "categoryLabel": "긴소매 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812484/7812484_17953986062618_500.jpg",
@@ -1830,8 +1830,8 @@
           "name": "배색 레이어드 드레이프 긴소매 티셔츠  애쉬",
           "price": 39900,
           "originalPrice": 39900,
-          "discountRate": 25,
-          "finalPrice": 29900,
+          "discountRate": 36,
+          "finalPrice": 25420,
           "category": "001010",
           "categoryLabel": "긴소매 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261111/7766710/7766710_17943808116910_500.jpg",
@@ -1858,7 +1858,7 @@
     "001005": {
       "label": "맨투맨/스웨트",
       "all": {
-        "avg": 48963,
+        "avg": 48906,
         "min": 13600,
         "max": 159000,
         "count": 60
@@ -4639,7 +4639,7 @@
     "001006": {
       "label": "니트/스웨터",
       "all": {
-        "avg": 55551,
+        "avg": 55266,
         "min": 16120,
         "max": 141550,
         "count": 60
@@ -4651,7 +4651,7 @@
         "count": 6
       },
       "female": {
-        "avg": 55780,
+        "avg": 55438,
         "min": 16120,
         "max": 141550,
         "count": 50
@@ -5566,22 +5566,22 @@
     "002": {
       "label": "아우터",
       "all": {
-        "avg": 183790,
+        "avg": 182910,
         "min": 21900,
         "max": 1440000,
         "count": 60
       },
       "male": {
-        "avg": 151540,
+        "avg": 148828,
         "min": 43200,
         "max": 378100,
-        "count": 11
+        "count": 12
       },
       "female": {
-        "avg": 194882,
+        "avg": 195419,
         "min": 21900,
         "max": 1440000,
-        "count": 44
+        "count": 43
       },
       "items": [
         {
@@ -5676,6 +5676,21 @@
         },
         {
           "rank": 7,
+          "id": "ms-7883946",
+          "brand": "올어바웃뉴",
+          "name": "워싱 퍼 탈부착 패딩 자켓 카키 ANA4UP04AKH",
+          "price": 159900,
+          "originalPrice": 159900,
+          "discountRate": 26,
+          "finalPrice": 119000,
+          "category": "002",
+          "categoryLabel": "아우터",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20261125/7883946/7883946_17955735075005_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/7883946",
+          "displayGenderText": "남성"
+        },
+        {
+          "rank": 8,
           "id": "ms-7836556",
           "brand": "에트오소메",
           "name": "Fur Collar Shirring Bomber Jacket (Black)",
@@ -5690,7 +5705,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "id": "ms-7750624",
           "brand": "247시리즈",
           "name": "레더 트리밍 캐시미어 블랜드 하프 코트 BLACK",
@@ -5705,7 +5720,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "id": "ms-7811466",
           "brand": "어패럴아카이브",
           "name": "Linto wool boucle half coat - Ivory",
@@ -5720,7 +5735,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "id": "ms-7859509",
           "brand": "아날로그무드",
           "name": "울 라운드 레스 니트 집업 가디건 (브라운)",
@@ -5735,7 +5750,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "id": "ms-7850579",
           "brand": "오얼즈",
           "name": "Shearling Fur Vest - Ivory",
@@ -5750,7 +5765,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "id": "ms-7947183",
           "brand": "나인식스뉴욕",
           "name": "반하이넥 벨티드 베이직 롱 코트 (NQ4JH019L0)",
@@ -5765,7 +5780,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "id": "ms-7878795",
           "brand": "아모우",
           "name": "[2PACK 기획상품] AMOU Polar Fleece Anorak",
@@ -5780,7 +5795,7 @@
           "displayGenderText": ""
         },
         {
-          "rank": 14,
+          "rank": 15,
           "id": "ms-7788153",
           "brand": "미쏘",
           "name": "[미쏘x지애] 울혼방 벨티드 하프코트_MIWJHGCB01",
@@ -5795,7 +5810,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "id": "ms-7903285",
           "brand": "카파",
           "name": "립스탑 후드 경량 패딩 점퍼 여성 3colors",
@@ -5810,7 +5825,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "id": "ms-7859692",
           "brand": "아날로그무드",
           "name": "프리미엄 헤비 울 더블 코트 (블랙)",
@@ -5825,7 +5840,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "id": "ms-7927728",
           "brand": "더그린랩",
           "name": "하이넥 벨티드 더블 숏자켓 [블랙]",
@@ -5840,7 +5855,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "id": "ms-7807779",
           "brand": "코오롱스포츠",
           "name": "[적립금 선할인 5%] 여성 안타티카 울 프리미어 롱 헤비 다운 재킷 TVJDW26664MML",
@@ -5855,7 +5870,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "id": "ms-7835276",
           "brand": "에트오소메",
           "name": "Buckle Strap Fur Hood Bomber Jacket (Khaki)",
@@ -5868,26 +5883,26 @@
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7835276/7835276_17950514182285_500.jpg",
           "productUrl": "https://www.musinsa.com/products/7835276",
           "displayGenderText": "여성"
-        },
-        {
-          "rank": 20,
-          "id": "ms-7859511",
-          "brand": "아날로그무드",
-          "name": "울 라운드 레스 니트 집업 가디건 (블랙)",
-          "price": 91000,
-          "originalPrice": 91000,
-          "discountRate": 47,
-          "finalPrice": 48600,
-          "category": "002",
-          "categoryLabel": "아우터",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20261119/7859511/7859511_17954113977242_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/7859511",
-          "displayGenderText": "남성"
         }
       ],
       "itemsMale": [
         {
           "rank": 1,
+          "id": "ms-7883946",
+          "brand": "올어바웃뉴",
+          "name": "워싱 퍼 탈부착 패딩 자켓 카키 ANA4UP04AKH",
+          "price": 159900,
+          "originalPrice": 159900,
+          "discountRate": 26,
+          "finalPrice": 119000,
+          "category": "002",
+          "categoryLabel": "아우터",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20261125/7883946/7883946_17955735075005_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/7883946",
+          "displayGenderText": "남성"
+        },
+        {
+          "rank": 2,
           "id": "ms-7750624",
           "brand": "247시리즈",
           "name": "레더 트리밍 캐시미어 블랜드 하프 코트 BLACK",
@@ -5902,7 +5917,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "id": "ms-7859509",
           "brand": "아날로그무드",
           "name": "울 라운드 레스 니트 집업 가디건 (브라운)",
@@ -5917,7 +5932,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "id": "ms-7859692",
           "brand": "아날로그무드",
           "name": "프리미엄 헤비 울 더블 코트 (블랙)",
@@ -5932,7 +5947,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "id": "ms-7859511",
           "brand": "아날로그무드",
           "name": "울 라운드 레스 니트 집업 가디건 (블랙)",
@@ -5947,7 +5962,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "id": "ms-7743570",
           "brand": "브랜디드",
           "name": "DOUBLE LONG COAT [BLACK]",
@@ -5962,7 +5977,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "id": "ms-7812417",
           "brand": "아디다스",
           "name": "소프트 럭스 트랙 탑 KF0347",
@@ -5977,7 +5992,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "id": "ms-7480874",
           "brand": "앵글런",
           "name": "Tactical L7 Thinsulate Jacket - Grey Brown",
@@ -5992,7 +6007,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "id": "ms-7859514",
           "brand": "아날로그무드",
           "name": "세미 크롭 카라 가디건 (소라)",
@@ -6007,7 +6022,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "id": "ms-7870582",
           "brand": "무건",
           "name": "프론트 커브 하이넥 하프코트_차콜",
@@ -6022,7 +6037,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "id": "ms-7863789",
           "brand": "지오다노",
           "name": "나일론 목넥 패딩 푸퍼 076930 [4color]",
@@ -6037,7 +6052,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "id": "ms-7539666",
           "brand": "노스페이스",
           "name": "NJ3NS62A 남성 엘도라 EX 온볼 패딩 자켓 BLACK",
@@ -6052,7 +6067,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "id": "ms-7859575",
           "brand": "아날로그무드",
           "name": "울 라이크 오버사이즈 블레이저 (블랙)",
@@ -6067,14 +6082,14 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "id": "ms-7702765",
           "brand": "에잇세컨즈",
           "name": "패턴 플리스 집업 재킷  카키",
           "price": 99900,
           "originalPrice": 99900,
-          "discountRate": 40,
-          "finalPrice": 59900,
+          "discountRate": 49,
+          "finalPrice": 50920,
           "category": "002",
           "categoryLabel": "아우터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7702765/7702765_17937625248203_500.jpg",
@@ -6082,7 +6097,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "id": "ms-7859545",
           "brand": "아날로그무드",
           "name": "벨로아 클래식 라운드 가디건 (블랙)",
@@ -6097,7 +6112,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "id": "ms-7802765",
           "brand": "디안티플랫폼",
           "name": "퍼 카라 크롭 푸퍼 블루종 (블랙)",
@@ -6112,7 +6127,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "id": "ms-7822790",
           "brand": "아디다스",
           "name": "오운 더 런 자켓 M FL6964",
@@ -6127,7 +6142,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "id": "ms-7204994",
           "brand": "미나브",
           "name": "캐시미어 울 블랜드 헤링턴 자켓 [3COLOR]",
@@ -6142,7 +6157,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "id": "ms-5475891",
           "brand": "트래블",
           "name": "멜팅 체크 라이트 패딩 자켓 민트 그레이",
@@ -6157,7 +6172,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "id": "ms-7680450",
           "brand": "마뗑킴",
           "name": "HEAVY FLEECE COLOR BLOCK JUMPER IN MIX",
@@ -6169,21 +6184,6 @@
           "categoryLabel": "아우터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261102/7680450/7680450_17936695070873_500.jpg",
           "productUrl": "https://www.musinsa.com/products/7680450",
-          "displayGenderText": "남성"
-        },
-        {
-          "rank": 20,
-          "id": "ms-7868933",
-          "brand": "노스페이스",
-          "name": "NC1DS52B 남성 무브 라이트 EX 하이브리드 다운 코트 REAL BLACK",
-          "price": 379000,
-          "originalPrice": 379000,
-          "discountRate": 36,
-          "finalPrice": 242560,
-          "category": "002",
-          "categoryLabel": "아우터",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20261123/7868933/7868933_17954243417897_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/7868933",
           "displayGenderText": "남성"
         }
       ],
@@ -6493,22 +6493,22 @@
     "003002": {
       "label": "데님 팬츠",
       "all": {
-        "avg": 60847,
+        "avg": 63301,
         "min": 9900,
         "max": 151470,
         "count": 60
       },
       "male": {
-        "avg": 59257,
+        "avg": 62591,
         "min": 9900,
         "max": 151470,
-        "count": 22
+        "count": 23
       },
       "female": {
-        "avg": 56000,
+        "avg": 58404,
         "min": 17740,
-        "max": 139000,
-        "count": 29
+        "max": 148000,
+        "count": 28
       },
       "items": [
         {
@@ -6578,8 +6578,8 @@
           "name": "포근 핏업데님 부츠컷_MIWTJH110J",
           "price": 59900,
           "originalPrice": 59900,
-          "discountRate": 20,
-          "finalPrice": 47910,
+          "discountRate": 21,
+          "finalPrice": 47420,
           "category": "003002",
           "categoryLabel": "데님 팬츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261111/7767243/7767243_17954763653255_500.jpg",
@@ -7182,8 +7182,8 @@
           "name": "포근 핏업데님 부츠컷_MIWTJH110J",
           "price": 59900,
           "originalPrice": 59900,
-          "discountRate": 20,
-          "finalPrice": 47910,
+          "discountRate": 21,
+          "finalPrice": 47420,
           "category": "003002",
           "categoryLabel": "데님 팬츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261111/7767243/7767243_17954763653255_500.jpg",
@@ -7347,8 +7347,8 @@
           "name": "Soho straight jeans, Vintage Blue",
           "price": 124000,
           "originalPrice": 124000,
-          "discountRate": 15,
-          "finalPrice": 105400,
+          "discountRate": 0,
+          "finalPrice": 124000,
           "category": "003002",
           "categoryLabel": "데님 팬츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261111/7762395/7762395_17943827073275_500.jpg",
@@ -7392,8 +7392,8 @@
           "name": "[클리시어×에바] Everyday bootcut jeans, Vintage Blue",
           "price": 148000,
           "originalPrice": 148000,
-          "discountRate": 15,
-          "finalPrice": 125800,
+          "discountRate": 0,
+          "finalPrice": 148000,
           "category": "003002",
           "categoryLabel": "데님 팬츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7826251/7826251_17968683569097_500.jpg",
@@ -7420,7 +7420,7 @@
     "003008": {
       "label": "슬랙스",
       "all": {
-        "avg": 55051,
+        "avg": 54902,
         "min": 11990,
         "max": 178000,
         "count": 60
@@ -7432,7 +7432,7 @@
         "count": 31
       },
       "female": {
-        "avg": 51707,
+        "avg": 51209,
         "min": 12880,
         "max": 162000,
         "count": 18
@@ -7460,8 +7460,8 @@
           "name": "폴리피치 기모 안감 와이드 슬랙스  베이지",
           "price": 59900,
           "originalPrice": 59900,
-          "discountRate": 33,
-          "finalPrice": 39900,
+          "discountRate": 43,
+          "finalPrice": 33920,
           "category": "003008",
           "categoryLabel": "슬랙스",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261208/7984516/7984516_17967124618831_500.jpg",
@@ -7625,8 +7625,8 @@
           "name": "반밴딩 세미와이드 슬랙스  애쉬",
           "price": 49900,
           "originalPrice": 49900,
-          "discountRate": 60,
-          "finalPrice": 19900,
+          "discountRate": 66,
+          "finalPrice": 16920,
           "category": "003008",
           "categoryLabel": "슬랙스",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260220/6038054/6038054_17769361472596_500.jpg",
@@ -8064,8 +8064,8 @@
           "name": "폴리피치 기모 안감 와이드 슬랙스  베이지",
           "price": 59900,
           "originalPrice": 59900,
-          "discountRate": 33,
-          "finalPrice": 39900,
+          "discountRate": 43,
+          "finalPrice": 33920,
           "category": "003008",
           "categoryLabel": "슬랙스",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261208/7984516/7984516_17967124618831_500.jpg",
@@ -8124,8 +8124,8 @@
           "name": "반밴딩 세미와이드 슬랙스  애쉬",
           "price": 49900,
           "originalPrice": 49900,
-          "discountRate": 60,
-          "finalPrice": 19900,
+          "discountRate": 66,
+          "finalPrice": 16920,
           "category": "003008",
           "categoryLabel": "슬랙스",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260220/6038054/6038054_17769361472596_500.jpg",
@@ -8347,7 +8347,7 @@
     "003004": {
       "label": "트레이닝/조거",
       "all": {
-        "avg": 47669,
+        "avg": 47494,
         "min": 9900,
         "max": 142200,
         "count": 60
@@ -8359,7 +8359,7 @@
         "count": 7
       },
       "female": {
-        "avg": 57025,
+        "avg": 56685,
         "min": 23190,
         "max": 142200,
         "count": 31
@@ -8412,21 +8412,6 @@
         },
         {
           "rank": 4,
-          "id": "ms-7805798",
-          "brand": "씨타",
-          "name": "Terry Leg Warmer Layered Pants_CTB598(Charcoal)",
-          "price": 89000,
-          "originalPrice": 89000,
-          "discountRate": 31,
-          "finalPrice": 61240,
-          "category": "003004",
-          "categoryLabel": "트레이닝/조거",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7805798/7805798_17950126318183_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/7805798",
-          "displayGenderText": "여성"
-        },
-        {
-          "rank": 5,
           "id": "ms-4747264",
           "brand": "러닝라이프",
           "name": "올웨더 트레이닝 러닝 조거 팬츠",
@@ -8441,7 +8426,7 @@
           "displayGenderText": "공용"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "id": "ms-7708066",
           "brand": "스켈리웩",
           "name": "에센셜 로고 와이드 플리스 팬츠[와인]",
@@ -8456,7 +8441,7 @@
           "displayGenderText": "공용"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "id": "ms-7805803",
           "brand": "씨타",
           "name": "Essential Curved Sweatpants_CTB596(Charcoal)",
@@ -8471,7 +8456,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "id": "ms-7821251",
           "brand": "카미로루아",
           "name": "outfit 와이드팬츠_그레이",
@@ -8486,7 +8471,7 @@
           "displayGenderText": "공용"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "id": "ms-7824806",
           "brand": "아디다스",
           "name": "댄스 스포츠 우븐 바나나 팬츠 - 블랙 / LE8844",
@@ -8501,7 +8486,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "id": "ms-7708071",
           "brand": "스켈리웩",
           "name": "사이드 패널 라인 플리스 팬츠[틸블루]",
@@ -8516,7 +8501,7 @@
           "displayGenderText": "공용"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "id": "ms-7905493",
           "brand": "포레스트핏",
           "name": "우먼 커브드 벌룬핏 절개 기모 스웨트 팬츠 (블랙) FRP26013BK",
@@ -8531,7 +8516,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "id": "ms-7813854",
           "brand": "아디다스",
           "name": "아스트로 윈드 팬츠M H13238",
@@ -8546,7 +8531,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "id": "ms-7800040",
           "brand": "쏘비",
           "name": "(기모) 포그 세미로우 스웻팬츠 - 플럼",
@@ -8561,7 +8546,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "id": "ms-7948258",
           "brand": "페퍼시즈닝",
           "name": "[기모 원단] 데일리 코듀로이 와이드팬츠 2color",
@@ -8576,7 +8561,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "id": "ms-7718199",
           "brand": "어반드레스",
           "name": "문릿 테리 본딩 스웨트 팬츠_5COL",
@@ -8591,7 +8576,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "id": "ms-7533973",
           "brand": "108파운드",
           "name": "Hug Fleece Jogger Pants_Charcoal",
@@ -8606,7 +8591,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "ms-7905467",
           "brand": "포레스트핏",
           "name": "우먼 커브드 벌룬핏 절개 기모 스웨트 팬츠 (그레이) FRP26013GR",
@@ -8621,7 +8606,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "id": "ms-7800609",
           "brand": "쏘비",
           "name": "지브라 커브드 롱팬츠 [블루]",
@@ -8636,7 +8621,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "id": "ms-7805593",
           "brand": "그노크",
           "name": "커브드 와이드 플리스 팬츠[네이비]",
@@ -8651,7 +8636,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "id": "ms-7862133",
           "brand": "글로니",
           "name": "CUDDLY STRING PANTS (MIDNIGHT NAVY)",
@@ -8663,6 +8648,21 @@
           "categoryLabel": "트레이닝/조거",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261120/7862133/7862133_17957422499802_500.jpg",
           "productUrl": "https://www.musinsa.com/products/7862133",
+          "displayGenderText": "여성"
+        },
+        {
+          "rank": 20,
+          "id": "ms-7811688",
+          "brand": "아디다스",
+          "name": "퓨처 아이콘 3-스트라이프 오픈헴 팬츠 IN9474",
+          "price": 89000,
+          "originalPrice": 89000,
+          "discountRate": 50,
+          "finalPrice": 44500,
+          "category": "003004",
+          "categoryLabel": "트레이닝/조거",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7811688/7811688_17949837045211_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/7811688",
           "displayGenderText": "여성"
         }
       ],
@@ -8971,21 +8971,6 @@
       "itemsFemale": [
         {
           "rank": 1,
-          "id": "ms-7805798",
-          "brand": "씨타",
-          "name": "Terry Leg Warmer Layered Pants_CTB598(Charcoal)",
-          "price": 89000,
-          "originalPrice": 89000,
-          "discountRate": 31,
-          "finalPrice": 61240,
-          "category": "003004",
-          "categoryLabel": "트레이닝/조거",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7805798/7805798_17950126318183_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/7805798",
-          "displayGenderText": "여성"
-        },
-        {
-          "rank": 2,
           "id": "ms-7805803",
           "brand": "씨타",
           "name": "Essential Curved Sweatpants_CTB596(Charcoal)",
@@ -9000,7 +8985,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 3,
+          "rank": 2,
           "id": "ms-7824806",
           "brand": "아디다스",
           "name": "댄스 스포츠 우븐 바나나 팬츠 - 블랙 / LE8844",
@@ -9015,7 +9000,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 4,
+          "rank": 3,
           "id": "ms-7905493",
           "brand": "포레스트핏",
           "name": "우먼 커브드 벌룬핏 절개 기모 스웨트 팬츠 (블랙) FRP26013BK",
@@ -9030,7 +9015,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "id": "ms-7800040",
           "brand": "쏘비",
           "name": "(기모) 포그 세미로우 스웻팬츠 - 플럼",
@@ -9045,7 +9030,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "id": "ms-7718199",
           "brand": "어반드레스",
           "name": "문릿 테리 본딩 스웨트 팬츠_5COL",
@@ -9060,7 +9045,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "id": "ms-7533973",
           "brand": "108파운드",
           "name": "Hug Fleece Jogger Pants_Charcoal",
@@ -9075,7 +9060,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "id": "ms-7905467",
           "brand": "포레스트핏",
           "name": "우먼 커브드 벌룬핏 절개 기모 스웨트 팬츠 (그레이) FRP26013GR",
@@ -9090,7 +9075,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "id": "ms-7800609",
           "brand": "쏘비",
           "name": "지브라 커브드 롱팬츠 [블루]",
@@ -9105,7 +9090,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "id": "ms-7862133",
           "brand": "글로니",
           "name": "CUDDLY STRING PANTS (MIDNIGHT NAVY)",
@@ -9120,7 +9105,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "id": "ms-7811688",
           "brand": "아디다스",
           "name": "퓨처 아이콘 3-스트라이프 오픈헴 팬츠 IN9474",
@@ -9135,14 +9120,14 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "id": "ms-7378924",
           "brand": "오우앗",
           "name": "로고패치 와이드 스트링 팬츠 (MELANGE GRAY)",
           "price": 78000,
           "originalPrice": 78000,
-          "discountRate": 5,
-          "finalPrice": 74100,
+          "discountRate": 10,
+          "finalPrice": 70200,
           "category": "003004",
           "categoryLabel": "트레이닝/조거",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260921/7378924/7378924_17899650061974_500.jpg",
@@ -9150,7 +9135,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "id": "ms-7682724",
           "brand": "오헤시오",
           "name": "CHECK FLEECE WIDE BANDING PANTS, BLUE CHECK",
@@ -9165,7 +9150,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "id": "ms-7850093",
           "brand": "칠에이피티",
           "name": "폴라폴리스조거팬츠(4color)",
@@ -9180,7 +9165,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "id": "ms-7530287",
           "brand": "칙스",
           "name": "버튼플라이 플리스 스웻 조거 팬츠 퍼플",
@@ -9195,7 +9180,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "id": "ms-7879106",
           "brand": "프렌치시크",
           "name": "페모아 부츠컷 밴딩 니트 팬츠_F6W956DP",
@@ -9210,7 +9195,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "ms-7653156",
           "brand": "에이치덱스",
           "name": "웜 클라우드 플리스 데일리 팬츠 W (Storm Navy)",
@@ -9225,7 +9210,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "id": "ms-7743208",
           "brand": "베트랙트",
           "name": "우먼 베트 벨벳 세미 부츠컷 팬츠 [BLACK]",
@@ -9240,7 +9225,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "id": "ms-7073959",
           "brand": "세컨드솔트",
           "name": "솔트 스웨트 팬츠 (퍼플)",
@@ -9255,7 +9240,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "id": "ms-7798312",
           "brand": "바운더리",
           "name": "33 데칼코마니 레터링 로우 스트레이트 핏 롱 스웨트 팬츠 [9color]",
@@ -9268,28 +9253,43 @@
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7798312/7798312_17955056657065_500.jpg",
           "productUrl": "https://www.musinsa.com/products/7798312",
           "displayGenderText": "여성"
+        },
+        {
+          "rank": 20,
+          "id": "ms-7597924",
+          "brand": "칙스",
+          "name": "양기모 사이드턱 스웻 조거팬츠 올리브",
+          "price": 94000,
+          "originalPrice": 94000,
+          "discountRate": 30,
+          "finalPrice": 65800,
+          "category": "003004",
+          "categoryLabel": "트레이닝/조거",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20261023/7597924/7597924_17927134634651_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/7597924",
+          "displayGenderText": "여성"
         }
       ]
     },
     "003009": {
       "label": "반바지",
       "all": {
-        "avg": 50056,
+        "avg": 51267,
         "min": 9000,
         "max": 159600,
         "count": 60
       },
       "male": {
-        "avg": 33030,
+        "avg": 32787,
         "min": 9000,
         "max": 53900,
-        "count": 10
+        "count": 9
       },
       "female": {
-        "avg": 51855,
-        "min": 19280,
+        "avg": 52999,
+        "min": 16920,
         "max": 159600,
-        "count": 48
+        "count": 49
       },
       "items": [
         {
