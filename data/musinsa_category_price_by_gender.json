@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:39:22.172000+00:00",
+  "updatedAt": "2026-12-23T22:19:11.125599+00:00",
   "categories": {
     "001001": {
       "label": "반소매 티셔츠",
@@ -931,22 +931,22 @@
     "001010": {
       "label": "긴소매 티셔츠",
       "all": {
-        "avg": 40160,
+        "avg": 41904,
         "min": 11800,
-        "max": 89000,
+        "max": 142710,
         "count": 60
       },
       "male": {
-        "avg": 43824,
+        "avg": 60305,
         "min": 13800,
-        "max": 79920,
-        "count": 5
+        "max": 142710,
+        "count": 6
       },
       "female": {
-        "avg": 39950,
+        "avg": 39990,
         "min": 11800,
         "max": 89000,
-        "count": 48
+        "count": 47
       },
       "items": [
         {
@@ -1011,21 +1011,6 @@
         },
         {
           "rank": 5,
-          "id": "ms-7694285",
-          "brand": "미레코",
-          "name": "TULIP HALF HIGH NECK T GREY",
-          "price": 56000,
-          "originalPrice": 56000,
-          "discountRate": 32,
-          "finalPrice": 38080,
-          "category": "001010",
-          "categoryLabel": "긴소매 티셔츠",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20261103/7694285/7694285_17956778115032_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/7694285",
-          "displayGenderText": "여성"
-        },
-        {
-          "rank": 6,
           "id": "ms-7862858",
           "brand": "소버먼트",
           "name": "워셔블 골지 니트 롱슬리브_6colors",
@@ -1040,7 +1025,7 @@
           "displayGenderText": ""
         },
         {
-          "rank": 7,
+          "rank": 6,
           "id": "ms-7906256",
           "brand": "노이커먼",
           "name": "스포츠 클럽 레글런 긴팔티 네이비",
@@ -1055,7 +1040,7 @@
           "displayGenderText": "공용"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "id": "ms-7021033",
           "brand": "프로젝트 웨이브",
           "name": "Serum V Neck T Shirts (6color)",
@@ -1070,7 +1055,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "id": "ms-4707042",
           "brand": "이코르",
           "name": "빈티지 워시드 스트라이프 롱슬리브_브라운",
@@ -1085,7 +1070,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "id": "ms-6895280",
           "brand": "페플리",
           "name": "Lace Layered Long Sleeve (Mint Grey)",
@@ -1100,7 +1085,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "id": "ms-4318525",
           "brand": "프렌다",
           "name": "PRDA BIG PATCH RAGLAN LONG SLEEVE ANGEL FALLS",
@@ -1115,7 +1100,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "id": "ms-4346480",
           "brand": "레더리",
           "name": "슬림핏 스트라이프 탑 [3COLOR]",
@@ -1130,7 +1115,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "id": "ms-7118989",
           "brand": "르시스",
           "name": "브이넥 레이스 트리밍 티셔츠 [WHITE] / RF3LTS501",
@@ -1145,7 +1130,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "id": "ms-7812484",
           "brand": "클리시어",
           "name": "Cream donuts long sleeve, Black",
@@ -1160,7 +1145,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "id": "ms-7238835",
           "brand": "아워세이아워",
           "name": "V넥 레이어드 스터드 슬림 롱슬리브 블랙 스트라이프",
@@ -1175,7 +1160,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "id": "ms-7103582",
           "brand": "제너럴아이디어",
           "name": "시스루 플로럴 보트넥 티셔츠 [BEIGE] / GF3LTS502",
@@ -1190,7 +1175,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "ms-7768980",
           "brand": "유희",
           "name": "[MY SWEET PIANO] STRIPE RAGLAN LONG SLEEVE_WHITE",
@@ -1205,7 +1190,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "id": "ms-7837847",
           "brand": "에트오소메",
           "name": "Two-Way Zipper Cut-Out Top (Ivory)",
@@ -1220,7 +1205,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "id": "ms-6363901",
           "brand": "미쏘",
           "name": "프릴 나시 레이어드 티셔츠 MIWCMG92QA",
@@ -1235,7 +1220,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "id": "ms-4766699",
           "brand": "라이크더모스트",
           "name": "셔링 포인트 오프 레이어드 티셔츠_크림",
@@ -1247,6 +1232,21 @@
           "categoryLabel": "긴소매 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20250207/4766699/4766699_17394071748493_500.jpg",
           "productUrl": "https://www.musinsa.com/products/4766699",
+          "displayGenderText": "여성"
+        },
+        {
+          "rank": 20,
+          "id": "ms-7790508",
+          "brand": "나이스고스트클럽",
+          "name": "JS TOMIE KUROMI LS TEE_GREY(NG2GFUT561C)",
+          "price": 69000,
+          "originalPrice": 69000,
+          "discountRate": 0,
+          "finalPrice": 69000,
+          "category": "001010",
+          "categoryLabel": "긴소매 티셔츠",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20261113/7790508/7790508_17960211075352_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/7790508",
           "displayGenderText": "여성"
         }
       ],
@@ -1600,21 +1600,6 @@
         },
         {
           "rank": 4,
-          "id": "ms-7694285",
-          "brand": "미레코",
-          "name": "TULIP HALF HIGH NECK T GREY",
-          "price": 56000,
-          "originalPrice": 56000,
-          "discountRate": 32,
-          "finalPrice": 38080,
-          "category": "001010",
-          "categoryLabel": "긴소매 티셔츠",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20261103/7694285/7694285_17956778115032_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/7694285",
-          "displayGenderText": "여성"
-        },
-        {
-          "rank": 5,
           "id": "ms-7021033",
           "brand": "프로젝트 웨이브",
           "name": "Serum V Neck T Shirts (6color)",
@@ -1629,7 +1614,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "id": "ms-6895280",
           "brand": "페플리",
           "name": "Lace Layered Long Sleeve (Mint Grey)",
@@ -1644,7 +1629,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "id": "ms-4318525",
           "brand": "프렌다",
           "name": "PRDA BIG PATCH RAGLAN LONG SLEEVE ANGEL FALLS",
@@ -1659,7 +1644,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "id": "ms-4346480",
           "brand": "레더리",
           "name": "슬림핏 스트라이프 탑 [3COLOR]",
@@ -1674,7 +1659,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "id": "ms-7118989",
           "brand": "르시스",
           "name": "브이넥 레이스 트리밍 티셔츠 [WHITE] / RF3LTS501",
@@ -1689,7 +1674,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "id": "ms-7812484",
           "brand": "클리시어",
           "name": "Cream donuts long sleeve, Black",
@@ -1704,7 +1689,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "id": "ms-7238835",
           "brand": "아워세이아워",
           "name": "V넥 레이어드 스터드 슬림 롱슬리브 블랙 스트라이프",
@@ -1719,7 +1704,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "id": "ms-7103582",
           "brand": "제너럴아이디어",
           "name": "시스루 플로럴 보트넥 티셔츠 [BEIGE] / GF3LTS502",
@@ -1734,7 +1719,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "id": "ms-7768980",
           "brand": "유희",
           "name": "[MY SWEET PIANO] STRIPE RAGLAN LONG SLEEVE_WHITE",
@@ -1749,7 +1734,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "id": "ms-7837847",
           "brand": "에트오소메",
           "name": "Two-Way Zipper Cut-Out Top (Ivory)",
@@ -1764,7 +1749,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "id": "ms-6363901",
           "brand": "미쏘",
           "name": "프릴 나시 레이어드 티셔츠 MIWCMG92QA",
@@ -1779,7 +1764,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "id": "ms-4766699",
           "brand": "라이크더모스트",
           "name": "셔링 포인트 오프 레이어드 티셔츠_크림",
@@ -1794,7 +1779,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "ms-7790508",
           "brand": "나이스고스트클럽",
           "name": "JS TOMIE KUROMI LS TEE_GREY(NG2GFUT561C)",
@@ -1809,7 +1794,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "id": "ms-5301590",
           "brand": "더콜디스트모먼트",
           "name": "TCM twist button long sleeve (black)",
@@ -1824,7 +1809,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "id": "ms-7296122",
           "brand": "무아무아",
           "name": "오버랩 헨리넥 피그먼트 와플 긴팔티 [차콜]",
@@ -1839,7 +1824,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "id": "ms-7230951",
           "brand": "아우어노스텔지아",
           "name": "Faye Basic Raglan T-shirt_Wine(O25TP15)",
@@ -1851,6 +1836,21 @@
           "categoryLabel": "긴소매 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260902/7230951/7230951_17893505235718_500.jpg",
           "productUrl": "https://www.musinsa.com/products/7230951",
+          "displayGenderText": "여성"
+        },
+        {
+          "rank": 20,
+          "id": "ms-4803061",
+          "brand": "플레이스 스튜디오",
+          "name": "올인원 언발 더블 배색 레이어드 롱슬리브 티 세트_2COLOR",
+          "price": 42000,
+          "originalPrice": 42000,
+          "discountRate": 38,
+          "finalPrice": 26160,
+          "category": "001010",
+          "categoryLabel": "긴소매 티셔츠",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20250219/4803061/4803061_17682096499629_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/4803061",
           "displayGenderText": "여성"
         }
       ]
@@ -2785,7 +2785,7 @@
     "001004": {
       "label": "후드 티셔츠",
       "all": {
-        "avg": 50209,
+        "avg": 50159,
         "min": 15900,
         "max": 129000,
         "count": 60
@@ -2797,7 +2797,7 @@
         "count": 13
       },
       "female": {
-        "avg": 52515,
+        "avg": 52408,
         "min": 24150,
         "max": 118800,
         "count": 28
@@ -3065,8 +3065,8 @@
           "name": "도트 레이어드 후드 티셔츠_MIWLWH214A",
           "price": 39900,
           "originalPrice": 39900,
-          "discountRate": 20,
-          "finalPrice": 31910,
+          "discountRate": 28,
+          "finalPrice": 28910,
           "category": "001004",
           "categoryLabel": "후드 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261125/7887208/7887208_17967012188344_500.jpg",
@@ -3519,8 +3519,8 @@
           "name": "도트 레이어드 후드 티셔츠_MIWLWH214A",
           "price": 39900,
           "originalPrice": 39900,
-          "discountRate": 20,
-          "finalPrice": 31910,
+          "discountRate": 28,
+          "finalPrice": 28910,
           "category": "001004",
           "categoryLabel": "후드 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261125/7887208/7887208_17967012188344_500.jpg",
@@ -4639,7 +4639,7 @@
     "001006": {
       "label": "니트/스웨터",
       "all": {
-        "avg": 49510,
+        "avg": 49427,
         "min": 16920,
         "max": 135200,
         "count": 60
@@ -4651,7 +4651,7 @@
         "count": 7
       },
       "female": {
-        "avg": 47785,
+        "avg": 47683,
         "min": 16920,
         "max": 110540,
         "count": 49
@@ -6493,7 +6493,7 @@
     "003002": {
       "label": "데님 팬츠",
       "all": {
-        "avg": 61911,
+        "avg": 61841,
         "min": 9900,
         "max": 151470,
         "count": 60
@@ -6505,7 +6505,7 @@
         "count": 26
       },
       "female": {
-        "avg": 56541,
+        "avg": 56366,
         "min": 18620,
         "max": 142200,
         "count": 24
@@ -6608,8 +6608,8 @@
           "name": "포근 핏업데님 부츠컷_MIWTJH110J",
           "price": 59900,
           "originalPrice": 59900,
-          "discountRate": 21,
-          "finalPrice": 47110,
+          "discountRate": 28,
+          "finalPrice": 42920,
           "category": "003002",
           "categoryLabel": "데님 팬츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261111/7767243/7767243_17954763653255_500.jpg",
@@ -7182,8 +7182,8 @@
           "name": "포근 핏업데님 부츠컷_MIWTJH110J",
           "price": 59900,
           "originalPrice": 59900,
-          "discountRate": 21,
-          "finalPrice": 47110,
+          "discountRate": 28,
+          "finalPrice": 42920,
           "category": "003002",
           "categoryLabel": "데님 팬츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261111/7767243/7767243_17954763653255_500.jpg",
@@ -9274,7 +9274,7 @@
     "003009": {
       "label": "반바지",
       "all": {
-        "avg": 44695,
+        "avg": 44653,
         "min": 9000,
         "max": 128000,
         "count": 60
@@ -9286,7 +9286,7 @@
         "count": 9
       },
       "female": {
-        "avg": 46255,
+        "avg": 46204,
         "min": 13350,
         "max": 128000,
         "count": 49
@@ -9299,8 +9299,8 @@
           "name": "기모 랩 미니 스커트 팬츠 RE THG921G_MIWTHH11QG",
           "price": 49900,
           "originalPrice": 49900,
-          "discountRate": 20,
-          "finalPrice": 39920,
+          "discountRate": 25,
+          "finalPrice": 37410,
           "category": "003009",
           "categoryLabel": "반바지",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261112/7778922/7778922_17966960120919_500.jpg",
@@ -9903,8 +9903,8 @@
           "name": "기모 랩 미니 스커트 팬츠 RE THG921G_MIWTHH11QG",
           "price": 49900,
           "originalPrice": 49900,
-          "discountRate": 20,
-          "finalPrice": 39920,
+          "discountRate": 25,
+          "finalPrice": 37410,
           "category": "003009",
           "categoryLabel": "반바지",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261112/7778922/7778922_17966960120919_500.jpg",
