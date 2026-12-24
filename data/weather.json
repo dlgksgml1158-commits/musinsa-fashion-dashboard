@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-24T16:52:58.398804+00:00",
+  "updatedAt": "2026-12-24T21:41:38.959011+00:00",
   "source": "네이버 날씨",
   "city": "서울",
   "current": {
-    "temp": 2.7,
+    "temp": 1.2,
     "weatherLabel": "흐림",
-    "feelsLike": 0.5,
-    "humidity": 56,
-    "windSpeed": 2.2
+    "feelsLike": -1.5,
+    "humidity": 64,
+    "windSpeed": 2.4
   },
   "week": {
     "avgMax": 0,
@@ -21,7 +21,7 @@
       "dayLabel": "오늘",
       "tMax": 2.0,
       "tMin": 0.0,
-      "precipProb": 10,
+      "precipProb": 0,
       "weatherLabel": "맑음"
     },
     {
@@ -29,14 +29,14 @@
       "dayLabel": "내일",
       "tMax": -7.0,
       "tMin": -13.0,
-      "precipProb": 10,
+      "precipProb": 0,
       "weatherLabel": "맑음"
     },
     {
       "date": "2026-12-27",
       "dayLabel": "일",
       "tMax": -3.0,
-      "tMin": -11.0,
+      "tMin": -12.0,
       "precipProb": 60,
       "weatherLabel": "흐리고 가끔 눈"
     },
