@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:46:07.607745+00:00",
+  "updatedAt": "2026-12-26T06:49:16.332814+00:00",
   "categories": {
     "001001": {
       "label": "반소매 티셔츠",
@@ -5566,22 +5566,22 @@
     "002": {
       "label": "아우터",
       "all": {
-        "avg": 114142,
+        "avg": 114316,
         "min": 24900,
         "max": 437000,
         "count": 60
       },
       "male": {
-        "avg": 135790,
+        "avg": 126981,
         "min": 27000,
         "max": 362600,
-        "count": 10
+        "count": 11
       },
       "female": {
-        "avg": 112407,
+        "avg": 114507,
         "min": 24900,
         "max": 437000,
-        "count": 41
+        "count": 40
       },
       "items": [
         {
@@ -5978,6 +5978,21 @@
         },
         {
           "rank": 7,
+          "id": "ms-1803592",
+          "brand": "무신사 스탠다드",
+          "name": "헤비웨이트 오버사이즈 후디드 스웨트 집업 [라이트 베이지]",
+          "price": 59900,
+          "originalPrice": 59900,
+          "discountRate": 35,
+          "finalPrice": 38890,
+          "category": "002",
+          "categoryLabel": "아우터",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20210219/1803592/1803592_17026192542474_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/1803592",
+          "displayGenderText": "남성"
+        },
+        {
+          "rank": 8,
           "id": "ms-7204994",
           "brand": "미나브",
           "name": "캐시미어 울 블랜드 헤링턴 자켓 [3COLOR]",
@@ -5992,7 +6007,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "id": "ms-5475891",
           "brand": "트래블",
           "name": "멜팅 체크 라이트 패딩 자켓 민트 그레이",
@@ -6007,7 +6022,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "id": "ms-7702765",
           "brand": "에잇세컨즈",
           "name": "패턴 플리스 집업 재킷  카키",
@@ -6022,7 +6037,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "id": "ms-7862382",
           "brand": "본투윈",
           "name": "BRN TECHNICAL 3L JACKET [BLACK]",
@@ -6037,7 +6052,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "id": "ms-4499769",
           "brand": "키뮤어",
           "name": "[WOOL 80] 울 세미오버핏 발마칸 코트_샌드",
@@ -6052,7 +6067,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "id": "ms-5689126",
           "brand": "노스페이스",
           "name": "NC3NR64A 남성 루카 V 코트 BLACK",
@@ -6067,7 +6082,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "id": "ms-3922040",
           "brand": "노티그",
           "name": "인조스웨이드 블루종 블루_OKG3JPJF102B1",
@@ -6082,7 +6097,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "id": "ms-5443260",
           "brand": "노스페이스",
           "name": "NC2HR56A 에이블 파카 BLACK",
@@ -6097,7 +6112,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "id": "ms-7864756",
           "brand": "블랭크룸",
           "name": "네보르 트랙 블루종_CHARCOAL",
@@ -6112,7 +6127,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "id": "ms-5923222",
           "brand": "피인오",
           "name": "하이넥 플라이트 자켓 - 진카키",
@@ -6127,7 +6142,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "id": "ms-7597198",
           "brand": "에잇세컨즈",
           "name": "플리스 리버서블 라이트패디드 후드 집업 아우터  블랙",
@@ -6142,7 +6157,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "id": "ms-7875309",
           "brand": "파타고니아",
           "name": "멘즈 클래식 레트로-X 재킷 / 23057S5",
@@ -6157,7 +6172,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "id": "ms-4301494",
           "brand": "키뮤어",
           "name": "커브드 오버핏 빅카라 집업 (피그먼트 ver.)_네이비",
@@ -6169,21 +6184,6 @@
           "categoryLabel": "아우터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20240806/4301494/4301494_17235982656137_500.jpg",
           "productUrl": "https://www.musinsa.com/products/4301494",
-          "displayGenderText": "남성"
-        },
-        {
-          "rank": 20,
-          "id": "ms-8033837",
-          "brand": "케이엔드",
-          "name": "프런티어 브러쉬드 페어아일 가디건 포레스트 그린",
-          "price": 108000,
-          "originalPrice": 108000,
-          "discountRate": 21,
-          "finalPrice": 85320,
-          "category": "002",
-          "categoryLabel": "아우터",
-          "imgUrl": "https://image.msscdn.net/images/prd_img/20261215/8033837/detail_8033837_17973025019074_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/8033837",
           "displayGenderText": "남성"
         }
       ],
@@ -9274,7 +9274,7 @@
     "003009": {
       "label": "반바지",
       "all": {
-        "avg": 42355,
+        "avg": 42353,
         "min": 9000,
         "max": 108800,
         "count": 60
@@ -9286,7 +9286,7 @@
         "count": 9
       },
       "female": {
-        "avg": 43960,
+        "avg": 43958,
         "min": 13350,
         "max": 108800,
         "count": 49
@@ -9435,7 +9435,7 @@
           "price": 46000,
           "originalPrice": 46000,
           "discountRate": 38,
-          "finalPrice": 28700,
+          "finalPrice": 28600,
           "category": "003009",
           "categoryLabel": "반바지",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20241010/4500825/4500825_17292260418582_500.jpg",
@@ -10024,7 +10024,7 @@
           "price": 46000,
           "originalPrice": 46000,
           "discountRate": 38,
-          "finalPrice": 28700,
+          "finalPrice": 28600,
           "category": "003009",
           "categoryLabel": "반바지",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20241010/4500825/4500825_17292260418582_500.jpg",
