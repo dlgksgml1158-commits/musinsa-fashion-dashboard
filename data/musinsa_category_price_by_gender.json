@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T22:15:18.615689+00:00",
+  "updatedAt": "2026-12-27T01:43:48.010250+00:00",
   "categories": {
     "001001": {
       "label": "반소매 티셔츠",
@@ -4639,22 +4639,22 @@
     "001006": {
       "label": "니트/스웨터",
       "all": {
-        "avg": 46868,
+        "avg": 46413,
         "min": 16920,
         "max": 106990,
         "count": 60
       },
       "male": {
-        "avg": 53482,
+        "avg": 53949,
         "min": 25420,
         "max": 106990,
-        "count": 10
+        "count": 9
       },
       "female": {
-        "avg": 45554,
+        "avg": 45073,
         "min": 16920,
         "max": 99090,
-        "count": 48
+        "count": 49
       },
       "items": [
         {
@@ -4854,21 +4854,6 @@
         },
         {
           "rank": 14,
-          "id": "ms-7311255",
-          "brand": "드로우핏",
-          "name": "울 헤어리 스트라이프 풀오버 니트 [NAVY]",
-          "price": 77000,
-          "originalPrice": 77000,
-          "discountRate": 36,
-          "finalPrice": 49280,
-          "category": "001006",
-          "categoryLabel": "니트/스웨터",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7311255/7311255_17943700212042_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/7311255",
-          "displayGenderText": "남성"
-        },
-        {
-          "rank": 15,
           "id": "ms-7875017",
           "brand": "후아유",
           "name": "Layered Pullover(F) / WHKAG4V92F",
@@ -4883,7 +4868,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "id": "ms-7883869",
           "brand": "마리끌레르",
           "name": "코위찬 울 니트 집업(MAGDKC31MMG)",
@@ -4898,7 +4883,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "ms-5468146",
           "brand": "엑스오엑스",
           "name": "[유튜버 PICK] (우먼)에센셜 라운드 크롭 니트 [CHARCOAL]",
@@ -4913,7 +4898,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "id": "ms-7885302",
           "brand": "위시드",
           "name": "베이직 라운드넥 래글런 긴팔 니트 (WIDDNT010)",
@@ -4928,7 +4913,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "id": "ms-7956864",
           "brand": "미쏘",
           "name": "[울블렌드] 레이스 포인트 브이넥 니트_MIWKAH20AS",
@@ -4943,7 +4928,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "id": "ms-5895066",
           "brand": "칙스",
           "name": "오버핏 라운드 펀칭 긴팔 니트 스카이블루",
@@ -4956,26 +4941,26 @@
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260114/5895066/5895066_17683757897616_500.jpg",
           "productUrl": "https://www.musinsa.com/products/5895066",
           "displayGenderText": "여성"
+        },
+        {
+          "rank": 20,
+          "id": "ms-7553562",
+          "brand": "아메스 월드와이드",
+          "name": "CLASSIC LOGO HAIRY KNIT BROWN",
+          "price": 69000,
+          "originalPrice": 69000,
+          "discountRate": 30,
+          "finalPrice": 48300,
+          "category": "001006",
+          "categoryLabel": "니트/스웨터",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20261019/7553562/7553562_17927191965813_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/7553562",
+          "displayGenderText": "여성"
         }
       ],
       "itemsMale": [
         {
           "rank": 1,
-          "id": "ms-7311255",
-          "brand": "드로우핏",
-          "name": "울 헤어리 스트라이프 풀오버 니트 [NAVY]",
-          "price": 77000,
-          "originalPrice": 77000,
-          "discountRate": 36,
-          "finalPrice": 49280,
-          "category": "001006",
-          "categoryLabel": "니트/스웨터",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7311255/7311255_17943700212042_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/7311255",
-          "displayGenderText": "남성"
-        },
-        {
-          "rank": 2,
           "id": "ms-7346980",
           "brand": "언더오프",
           "name": "아웃도어 하프집 풀오버 니트 그레이",
@@ -4990,7 +4975,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 3,
+          "rank": 2,
           "id": "ms-7868729",
           "brand": "인터메조",
           "name": "오픈 단추 니트 풀오버 가디건 그레이 IMFFMKN170",
@@ -5005,7 +4990,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 4,
+          "rank": 3,
           "id": "ms-5391993",
           "brand": "후브스",
           "name": "울블랜드 라운드 크롭 니트 [레드]",
@@ -5020,7 +5005,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "id": "ms-5808854",
           "brand": "아날로그무드",
           "name": "데일리 앙고라 라운드 니트 (레드)",
@@ -5035,7 +5020,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "id": "ms-7593475",
           "brand": "아더피츠",
           "name": "알파카 헤어리 라운드 울 니트 (올리브)",
@@ -5050,7 +5035,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "id": "ms-7860679",
           "brand": "아디다스",
           "name": "하프 집업 니트 스웨트셔츠 - 블랙 / LI3019",
@@ -5065,7 +5050,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "id": "ms-3801585",
           "brand": "파브레가",
           "name": "[derek] 헤비 코튼 브이넥 니트 (4COLOR)",
@@ -5080,7 +5065,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "id": "ms-6281785",
           "brand": "에잇세컨즈",
           "name": "라이트 웨이트 브이넥 니트  그레이",
@@ -5095,7 +5080,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "id": "ms-7669826",
           "brand": "블루멀",
           "name": "데일리 오픈 헨리넥 니트 [네이비] - 6COLOR",
@@ -5110,7 +5095,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "id": "ms-5453617",
           "brand": "수아레",
           "name": "(XXL 추가) 데일리 헨리넥 니트 - 5 COLOR",
@@ -5125,7 +5110,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "id": "ms-7078137",
           "brand": "노드유",
           "name": "램스울 케이블 더블 라운드 니트 버건디",
@@ -5140,7 +5125,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "id": "ms-7044887",
           "brand": "플레이스스튜디오맨",
           "name": "이지 스냅 미니멀 레이어드 헨리넥 소프트 오버핏 긴팔 니트 스웨터_3COLOR",
@@ -5155,7 +5140,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "id": "ms-5350647",
           "brand": "쿠어",
           "name": "헤어리 알파카 블렌드 크루넥 스웨터 (멜란지그레이)",
@@ -5170,7 +5155,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "id": "ms-7177801",
           "brand": "오우사",
           "name": "소프트 스트라이프 헨리넥 니트 - 네이비",
@@ -5185,7 +5170,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "id": "ms-7311483",
           "brand": "드로우핏",
           "name": "[서강준 PICK] 컴포트 믹스 하프 집업 니트 [BLACK]",
@@ -5200,7 +5185,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "ms-7591575",
           "brand": "이코르",
           "name": "메리노 울 100 케이블 크롭 풀오버_브라운",
@@ -5215,7 +5200,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "id": "ms-7188875",
           "brand": "언더오프",
           "name": "포멀 크롭 반집업 울 니트 베이지",
@@ -5230,7 +5215,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "id": "ms-5362030",
           "brand": "디벨로브",
           "name": "에센셜 오버핏 라운드 하찌 니트_버건디",
@@ -5245,7 +5230,7 @@
           "displayGenderText": "남성"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "id": "ms-7078147",
           "brand": "노드유",
           "name": "숄더 패널 레이어드 스티치 니트 버건디",
@@ -5257,6 +5242,21 @@
           "categoryLabel": "니트/스웨터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260814/7078147/7078147_17923871877977_500.jpg",
           "productUrl": "https://www.musinsa.com/products/7078147",
+          "displayGenderText": "남성"
+        },
+        {
+          "rank": 20,
+          "id": "ms-7630891",
+          "brand": "무드인사이드",
+          "name": "위드 메리노 울 반집업 니트_3Color",
+          "price": 139900,
+          "originalPrice": 139900,
+          "discountRate": 36,
+          "finalPrice": 89900,
+          "category": "001006",
+          "categoryLabel": "니트/스웨터",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20261027/7630891/7630891_17930835730198_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/7630891",
           "displayGenderText": "남성"
         }
       ],
