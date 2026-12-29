@@ -2,7 +2,7 @@ name: Update dashboard data
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "17,47 * * * *"  # 정각·30분은 GitHub 예약 실행이 몰려 잘 밀린다
   workflow_dispatch: {}
 
 permissions:
