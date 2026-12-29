@@ -298,13 +298,15 @@ def fetch_category_price_by_gender():
             "female": _price_stats([i for i in items if i.get("displayGenderText") == "여성"]),
             "items": normalized[:20],
         }
-        # 인기순(POPULAR)이 카테고리 페이지 기본 순서와 같다 — 성별 순위는 이 API로 20위까지 채운다.
-        for key, gf, gender_text in (("itemsMale", "M", "남성"), ("itemsFemale", "F", "여성")):
-            try:
-                categories[code][key] = fetch_gender_ranking(code, label, gf, gender_text, "POPULAR")
-            except Exception as e:
-                print(f"failed live gender ranking for {code} gf={gf}: {e}")
-            time.sleep(0.5)
+        # 화면의 순위는 카테고리 페이지 목록(며칠씩 거의 안 바뀜)이 아니라 실시간 랭킹을 쓴다.
+        # 가격 통계는 위의 카테고리 페이지 목록 기준 그대로다.
+        try:
+            categories[code]["live"] = {
+                key: fetch_musinsa_overall_ranking(gf, limit=20, category_code=code)
+                for key, gf in (("items", "A"), ("itemsMale", "M"), ("itemsFemale", "F"))
+            }
+        except Exception as e:
+            print(f"failed live ranking for {code}: {e}")
         time.sleep(0.5)
     return {"updatedAt": datetime.now(timezone.utc).isoformat(), "categories": categories}
 
@@ -376,11 +378,11 @@ RANKING_API_HEADERS = {
 }
 
 
-def fetch_musinsa_overall_ranking(gf, limit=30):
-    # musinsa.com 랭킹 페이지의 성별 필터와 같은 API: gf=A(전체)/M(남성)/F(여성), 전체 카테고리(000)·전체 연령대.
+def fetch_musinsa_overall_ranking(gf, limit=30, category_code="000"):
+    # musinsa.com 랭킹 페이지의 성별 필터와 같은 API: gf=A(전체)/M(남성)/F(여성), 전체 연령대, categoryCode 000은 전체 카테고리.
     q = urllib.parse.urlencode({
         "storeCode": "musinsa", "sectionId": "200", "gf": gf,
-        "categoryCode": "000", "ageBand": "AGE_BAND_ALL",
+        "categoryCode": category_code, "ageBand": "AGE_BAND_ALL",
     })
     data = fetch_json(f"https://client.musinsa.com/api/home/web/v5/pans/ranking?{q}", headers=RANKING_API_HEADERS)
     cols = [

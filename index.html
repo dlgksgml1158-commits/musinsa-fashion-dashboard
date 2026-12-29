@@ -832,10 +832,13 @@ function renderRankTable() {
   let rows;
   if (isMusinsaPlatform() && cat !== "__all__") {
     const c = state.categoryPriceByGender?.categories?.[cat];
-    rows = pickGenderItems(c).slice(0, 20);
-  } else if (isMusinsaPlatform() && rankGender() !== "all" && state.overallByGender) {
-    // 전체 카테고리의 성별 순위는 무신사 랭킹 페이지의 성별 필터 결과를 그대로 사용한다.
-    rows = (state.overallByGender[rankGender() === "male" ? "itemsMale" : "itemsFemale"] || []).slice(0, 20);
+    // live = 무신사 실시간 랭킹(성별 필터 포함). 없으면 카테고리 페이지 목록으로 대신한다.
+    const key = { all: "items", male: "itemsMale", female: "itemsFemale" }[rankGender()];
+    rows = (c?.live?.[key] || pickGenderItems(c)).slice(0, 20);
+  } else if (isMusinsaPlatform() && state.overallByGender) {
+    // 전체 카테고리도 무신사 랭킹 페이지의 결과를 그대로 사용한다.
+    const key = { all: "items", male: "itemsMale", female: "itemsFemale" }[rankGender()];
+    rows = (state.overallByGender[key] || []).slice(0, 20);
   } else {
     rows = (cat === "__all__" ? data.items : (data.categories?.[cat] || [])).slice(0, 20);
   }
