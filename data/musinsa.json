@@ -1,6 +1,6 @@
 {
   "platform": "musinsa",
-  "updatedAt": "2026-12-28T19:36:39.102940+00:00",
+  "updatedAt": "2026-12-28T23:13:42.337736+00:00",
   "items": [
     {
       "rank": 1,
@@ -2173,6 +2173,21 @@
       },
       {
         "rank": 25,
+        "id": "ms-7812278",
+        "brand": "아디다스",
+        "name": "3스트라이프 플리스 오버사이즈 스웨트셔츠",
+        "price": 79000,
+        "originalPrice": 79000,
+        "discountRate": 36,
+        "finalPrice": 50560,
+        "category": "001003",
+        "categoryLabel": "맨투맨/스웨트",
+        "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812278/7812278_17949836011288_500.jpg",
+        "productUrl": "https://www.musinsa.com/products/7812278",
+        "change": "NEW"
+      },
+      {
+        "rank": 26,
         "id": "ms-5538301",
         "brand": "리복",
         "name": "헤리티지 배색 맨투맨 - 멜란지 그레이:네이비",
@@ -2184,10 +2199,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250926/5538301/5538301_17629106960962_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5538301",
-        "change": 0
+        "change": -1
       },
       {
-        "rank": 26,
+        "rank": 27,
         "id": "ms-3848432",
         "brand": "후아유",
         "name": "Steve Sweatshirt / WHMWG4921U",
@@ -2199,10 +2214,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240206/3848432/3848432_17906616487763_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3848432",
-        "change": 0
+        "change": -1
       },
       {
-        "rank": 27,
+        "rank": 28,
         "id": "ms-3766838",
         "brand": "엘엠씨",
         "name": "OVERDYED DINO SWEATSHIRT charcoal",
@@ -2214,10 +2229,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20231226/3766838/3766838_17059848689755_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3766838",
-        "change": 0
+        "change": -1
       },
       {
-        "rank": 28,
+        "rank": 29,
         "id": "ms-7366138",
         "brand": "오클리",
         "name": "엣지 포스 쿼터 집 스웻셔츠 - 피치 블랙 / FOA408642021",
@@ -2229,10 +2244,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260918/7366138/7366138_17945465267299_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7366138",
-        "change": 0
+        "change": -1
       },
       {
-        "rank": 29,
+        "rank": 30,
         "id": "ms-6884728",
         "brand": "코드그라피",
         "name": "플리스 스냅 하프넥 롱슬리브-차콜",
@@ -2244,22 +2259,7 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260721/6884728/6884728_17853747969659_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6884728",
-        "change": 0
-      },
-      {
-        "rank": 30,
-        "id": "ms-5479235",
-        "brand": "퍼지스캔",
-        "name": "아더 오브젝트 오버핏 맨투맨 3color",
-        "price": 70000,
-        "originalPrice": 70000,
-        "discountRate": 68,
-        "finalPrice": 22340,
-        "category": "001003",
-        "categoryLabel": "맨투맨/스웨트",
-        "imgUrl": "https://image.msscdn.net/images/goods_img/20250917/5479235/5479235_17610445000518_500.jpg",
-        "productUrl": "https://www.musinsa.com/products/5479235",
-        "change": 0
+        "change": -1
       }
     ],
     "001004": [
@@ -5903,7 +5903,7 @@
     },
     "001003": {
       "label": "맨투맨/스웨트",
-      "avg": 44174,
+      "avg": 45115,
       "min": 17710,
       "max": 99900,
       "count": 30
