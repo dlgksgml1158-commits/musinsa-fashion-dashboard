@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:59:30.471097+00:00",
+  "updatedAt": "2026-12-31T09:27:13.756066+00:00",
   "period": "최근 1주일 판매량순",
   "categories": {
     "001001": {
@@ -494,8 +494,8 @@
           "name": "플로우 크롭 반팔 티셔츠_6colors",
           "price": 23900,
           "originalPrice": 23900,
-          "discountRate": 44,
-          "finalPrice": 13390,
+          "discountRate": 33,
+          "finalPrice": 15920,
           "category": "001001",
           "categoryLabel": "반소매 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260507/6433502/6433502_17921265671981_500.jpg",
@@ -856,8 +856,8 @@
           "name": "Devil Wing Patch Crop T-Shirt",
           "price": 42000,
           "originalPrice": 42000,
-          "discountRate": 80,
-          "finalPrice": 8400,
+          "discountRate": 35,
+          "finalPrice": 27310,
           "category": "001001",
           "categoryLabel": "반소매 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260127/5944350/5944350_17703631808814_500.jpg",
@@ -2297,8 +2297,8 @@
           "name": "시그니처 1992 오버핏 쭈리 맨투맨 긴팔 티셔츠 5Color",
           "price": 59000,
           "originalPrice": 59000,
-          "discountRate": 37,
-          "finalPrice": 36900,
+          "discountRate": 41,
+          "finalPrice": 34930,
           "category": "001005",
           "categoryLabel": "맨투맨/스웨트",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20251029/5659626/5659626_17954992080494_500.jpg",
@@ -2388,7 +2388,7 @@
           "price": 21800,
           "originalPrice": 21800,
           "discountRate": 4,
-          "finalPrice": 20920,
+          "finalPrice": 20880,
           "category": "001005",
           "categoryLabel": "맨투맨/스웨트",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261109/7741845/7741845_17942056827134_500.jpg",
@@ -2530,21 +2530,6 @@
           "categoryLabel": "맨투맨/스웨트",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7698860/7698860_17937182928521_500.png",
           "productUrl": "https://www.musinsa.com/products/7698860",
-          "displayGenderText": "여성"
-        },
-        {
-          "rank": 8,
-          "id": "ms-7441127",
-          "brand": "혼쿄",
-          "name": "Lacey Wide Lullaby Sweatshirt",
-          "price": 132000,
-          "originalPrice": 132000,
-          "discountRate": 0,
-          "finalPrice": 132000,
-          "category": "001005",
-          "categoryLabel": "맨투맨/스웨트",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20261001/7441127/7441127_17908600080027_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/7441127",
           "displayGenderText": "여성"
         }
       ]
@@ -2981,8 +2966,8 @@
           "name": "[더블코튼/기모]베이직 크롭 스웨트 후드티 AVH309 (2 COLOR)",
           "price": 52900,
           "originalPrice": 52900,
-          "discountRate": 46,
-          "finalPrice": 28630,
+          "discountRate": 47,
+          "finalPrice": 28050,
           "category": "001004",
           "categoryLabel": "후드 티셔츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20250821/5351778/5351778_17557658818072_500.jpg",
@@ -4332,8 +4317,8 @@
           "name": "아르보 헨리넥 니트 6colors",
           "price": 49800,
           "originalPrice": 49800,
-          "discountRate": 58,
-          "finalPrice": 20720,
+          "discountRate": 50,
+          "finalPrice": 24900,
           "category": "001006",
           "categoryLabel": "니트/스웨터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260818/7094115/7094115_17956560441921_500.jpg",
@@ -4619,8 +4604,8 @@
           "name": "아르보 헨리넥 니트 6colors",
           "price": 49800,
           "originalPrice": 49800,
-          "discountRate": 58,
-          "finalPrice": 20720,
+          "discountRate": 50,
+          "finalPrice": 24900,
           "category": "001006",
           "categoryLabel": "니트/스웨터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260818/7094115/7094115_17956560441921_500.jpg",
@@ -4961,6 +4946,21 @@
         },
         {
           "rank": 5,
+          "id": "ms-1793974",
+          "brand": "폴로 랄프 로렌",
+          "name": "W 슬림 핏 케이블니트 스웨터 - 네이비",
+          "price": 219000,
+          "originalPrice": 219000,
+          "discountRate": 0,
+          "finalPrice": 219000,
+          "category": "001006",
+          "categoryLabel": "니트/스웨터",
+          "imgUrl": "https://image.msscdn.net/images/goods_img/20210215/1793974/1793974_1_500.jpg",
+          "productUrl": "https://www.musinsa.com/products/1793974",
+          "displayGenderText": "여성"
+        },
+        {
+          "rank": 6,
           "id": "ms-6979272",
           "brand": "마리끌레르",
           "name": "베이직 로고 케이블 반집업 니트(MAGDKN19MIV)",
@@ -4975,7 +4975,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "id": "ms-7152921",
           "brand": "무신사 스탠다드 우먼",
           "name": "우먼즈 에센셜 릴렉스드 딥 브이 넥 니트 [블랙]",
@@ -4990,7 +4990,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "id": "ms-7152919",
           "brand": "무신사 스탠다드 우먼",
           "name": "우먼즈 에센셜 릴렉스드 딥 브이 넥 니트 [다크 네이비]",
@@ -5005,7 +5005,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "id": "ms-6979250",
           "brand": "마리끌레르",
           "name": "베이직 로고 하이넥 니트 집업(MAGDKC05MMG)",
@@ -5020,7 +5020,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "id": "ms-6949627",
           "brand": "미쏘",
           "name": "보트넥 루즈핏 니트_MIWKAG926T",
@@ -5035,7 +5035,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "id": "ms-5195021",
           "brand": "무신사 스탠다드 우먼",
           "name": "우먼즈 에센셜 브이 넥 니트 [블랙]",
@@ -5050,7 +5050,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "id": "ms-4402750",
           "brand": "유라고",
           "name": "Washable V-neck knit",
@@ -5065,7 +5065,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "id": "ms-7437383",
           "brand": "프리버07",
           "name": "[민정 PICK] Nordic deer wool knit [FRFA07NT07]_Cream",
@@ -5080,7 +5080,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "id": "ms-7645393",
           "brand": "나인식스뉴욕",
           "name": "후드 투웨이 집업 가디건 조거 팬츠 니트 셋업 (NQ4OW002L0)",
@@ -5095,14 +5095,14 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "id": "ms-5496576",
           "brand": "미쏘",
           "name": "버튼업 언발숄더 니트_MIWKAGV20T",
           "price": 49900,
           "originalPrice": 49900,
-          "discountRate": 25,
-          "finalPrice": 37410,
+          "discountRate": 20,
+          "finalPrice": 39920,
           "category": "001006",
           "categoryLabel": "니트/스웨터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20250919/5496576/5496576_17669802513445_500.jpg",
@@ -5110,7 +5110,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "id": "ms-1595551",
           "brand": "무신사 스탠다드 우먼",
           "name": "우먼즈 리브드 슬림 터틀 넥 니트 [블랙]",
@@ -5125,7 +5125,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "id": "ms-7801960",
           "brand": "티뷰",
           "name": "숄 카라 페플럼 니트_V6D-CKN011",
@@ -5140,7 +5140,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "id": "ms-7594966",
           "brand": "에잇세컨즈",
           "name": "울혼방 반넥 풀오버  베이지",
@@ -5155,7 +5155,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "id": "ms-7861474",
           "brand": "더니트컴퍼니",
           "name": "에센셜 딥 브이넥 니트 7color",
@@ -5170,7 +5170,7 @@
           "displayGenderText": "여성"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "id": "ms-6704388",
           "brand": "무신사 스탠다드 우먼",
           "name": "[빅토리아 울] 우먼즈 브이 넥 니트 [블랙]",
@@ -5182,21 +5182,6 @@
           "categoryLabel": "니트/스웨터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260619/6704388/6704388_17883141029662_500.jpg",
           "productUrl": "https://www.musinsa.com/products/6704388",
-          "displayGenderText": "여성"
-        },
-        {
-          "rank": 20,
-          "id": "ms-5195016",
-          "brand": "무신사 스탠다드 우먼",
-          "name": "우먼즈 에센셜 라운드 넥 니트 [미디엄 그레이]",
-          "price": 39900,
-          "originalPrice": 39900,
-          "discountRate": 10,
-          "finalPrice": 35890,
-          "category": "001006",
-          "categoryLabel": "니트/스웨터",
-          "imgUrl": "https://image.msscdn.net/images/goods_img/20250619/5195016/5195016_17562778238583_500.jpg",
-          "productUrl": "https://www.musinsa.com/products/5195016",
           "displayGenderText": "여성"
         }
       ]
@@ -6025,8 +6010,8 @@
           "name": "스탠카라 무스탕_MIWJLGV0PG",
           "price": 129000,
           "originalPrice": 129000,
-          "discountRate": 25,
-          "finalPrice": 96750,
+          "discountRate": 30,
+          "finalPrice": 90300,
           "category": "002",
           "categoryLabel": "아우터",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20250909/5427579/5427579_17908380465984_500.jpg",
@@ -6647,8 +6632,8 @@
           "name": "속기모 와이드 데님 팬츠 [워시드 블랙]",
           "price": 55900,
           "originalPrice": 55900,
-          "discountRate": 11,
-          "finalPrice": 49690,
+          "discountRate": 28,
+          "finalPrice": 39990,
           "category": "003002",
           "categoryLabel": "데님 팬츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20230811/3460268/3460268_16969207524554_500.jpg",
@@ -6662,8 +6647,8 @@
           "name": "속기모 와이드 데님 팬츠 [딥 인디고]",
           "price": 55900,
           "originalPrice": 55900,
-          "discountRate": 11,
-          "finalPrice": 49690,
+          "discountRate": 28,
+          "finalPrice": 39990,
           "category": "003002",
           "categoryLabel": "데님 팬츠",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20230811/3460271/3460271_16969206729631_500.jpg",
@@ -7029,8 +7014,8 @@
           "name": "[속기모/논기모] 유니섹스 세미 와이드 밴딩 슬랙스 블랙",
           "price": 54000,
           "originalPrice": 54000,
-          "discountRate": 45,
-          "finalPrice": 29700,
+          "discountRate": 40,
+          "finalPrice": 32400,
           "category": "003008",
           "categoryLabel": "슬랙스",
           "imgUrl": "https://image.msscdn.net/thumbnails/badge/annual2026-v1/5293c7c854754fe5/images/goods_img/20180406/750908/750908_17917883860145_big.jpg",
@@ -8465,8 +8450,8 @@
           "name": "투턱 와이드 기모 벌룬 스웨트팬츠 메란지",
           "price": 55000,
           "originalPrice": 55000,
-          "discountRate": 32,
-          "finalPrice": 37660,
+          "discountRate": 20,
+          "finalPrice": 43800,
           "category": "003004",
           "categoryLabel": "트레이닝/조거",
           "imgUrl": "https://image.msscdn.net/images/goods_img/20260825/7152603/7152603_17891164032469_500.jpg",
